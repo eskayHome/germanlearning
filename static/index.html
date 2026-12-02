@@ -59,8 +59,20 @@ textarea { width:100%; min-height:140px; font-size:16px; padding:8px; border-rad
 <script>
 const state = { level: null, section: null, cache: {}, levelInfo: null };
 
+async function fetchJson(url, ms = 8000) {
+  const ctrl = new AbortController();
+  const timer = setTimeout(() => ctrl.abort(), ms);
+  try {
+    const r = await fetch(url, { signal: ctrl.signal });
+    if (!r.ok) throw new Error(`HTTP ${r.status} for ${url}`);
+    return await r.json();
+  } finally {
+    clearTimeout(timer);
+  }
+}
+
 async function getLevels() {
-  if (!state.levelInfo) state.levelInfo = await (await fetch("/api/levels")).json();
+  if (!state.levelInfo) state.levelInfo = await fetchJson("/api/levels");
   return state.levelInfo;
 }
 const $ = (s) => document.querySelector(s);
@@ -68,8 +80,7 @@ const esc = (t) => String(t).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;","
 
 async function data(section) {
   if (!state.cache[section]) {
-    const r = await fetch(`/api/${section}`);
-    state.cache[section] = await r.json();
+    state.cache[section] = await fetchJson(`/api/${section}`);
   }
   return state.cache[section];
 }
@@ -102,11 +113,16 @@ document.addEventListener("click", (e) => {
 
 async function render() {
   const app = $("#app");
-  if (!state.level) return renderHome(app);
-  if (!state.section) return renderOverview(app);
-  app.innerHTML = "<p>Loading…</p>";
-  const fn = { cards, reading, listening, writing, speaking, grammar, exams }[state.section];
-  await fn(app);
+  try {
+    if (!state.level) return await renderHome(app);
+    if (!state.section) return await renderOverview(app);
+    app.innerHTML = "<p>Loading…</p>";
+    const fn = { cards, reading, listening, writing, speaking, grammar, exams }[state.section];
+    await fn(app);
+  } catch (err) {
+    app.innerHTML = `<div class="panel"><p class="bad">Could not load this section (${esc(err.message || err)}).</p><button class="btn" id="retry-btn">Retry</button></div>`;
+    $("#retry-btn").onclick = () => render();
+  }
 }
 
 /* ---------- Memory cards: picture + word, flip to reveal ---------- */
@@ -229,8 +245,11 @@ async function speak(text) {
   if (ttsState.audio) { ttsState.audio.pause(); ttsState.audio = null; }
   if ("speechSynthesis" in window) speechSynthesis.cancel();
   const url = `/api/tts?text=${encodeURIComponent(text)}&voice=${encodeURIComponent(ttsState.voice)}&slow=${ttsState.slow ? "1" : "0"}`;
+  const ctrl = new AbortController();
+  const timer = setTimeout(() => ctrl.abort(), 5000);
   try {
-    const r = await fetch(url);
+    const r = await fetch(url, { signal: ctrl.signal });
+    clearTimeout(timer);
     if (!r.ok) throw new Error("tts unavailable");
     const blobUrl = URL.createObjectURL(await r.blob());
     const audio = new Audio(blobUrl);
@@ -238,6 +257,7 @@ async function speak(text) {
     ttsState.audio = audio;
     await audio.play();
   } catch {
+    clearTimeout(timer);
     speakFallback(text);
   }
 }

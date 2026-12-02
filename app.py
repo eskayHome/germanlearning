@@ -136,7 +136,7 @@ def tts():
             return Response(f.read(), mimetype="audio/mpeg")
 
     try:
-        audio_bytes = asyncio.run(_synth_edge_tts(text, voice, rate))
+        audio_bytes = asyncio.run(asyncio.wait_for(_synth_edge_tts(text, voice, rate), timeout=6.0))
     except Exception:
         abort(502, description="tts generation failed")
     if not audio_bytes:
