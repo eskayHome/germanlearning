@@ -5,39 +5,69 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Deutsch A1–B2</title>
 <style>
-:root { color-scheme: light; --bg:#f7f5ef; --card:#fff; --ink:#222; --accent:#c0392b; --gold:#f1c40f; --ok:#27ae60; --bad:#e74c3c; }
+:root {
+  color-scheme: light dark;
+  --bg:#f7f5ef; --card:#fff; --ink:#222; --muted:#666; --tip:#555;
+  --accent:#c0392b; --gold:#f1c40f; --ok:#27ae60; --bad:#e74c3c;
+  --border:#ccc; --input-bg:#fff; --front-bg:#fff8e1; --back-bg:#e8f6ff;
+  --ok-bg:#eafaf1; --bad-bg:#fdecea; --link:#1a5fb4; --shadow:rgba(0,0,0,.1);
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg:#121316; --card:#1c1e24; --ink:#eceef2; --muted:#a4aab6; --tip:#b6bcc8;
+    --accent:#e05344; --gold:#f1c40f; --ok:#38c172; --bad:#f06556;
+    --border:#363a45; --input-bg:#252830; --front-bg:#2b2618; --back-bg:#192734;
+    --ok-bg:#183324; --bad-bg:#381d1c; --link:#7cb7ff; --shadow:rgba(0,0,0,.45);
+  }
+}
 * { box-sizing: border-box; }
 body { margin:0; font-family: system-ui, sans-serif; background:var(--bg); color:var(--ink); }
-header { background:#222; color:#fff; padding:12px 16px; display:flex; flex-wrap:wrap; gap:8px; align-items:center; justify-content:space-between; }
+a { color:var(--link); }
+header { background:#181a1f; color:#fff; padding:12px 16px; display:flex; flex-wrap:wrap; gap:8px; align-items:center; justify-content:space-between; }
 header h1 { font-size:20px; margin:0; }
-nav button, .lvl button { margin:2px; padding:8px 12px; border:0; border-radius:6px; cursor:pointer; background:#444; color:#fff; font-size:15px; }
+nav button, .lvl button { margin:2px; padding:8px 12px; border:0; border-radius:6px; cursor:pointer; background:#3a3e48; color:#fff; font-size:15px; }
 nav button.active, .lvl button.active { background:var(--gold); color:#222; }
 main { max-width:800px; margin:0 auto; padding:16px; }
-.panel { background:var(--card); border-radius:10px; padding:16px; box-shadow:0 1px 3px rgba(0,0,0,.1); margin-bottom:16px; }
+.panel { background:var(--card); border-radius:10px; padding:16px; box-shadow:0 1px 3px var(--shadow); margin-bottom:16px; }
 .flip { perspective:800px; height:200px; cursor:pointer; margin:12px 0; }
 .flip-inner { position:relative; width:100%; height:100%; transition:transform .5s; transform-style:preserve-3d; }
 .flip.show .flip-inner { transform:rotateY(180deg); }
 .face { position:absolute; inset:0; backface-visibility:hidden; border-radius:12px; display:flex; flex-direction:column; align-items:center; justify-content:center; padding:12px; text-align:center; }
-.front { background:#fff8e1; border:3px solid var(--gold); }
-.back { background:#e8f6ff; border:3px solid #3498db; transform:rotateY(180deg); }
+.front { background:var(--front-bg); border:3px solid var(--gold); }
+.back { background:var(--back-bg); border:3px solid #3498db; transform:rotateY(180deg); }
 .emoji { font-size:72px; line-height:1; }
 .big { font-size:28px; font-weight:bold; }
-.hint { color:#666; font-size:14px; margin-top:6px; }
+.hint { color:var(--muted); font-size:14px; margin-top:6px; }
 .row { display:flex; gap:8px; flex-wrap:wrap; }
 .btn { padding:10px 16px; border:0; border-radius:6px; background:var(--accent); color:#fff; font-size:15px; cursor:pointer; }
-.btn.alt { background:#555; }
-.opt { display:block; width:100%; text-align:left; margin:6px 0; padding:10px; border:2px solid #ccc; border-radius:6px; background:#fff; font-size:16px; cursor:pointer; }
-.opt.right { border-color:var(--ok); background:#eafaf1; }
-.opt.wrong { border-color:var(--bad); background:#fdecea; }
-textarea { width:100%; min-height:140px; font-size:16px; padding:8px; border-radius:6px; border:1px solid #bbb; }
-.tip { color:#555; font-style:italic; }
+.btn.alt { background:#555; color:#fff; }
+.opt { display:block; width:100%; text-align:left; margin:6px 0; padding:10px; border:2px solid var(--border); border-radius:6px; background:var(--input-bg); color:var(--ink); font-size:16px; cursor:pointer; }
+.opt.right { border-color:var(--ok); background:var(--ok-bg); }
+.opt.wrong { border-color:var(--bad); background:var(--bad-bg); }
+textarea, select { font-size:16px; background:var(--input-bg); color:var(--ink); border:1px solid var(--border); border-radius:6px; }
+textarea { width:100%; min-height:140px; padding:8px; }
+.tip { color:var(--tip); font-style:italic; }
 .ok { color:var(--ok); font-weight:bold; } .bad { color:var(--bad); }
-.small { font-size:13px; color:#666; }
+.small { font-size:13px; color:var(--muted); }
 .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:12px; }
 .lvl-card { cursor:pointer; border:2px solid transparent; }
 .lvl-card:hover { border-color:var(--gold); }
 .lvl-code { display:inline-block; background:var(--accent); color:#fff; border-radius:6px; padding:2px 10px; font-weight:bold; }
 .panel ul, .panel ol { padding-left:20px; }
+@media (max-width: 640px) {
+  header { padding:10px 12px; }
+  header h1 { font-size:18px; }
+  #nav { flex-wrap:nowrap !important; overflow-x:auto; -webkit-overflow-scrolling:touch; padding:8px 10px !important; }
+  #nav button { flex:0 0 auto; min-height:42px; font-size:14px; }
+  main { padding:10px; }
+  .panel { padding:12px; margin-bottom:12px; }
+  .flip { height:180px; }
+  .emoji { font-size:56px; }
+  .big { font-size:22px; }
+  .btn, .opt { min-height:44px; }
+}
+body.is-mobile .btn { flex:1 1 auto; }
+body.is-mobile select.btn { flex:0 1 auto; }
 </style>
 </head>
 <body>
@@ -537,6 +567,15 @@ async function renderOverview(app) {
       <p><button class="btn" data-start="1">Start learning ${esc(info.code)} →</button></p>
     </div>`;
 }
+
+const isMobileBrowser = () => Boolean(
+  navigator.userAgentData?.mobile ||
+  /Android|iPhone|iPad|iPod|Mobile|Opera Mini|IEMobile/i.test(navigator.userAgent) ||
+  (window.matchMedia && window.matchMedia("(pointer: coarse)").matches && window.innerWidth <= 900)
+);
+const syncViewportMode = () => document.body.classList.toggle("is-mobile", isMobileBrowser());
+syncViewportMode();
+window.addEventListener("resize", syncViewportMode);
 
 renderLevels();
 render();
