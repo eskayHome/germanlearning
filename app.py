@@ -22,7 +22,7 @@ DATA_DIR = os.path.join(BASE, "data")
 STATIC_DIR = os.path.join(BASE, "static")
 
 LEVELS = ["A1", "A2", "B1", "B2"]
-SECTIONS = {"vocab", "reading", "listening", "writing", "speaking", "grammar", "exams"}
+SECTIONS = {"vocab", "reading", "listening", "writing", "speaking", "grammar", "exams", "mock_exams"}
 
 app = Flask(__name__, static_folder=STATIC_DIR, static_url_path="")
 
@@ -76,7 +76,8 @@ def check_writing():
     payload = request.get_json(silent=True) or {}
     text = str(payload.get("text", ""))[:5000]
     prompt_id = payload.get("id")
-    task = next((w for w in load_with_extra("writing") if w.get("id") == prompt_id), None)
+    writing_tasks = load_with_extra("writing") + [m["schreiben"] for m in load("mock_exams") if "schreiben" in m]
+    task = next((w for w in writing_tasks if w.get("id") == prompt_id), None)
     if task is None:
         abort(404)
 

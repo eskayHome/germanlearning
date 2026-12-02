@@ -1,0 +1,1115 @@
+[
+  {
+    "id": "mock-a1-1",
+    "level": "A1",
+    "title": "Goethe-Zertifikat A1: Start Deutsch 1 — Mock Exam 1",
+    "duration": "65 min + 15 min Speaking",
+    "lesen": [
+      {
+        "title": "Teil 1: E-Mail von Anna",
+        "text": "Hallo Marco, am Samstag komme ich um 14:30 Uhr mit dem Zug in Köln an. Kannst du mich am Bahnhof abholen? Danach können wir im Café einen Kaffee trinken. Bis Samstag! Anna",
+        "questions": [
+          {
+            "q": "Wann kommt Anna in Köln an?",
+            "options": [
+              "Um 14:00 Uhr",
+              "Um 14:30 Uhr",
+              "Um 15:30 Uhr"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "Wo soll Marco Anna abholen?",
+            "options": [
+              "Im Café",
+              "Am Flughafen",
+              "Am Bahnhof"
+            ],
+            "answer": 2
+          }
+        ]
+      },
+      {
+        "title": "Teil 2 & 3: Schild an der Bäckerei",
+        "text": "Bäckerei Sonnenschein: Montag bis Samstag von 6:30 bis 18:00 Uhr geöffnet. Sonntags von 8:00 bis 11:00 Uhr nur frische Brötchen und Kuchen. Am Feiertag geschlossen.",
+        "questions": [
+          {
+            "q": "Wann öffnet die Bäckerei am Montag?",
+            "options": [
+              "Um 6:30 Uhr",
+              "Um 8:00 Uhr",
+              "Um 11:00 Uhr"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "Was kann man am Sonntag kaufen?",
+            "options": [
+              "Nur Brot",
+              "Brötchen und Kuchen",
+              "Nichts, es ist geschlossen"
+            ],
+            "answer": 1
+          }
+        ]
+      }
+    ],
+    "hoeren": [
+      {
+        "title": "Teil 1 & 2: Durchsage am Bahnhof",
+        "transcript": "Achtung am Gleis fünf: Der Regionalzug nach Bonn fährt heute zehn Minuten später ab, um elf Uhr zwanzig. Bitte steigen Sie nicht in den ICE auf Gleis vier.",
+        "questions": [
+          {
+            "q": "Wann fährt der Zug nach Bonn ab?",
+            "options": [
+              "Um 11:10 Uhr",
+              "Um 11:20 Uhr",
+              "Um 11:30 Uhr"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "Auf welchem Gleis fährt der Zug nach Bonn?",
+            "options": [
+              "Gleis 4",
+              "Gleis 5",
+              "Gleis 10"
+            ],
+            "answer": 1
+          }
+        ]
+      },
+      {
+        "title": "Teil 3: Telefonnachricht",
+        "transcript": "Hallo Lisa, hier ist Tim. Ich habe heute leider bis 18 Uhr Unterricht. Wir können uns nicht um 17 Uhr treffen, sondern erst um 18 Uhr dreißig vor dem Kino. Ruf mich bitte kurz an!",
+        "questions": [
+          {
+            "q": "Wann treffen sich Tim und Lisa?",
+            "options": [
+              "Um 17:00 Uhr",
+              "Um 18:00 Uhr",
+              "Um 18:30 Uhr"
+            ],
+            "answer": 2
+          },
+          {
+            "q": "Wo treffen sie sich?",
+            "options": [
+              "Vor dem Kino",
+              "In der Schule",
+              "Im Café"
+            ],
+            "answer": 0
+          }
+        ]
+      }
+    ],
+    "schreiben": {
+      "id": "mock-a1-1-w",
+      "formal": true,
+      "min_words": 25,
+      "prompt": "Sie möchten im August eine Woche Urlaub in Berlin machen. Schreiben Sie an die Touristeninformation: Wann kommen Sie? Fragen Sie nach günstigen Hotels und nach einem Stadtplan.",
+      "must_include": [
+        "Berlin",
+        "Hotels",
+        "Stadtplan"
+      ],
+      "model_answer": "Sehr geehrte Damen und Herren, ich komme im August für eine Woche nach Berlin. Können Sie mir bitte Informationen über günstige Hotels und einen Stadtplan schicken? Vielen Dank! Mit freundlichen Grüßen, Maria Lopez."
+    },
+    "sprechen": [
+      {
+        "prompt": "Teil 1: Stellen Sie sich vor (Name, Alter, Land, Wohnort, Sprachen, Beruf).",
+        "tip": "Speak in 5–6 short, clear sentences.",
+        "model_answer": "Guten Tag! Ich heiße Maria, ich bin 26 Jahre alt und komme aus Mexiko. Ich wohne in Hamburg, spreche Spanisch, Englisch und ein bisschen Deutsch. Ich arbeite als Lehrerin."
+      },
+      {
+        "prompt": "Teil 2 & 3: Fragen Sie Ihren Partner nach seinem Wochenende (Wortkarte: 'Sonntag') und bitten Sie ihn, das Fenster zu schließen (Bildkarte: 'Fenster').",
+        "tip": "Form one W-question and one polite request with 'Können Sie bitte...?'",
+        "model_answer": "Was machst du am Sonntag? – Ich besuche meine Familie. / Können Sie bitte das Fenster schließen? Es ist kalt hier."
+      }
+    ]
+  },
+  {
+    "id": "mock-a1-2",
+    "level": "A1",
+    "title": "telc Deutsch A1 — Mock Exam 2",
+    "duration": "65 min + 15 min Speaking",
+    "lesen": [
+      {
+        "title": "Teil 1: Nachricht von der Nachbarin",
+        "text": "Liebe Nachbarn, am Freitag feiere ich ab 19 Uhr meinen 30. Geburtstag in meiner Wohnung im 3. Stock. Es kann etwas lauter werden. Sie sind herzlich auf ein Glas Saft oder Wein eingeladen! Viele Grüße, Julia.",
+        "questions": [
+          {
+            "q": "Warum macht Julia am Freitag eine Party?",
+            "options": [
+              "Sie zieht um",
+              "Sie hat Geburtstag",
+              "Sie hat Urlaub"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "In welchem Stock wohnt Julia?",
+            "options": [
+              "Im 1. Stock",
+              "Im 2. Stock",
+              "Im 3. Stock"
+            ],
+            "answer": 2
+          }
+        ]
+      },
+      {
+        "title": "Teil 2: Anzeige im Supermarkt",
+        "text": "Frischmarkt am Rathaus: Heute im Angebot – 1 Kilo Tomaten 1,50 Euro, 1 Liter Milch 0,99 Euro, Käse aus der Schweiz 2,40 Euro. Kostenlose Parkplätze hinter dem Haus.",
+        "questions": [
+          {
+            "q": "Wie viel kostet ein Liter Milch?",
+            "options": [
+              "0,99 Euro",
+              "1,50 Euro",
+              "2,40 Euro"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "Wo kann man kostenlos parken?",
+            "options": [
+              "Vor dem Rathaus",
+              "Hinter dem Haus",
+              "In der Tiefgarage"
+            ],
+            "answer": 1
+          }
+        ]
+      }
+    ],
+    "hoeren": [
+      {
+        "title": "Teil 1: Im Restaurant",
+        "transcript": "Guten Tag, was möchten Sie trinken? – Für mich bitte ein Glas Apfelsaft und eine Tasse Kaffee. – Gern! Und zum Essen? – Ich nehme die Gemüsesuppe mit Brot.",
+        "questions": [
+          {
+            "q": "Was möchte der Gast essen?",
+            "options": [
+              "Salat mit Käse",
+              "Gemüsesuppe mit Brot",
+              "Fisch mit Reis"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "Welchen Saft bestellt der Gast?",
+            "options": [
+              "Orangensaft",
+              "Apfelsaft",
+              "Tomatensaft"
+            ],
+            "answer": 1
+          }
+        ]
+      },
+      {
+        "title": "Teil 2: Arztpraxis Anrufbeantworter",
+        "transcript": "Sie sind verbunden mit der Praxis Dr. Lang. Unsere Praxis ist heute wegen Krankheit geschlossen. Ab morgen früh um acht Uhr sind wir wieder für Sie da.",
+        "questions": [
+          {
+            "q": "Warum ist die Praxis heute geschlossen?",
+            "options": [
+              "Wegen Urlaub",
+              "Wegen Krankheit",
+              "Wegen eines Feiertags"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "Wann öffnet die Praxis wieder?",
+            "options": [
+              "Heute Nachmittag",
+              "Morgen um 8 Uhr",
+              "Am Montag"
+            ],
+            "answer": 1
+          }
+        ]
+      }
+    ],
+    "schreiben": {
+      "id": "mock-a1-2-w",
+      "formal": false,
+      "min_words": 25,
+      "prompt": "Ihr Freund Paul besucht Sie am Wochenende. Schreiben Sie ihm eine kurze Nachricht: Wann kommt er an? Was wollen Sie zusammen machen? Was soll Paul mitbringen?",
+      "must_include": [
+        "Wochenende",
+        "Uhr",
+        "mitbringen"
+      ],
+      "model_answer": "Hallo Paul, ich freue mich auf das Wochenende! Wann kommst du am Samstag an? Um 14 Uhr können wir zusammen kochen und danach ins Kino gehen. Kannst du bitte gute Musik mitbringen? Bis bald, Lukas."
+    },
+    "sprechen": [
+      {
+        "prompt": "Teil 1 & 2: Buchstabieren Sie Ihren Namen und fragen Sie Ihren Partner: 'Was ist Ihr Lieblingsessen?'",
+        "tip": "Spell clearly letter by letter and listen to your partner's answer.",
+        "model_answer": "Mein Name ist Klein: K – L – E – I – N. Was ist Ihr Lieblingsessen? – Ich esse am liebsten Spaghetti."
+      },
+      {
+        "prompt": "Teil 3: Bitten Sie Ihren Partner um einen Stift und bedanken Sie sich.",
+        "tip": "Use 'Entschuldigung, haben Sie...' and 'Vielen Dank!'.",
+        "model_answer": "Entschuldigung, haben Sie bitte einen Stift für mich? – Ja, hier bitte. – Vielen Dank!"
+      }
+    ]
+  },
+  {
+    "id": "mock-a2-1",
+    "level": "A2",
+    "title": "Goethe-Zertifikat A2 — Mock Exam 1",
+    "duration": "90 min + 15 min Speaking",
+    "lesen": [
+      {
+        "title": "Teil 1: Zeitungsnotiz – Neues Jugendzentrum",
+        "text": "Am letzten Samstag wurde das neue Jugendzentrum in der Mozartstraße eröffnet. Jugendliche zwischen 12 und 18 Jahren können dort nachmittags kostenlos Tischtennis spielen, Hausaufgaben machen oder an Musik-Workshops teilnehmen. Ein kleines Café bietet außerdem günstige Getränke an.",
+        "questions": [
+          {
+            "q": "Für wen ist das neue Jugendzentrum gedacht?",
+            "options": [
+              "Für Kinder unter 10",
+              "Für Jugendliche von 12 bis 18",
+              "Für Senioren"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "Was kostet die Teilnahme an den Musik-Workshops?",
+            "options": [
+              "Sie ist kostenlos",
+              "5 Euro pro Tag",
+              "10 Euro im Monat"
+            ],
+            "answer": 0
+          }
+        ]
+      },
+      {
+        "title": "Teil 3: E-Mail von der Chefin",
+        "text": "Liebe Frau Kaya, unsere Besprechung am Mittwoch muss leider auf Donnerstag, 11:00 Uhr, verschoben werden, weil Herr Braun einen wichtigen Kundentermin hat. Bitte bringen Sie die aktuellen Verkaufszahlen mit. Viele Grüße, Sabine Roth.",
+        "questions": [
+          {
+            "q": "Wann findet die Besprechung jetzt statt?",
+            "options": [
+              "Am Mittwoch um 11 Uhr",
+              "Am Donnerstag um 11 Uhr",
+              "Am Freitag um 11 Uhr"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "Was soll Frau Kaya mitbringen?",
+            "options": [
+              "Die Verträge",
+              "Die aktuellen Verkaufszahlen",
+              "Ihren Laptop"
+            ],
+            "answer": 1
+          }
+        ]
+      }
+    ],
+    "hoeren": [
+      {
+        "title": "Teil 1: Radiomeldung – Stadtfest",
+        "transcript": "Wichtiger Hinweis für alle Besucher des Stadtfestes: Wegen des starken Regens am Vormittag finden die Konzerte heute nicht auf dem Marktplatz, sondern im großen Saal des Rathauses statt. Der Eintritt bleibt natürlich frei.",
+        "questions": [
+          {
+            "q": "Wo finden die Konzerte heute statt?",
+            "options": [
+              "Auf dem Marktplatz",
+              "Im Rathaus",
+              "Im Park"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "Warum wurde der Ort geändert?",
+            "options": [
+              "Wegen einer Baustelle",
+              "Wegen starken Regens",
+              "Wegen zu vieler Besucher"
+            ],
+            "answer": 1
+          }
+        ]
+      },
+      {
+        "title": "Teil 3: Gespräch im Sportgeschäft",
+        "transcript": "Guten Tag, kann ich Ihnen helfen? – Ja, ich suche Laufschuhe. Ich jogge dreimal pro Woche im Park. – Welche Größe haben Sie? – Normalerweise 42, aber bei Sportschuhen brauche ich oft 43. – Probieren Sie dieses blaue Modell in 43 an!",
+        "questions": [
+          {
+            "q": "Wie oft joggt der Kunde?",
+            "options": [
+              "Einmal pro Woche",
+              "Dreimal pro Woche",
+              "Jeden Tag"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "Welche Größe probiert er an?",
+            "options": [
+              "41",
+              "42",
+              "43"
+            ],
+            "answer": 2
+          }
+        ]
+      }
+    ],
+    "schreiben": {
+      "id": "mock-a2-1-w",
+      "formal": true,
+      "min_words": 40,
+      "prompt": "Sie haben in einer Sprachschule einen A2-Kurs gebucht, müssen aber nächste Woche geschäftlich verreisen. Schreiben Sie an das Sekretariat: Entschuldigen Sie sich, sagen Sie, wie lange Sie fehlen, und fragen Sie nach den Materialien.",
+      "must_include": [
+        "Kurs",
+        "verreisen",
+        "Materialien"
+      ],
+      "model_answer": "Sehr geehrte Damen und Herren, ich besuche bei Ihnen den A2-Kurs am Abend. Leider muss ich nächste Woche von Montag bis Mittwoch geschäftlich verreisen und kann nicht kommen. Könnten Sie mir bitte die Materialien per E-Mail schicken? Vielen Dank! Mit freundlichen Grüßen, Omar Hassan."
+    },
+    "sprechen": [
+      {
+        "prompt": "Teil 2 (Monolog): Erzählen Sie über 'Mein Wochenende' (Was machen Sie? Mit wem? Wann stehen Sie auf? Warum gefällt es Ihnen?).",
+        "tip": "Cover all 4 points and use 'weil' or 'deshalb'.",
+        "model_answer": "Am Wochenende stehe ich erst um neun Uhr auf, weil ich ausschlafen möchte. Samstags kaufe ich ein und treffe mich abends mit Freunden im Restaurant. Am Sonntag gehe ich oft im Park spazieren, weil das sehr entspannend ist."
+      },
+      {
+        "prompt": "Teil 3 (Gemeinsam planen): Planen Sie mit Ihrem Partner einen gemeinsamen Kochabend (Wann? Wo? Was kochen? Wer kauft ein?).",
+        "tip": "Use 'Wollen wir...?', 'Wir könnten...', 'Ich schlage vor...'.",
+        "model_answer": "Wollen wir am Freitagabend zusammen kochen? Wir können bei mir kochen, weil meine Küche groß ist. Ich schlage vor, wir machen Pasta mit Salat. Kannst du die Tomaten und den Käse einkaufen?"
+      }
+    ]
+  },
+  {
+    "id": "mock-a2-2",
+    "level": "A2",
+    "title": "telc Deutsch A2 — Mock Exam 2",
+    "duration": "70 min + 15 min Speaking",
+    "lesen": [
+      {
+        "title": "Teil 1: Hausordnung im Apartmenthaus",
+        "text": "Liebe Hausbewohner, bitte schließen Sie die Haustür abends ab 21 Uhr ab. Fahrräder dürfen aus Sicherheitsgründen nicht im Treppenhaus stehen, sondern müssen im Hof abgestellt werden. Die Mülltonnen werden jeden Dienstagmorgen geleert.",
+        "questions": [
+          {
+            "q": "Wo müssen die Fahrräder stehen?",
+            "options": [
+              "Im Treppenhaus",
+              "Im Hof",
+              "Im Keller"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "Wann werden die Mülltonnen geleert?",
+            "options": [
+              "Montagabend",
+              "Dienstagmorgen",
+              "Freitagmorgen"
+            ],
+            "answer": 1
+          }
+        ]
+      },
+      {
+        "title": "Teil 2: Reiseblog – Ein Tag in Salzburg",
+        "text": "Obwohl es bei unserer Ankunft in Salzburg leicht geregnet hat, war der Ausflug fantastisch. Zuerst haben wir die alte Festung besichtigt, von der man einen tollen Blick über die Stadt hat. Danach haben wir in einem traditionellen Café Apfelstrudel gegessen.",
+        "questions": [
+          {
+            "q": "Wie war das Wetter bei der Ankunft?",
+            "options": [
+              "Sonnig und heiß",
+              "Es hat leicht geregnet",
+              "Es hat geschneit"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "Was haben sie nach der Festung gemacht?",
+            "options": [
+              "Ein Museum besucht",
+              "Im Café Apfelstrudel gegessen",
+              "Eingekauft"
+            ],
+            "answer": 1
+          }
+        ]
+      },
+      {
+        "title": "Teil 3 (Sprachbausteine): Kurze E-Mail ergänzen",
+        "text": "Liebe Anna, danke für deine Einladung! Ich komme am Samstag sehr gern, (1) ___ ich bringe einen Kuchen mit. Bis (2) ___! Dein Tom",
+        "questions": [
+          {
+            "q": "Lücke (1): 'Ich komme am Samstag sehr gern, ___ ich bringe einen Kuchen mit.'",
+            "options": [
+              "und",
+              "weil",
+              "obwohl"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "Lücke (2): 'Bis ___!'",
+            "options": [
+              "gestern",
+              "bald",
+              "vorher"
+            ],
+            "answer": 1
+          }
+        ]
+      }
+    ],
+    "hoeren": [
+      {
+        "title": "Teil 1: Mailbox-Nachricht",
+        "transcript": "Hallo Sarah, hier ist dein Bruder Max. Mama hat nächsten Sonntag Geburtstag und wir wollen ihr zusammen ein neues Fahrrad schenken. Es kostet 320 Euro. Ruf mich zurück, ob du die Hälfte bezahlst!",
+        "questions": [
+          {
+            "q": "Was wollen Max und Sarah ihrer Mutter schenken?",
+            "options": [
+              "Ein Buch",
+              "Ein Fahrrad",
+              "Eine Reise"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "Wie viel soll Sarah bezahlen?",
+            "options": [
+              "160 Euro (die Hälfte)",
+              "320 Euro",
+              "100 Euro"
+            ],
+            "answer": 0
+          }
+        ]
+      },
+      {
+        "title": "Teil 2: Durchsage im Kaufhaus",
+        "transcript": "Liebe Kundinnen und Kunden, unser Kaufhaus schließt in fünfzehn Minuten um zwanzig Uhr. Bitte gehen Sie jetzt zur Kasse im Erdgeschoss. Morgen öffnen wir wieder um neun Uhr dreißig.",
+        "questions": [
+          {
+            "q": "Wann schließt das Kaufhaus?",
+            "options": [
+              "Um 19:45 Uhr",
+              "Um 20:00 Uhr",
+              "Um 20:15 Uhr"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "Wo ist die Kasse?",
+            "options": [
+              "Im Erdgeschoss",
+              "Im 1. Stock",
+              "Im 2. Stock"
+            ],
+            "answer": 0
+          }
+        ]
+      }
+    ],
+    "schreiben": {
+      "id": "mock-a2-2-w",
+      "formal": false,
+      "min_words": 35,
+      "prompt": "Sie haben gestern Ihr Handy im Zug vergessen, aber heute hat ein Mitarbeiter der Bahn es gefunden. Schreiben Sie Ihrem Freund: Wo haben Sie es vergessen? Wie haben Sie es gemerkt? Wie bekommen Sie es zurück?",
+      "must_include": [
+        "Handy",
+        "Zug",
+        "gefunden"
+      ],
+      "model_answer": "Hallo Tom, stell dir vor: Gestern habe ich mein Handy im Zug nach Bonn vergessen! Zu Hause habe ich gemerkt, dass meine Tasche leer war. Zum Glück hat ein Mitarbeiter es heute gefunden! Ich kann es morgen im Fundbüro am Bahnhof abholen. Bis bald, Mia."
+    },
+    "sprechen": [
+      {
+        "prompt": "Teil 1: Fragen Sie Ihren Partner, wie er/sie zur Arbeit oder zum Kurs fährt und wie lange das dauert.",
+        "tip": "Use 'Wie fährst du...?' and 'Wie lange dauert das?'.",
+        "model_answer": "Wie fährst du zum Deutschkurs? – Ich fahre mit der U-Bahn. Das dauert ungefähr zwanzig Minuten."
+      },
+      {
+        "prompt": "Teil 3: Ihr Partner möchte am Sonntag ins Schwimmbad gehen, aber Sie sind erkältet. Reagieren Sie höflich und machen Sie einen anderen Vorschlag.",
+        "tip": "Give a reason ('weil ich erkältet bin') and suggest an alternative.",
+        "model_answer": "Ins Schwimmbad kann ich am Sonntag leider nicht mitkommen, weil ich stark erkältet bin. Wollen wir stattdessen bei mir zu Hause Tee trinken und einen Film schauen?"
+      }
+    ]
+  },
+  {
+    "id": "mock-b1-1",
+    "level": "B1",
+    "title": "Goethe-Zertifikat B1 — Mock Exam 1",
+    "duration": "165 min + 15 min Speaking",
+    "lesen": [
+      {
+        "title": "Teil 2: Pressebericht – Mehr Grün in der Innenstadt",
+        "text": "Die Stadtverwaltung hat beschlossen, drei große Parkplätze im Zentrum in kleine Parks mit Bänken und Spielplätzen umzuwandeln. Während Umweltverbände und Familien das Projekt begrüßen, befürchten einige Geschäftsinhaber, dass weniger Autofahrer in der Innenstadt einkaufen werden. Eine Testphase von sechs Monaten soll nun zeigen, wie sich die Besucherzahlen entwickeln.",
+        "questions": [
+          {
+            "q": "Was soll aus den drei Parkplätzen werden?",
+            "options": [
+              "Neue Bürogebäude",
+              "Kleine Parks mit Bänken und Spielplätzen",
+              "Fahrradwege"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "Wie lange dauert die geplante Testphase?",
+            "options": [
+              "Drei Monate",
+              "Sechs Monate",
+              "Ein Jahr"
+            ],
+            "answer": 1
+          }
+        ]
+      },
+      {
+        "title": "Teil 4: Lesermeinung – Trinkgeld im Restaurant",
+        "text": "In vielen Ländern ist Trinkgeld fest auf der Rechnung eingerechnet, in Deutschland entscheidet jeder Gast selbst. Ich persönlich gebe gern etwa zehn Prozent, wenn der Service aufmerksam und freundlich war. Wenn das Essen jedoch kalt ankommt und niemand sich entschuldigt, sehe ich keinen Grund für ein extra Trinkgeld.",
+        "questions": [
+          {
+            "q": "Wann gibt der Autor etwa zehn Prozent Trinkgeld?",
+            "options": [
+              "Immer automatisch",
+              "Bei aufmerksamem und freundlichem Service",
+              "Nur bei teuren Menüs"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "Wann verzichtet er auf Trinkgeld?",
+            "options": [
+              "Wenn er mit Karte zahlt",
+              "Bei kaltem Essen ohne Entschuldigung",
+              "Wenn das Lokal voll ist"
+            ],
+            "answer": 1
+          }
+        ]
+      }
+    ],
+    "hoeren": [
+      {
+        "title": "Teil 2: Museumsführung – Altes Rathaus",
+        "transcript": "Herzlich willkommen im historischen Rathaus! Das Gebäude wurde 1620 erbaut und überstand sogar den großen Stadtbrand. Im Erdgeschoss sehen Sie heute noch die alten Waagen der Kaufleute. Im oberen Festsaal finden übrigens jeden Sommer klassische Konzerte statt.",
+        "questions": [
+          {
+            "q": "Wann wurde das Rathaus erbaut?",
+            "options": [
+              "1520",
+              "1620",
+              "1720"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "Was findet im Sommer im Festsaal statt?",
+            "options": [
+              "Kunstausstellungen",
+              "Klassische Konzerte",
+              "Stadtführungen"
+            ],
+            "answer": 1
+          }
+        ]
+      },
+      {
+        "title": "Teil 4: Radiodiskussion – Haustiere in Mietwohnungen",
+        "transcript": "Moderator: Herr Klein, sollten Vermieter Hunde in Wohnungen verbieten dürfen? Herr Klein: Ein pauschales Verbot finde ich unfair, weil ein ruhiger Hund niemanden stört. Allerdings müssen Tierhalter Verantwortung übernehmen und sicherstellen, dass im Hausflur nichts verschmutzt wird und nachts Ruhe herrscht.",
+        "questions": [
+          {
+            "q": "Wie steht Herr Klein zu einem pauschalen Hundeverbot?",
+            "options": [
+              "Er findet es richtig",
+              "Er findet es unfair",
+              "Er hat keine Meinung"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "Was erwartet er von Tierhaltern?",
+            "options": [
+              "Höhere Miete zu zahlen",
+              "Sauberkeit im Hausflur und Nachtruhe",
+              "Nur kleine Hunde zu halten"
+            ],
+            "answer": 1
+          }
+        ]
+      }
+    ],
+    "schreiben": {
+      "id": "mock-b1-1-w",
+      "formal": false,
+      "min_words": 75,
+      "prompt": "Goethe B1 Teil 2 (Forumsbeitrag): Im Internet wird diskutiert, ob man im Urlaub lieber in ein Hotel oder auf einen Campingplatz fahren sollte. Schreiben Sie Ihre Meinung und nennen Sie Vor- und Nachteile.",
+      "must_include": [
+        "Urlaub",
+        "Vorteil",
+        "Nachteil"
+      ],
+      "model_answer": "Meiner Meinung nach hängt die Wahl zwischen Hotel und Campingplatz stark davon ab, was man im Urlaub sucht. Ein großer Vorteil des Campings ist die Nähe zur Natur und der meist günstigere Preis. Allerdings hat es den Nachteil, dass man bei schlechtem Wetter im Zelt wenig Komfort hat. Im Hotel kann man sich hingegen rundum erholen, muss aber mehr bezahlen. Für Familien mit Kindern finde ich Camping im Sommer eine tolle Erfahrung."
+    },
+    "sprechen": [
+      {
+        "prompt": "Teil 1: Sie und Ihr Partner möchten eine kranke Kollegin aus dem Deutschkurs besuchen. Planen Sie den Besuch (Wann? Geschenk? Wer kauft was?).",
+        "tip": "Agree on day, time, and gift together.",
+        "model_answer": "Wollen wir Sandra am Donnerstagnachmittag besuchen? Ich schlage vor, wir bringen ihr frisches Obst und eine Karte von allen Kursteilnehmern mit. Wenn du die Karte schreibst, kaufe ich das Obst ein. Passt dir 17 Uhr?"
+      },
+      {
+        "prompt": "Teil 2 (Präsentation): Thema 'Sport im Verein oder allein trainieren?' (Erfahrungen, Vor- und Nachteile, eigene Meinung).",
+        "tip": "Structure clearly: Einleitung → Erfahrung → Pro/Contra → Fazit.",
+        "model_answer": "In meiner Präsentation geht es um Sport im Verein im Vergleich zum alleinigen Training. Ich selbst gehe oft allein joggen, weil ich dann zeitlich völlig flexibel bin. Im Verein hat man hingegen den Vorteil, dass feste Termine motivieren und man neue Leute kennenlernt. Insgesamt finde ich für Anfänger einen Verein besser."
+      }
+    ]
+  },
+  {
+    "id": "mock-b1-2",
+    "level": "B1",
+    "title": "telc Deutsch B1 (Zertifikat Deutsch) — Mock Exam 2",
+    "duration": "150 min + 15 min Speaking",
+    "lesen": [
+      {
+        "title": "Leseverstehen: Ehrenamtliche Lesepaten",
+        "text": "Seit fünf Jahren besuchen Freiwillige einmal pro Woche Grundschulen in Bremen, um mit Kindern zu lesen, deren Muttersprache nicht Deutsch ist. Die Lehrerinnen berichten, dass die Schülerinnen und Schüler dadurch nicht nur ihren Wortschatz erweitern, sondern auch mehr Selbstvertrauen beim lauten Vorlesen gewinnen.",
+        "questions": [
+          {
+            "q": "Wie oft besuchen die Freiwilligen die Schulen?",
+            "options": [
+              "Täglich",
+              "Einmal pro Woche",
+              "Einmal im Monat"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "Welchen Effekt beobachten die Lehrerinnen?",
+            "options": [
+              "Die Kinder lernen schneller rechnen",
+              "Größerer Wortschatz und mehr Selbstvertrauen",
+              "Weniger Hausaufgaben"
+            ],
+            "answer": 1
+          }
+        ]
+      },
+      {
+        "title": "Sprachbausteine-Kontext: Praktikum im Ausland",
+        "text": "Wer während des Studiums ein Praktikum im Ausland absolviert, verbessert nicht nur seine Sprachkenntnisse, sondern lernt auch andere Arbeitskulturen kennen. Viele Universitäten unterstützen Studierende bei der Suche nach einem Platz und bieten Stipendien für die Reisekosten an.",
+        "questions": [
+          {
+            "q": "Was verbessert man laut Text bei einem Auslandspraktikum?",
+            "options": [
+              "Nur das Gehalt",
+              "Sprachkenntnisse und Kenntnis anderer Arbeitskulturen",
+              "Die Sportlichkeit"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "Wobei helfen viele Universitäten?",
+            "options": [
+              "Bei der Wohnungssuche nach dem Studium",
+              "Bei der Platzsuche und mit Stipendien",
+              "Beim Autokauf"
+            ],
+            "answer": 1
+          }
+        ]
+      },
+      {
+        "title": "Sprachbausteine: Brief an die Sprachschule ergänzen",
+        "text": "Sehr geehrte Damen und Herren, ich interessiere (1) ___ für Ihren B1-Abendkurs. Leider habe ich abends erst ab 18:30 Uhr Zeit, (2) ___ ich bis 18 Uhr arbeite.",
+        "questions": [
+          {
+            "q": "Lücke (1): 'ich interessiere ___ für Ihren B1-Abendkurs.'",
+            "options": [
+              "mir",
+              "mich",
+              "sich"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "Lücke (2): '___ ich bis 18 Uhr arbeite.'",
+            "options": [
+              "deshalb",
+              "obwohl",
+              "weil"
+            ],
+            "answer": 2
+          }
+        ]
+      }
+    ],
+    "hoeren": [
+      {
+        "title": "Hörverstehen: Interview über Carsharing",
+        "transcript": "Reporter: Frau Berg, warum nutzen Sie Carsharing statt eines eigenen Autos? Frau Berg: Ich fahre unter der Woche nur mit der S-Bahn ins Büro. Ein eigenes Auto würde nur herumstehen und Geld kosten. Für den Großeinkauf am Wochenende reserviere ich mir einfach per App für zwei Stunden einen Wagen.",
+        "questions": [
+          {
+            "q": "Wie fährt Frau Berg unter der Woche ins Büro?",
+            "options": [
+              "Mit dem Carsharing-Auto",
+              "Mit der S-Bahn",
+              "Mit dem Fahrrad"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "Wofür nutzt sie Carsharing?",
+            "options": [
+              "Für Urlaubsreisen",
+              "Für den Großeinkauf am Wochenende",
+              "Für den täglichen Arbeitsweg"
+            ],
+            "answer": 1
+          }
+        ]
+      },
+      {
+        "title": "Durchsage: Volkshochschule Kursausfall",
+        "transcript": "Achtung, eine Information für die Teilnehmenden des Kurses 'Fotografie für Anfänger': Wegen eines technischen Defekts im Seminarraum 204 findet der Kurs heute Abend im Erdgeschoss in Raum 012 statt. Die Uhrzeit bleibt unverändert um 18:30 Uhr.",
+        "questions": [
+          {
+            "q": "Wo findet der Fotokurs heute statt?",
+            "options": [
+              "In Raum 204",
+              "In Raum 012 im Erdgeschoss",
+              "Er fällt komplett aus"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "Wann beginnt der Kurs?",
+            "options": [
+              "Um 18:00 Uhr",
+              "Um 18:30 Uhr",
+              "Um 19:00 Uhr"
+            ],
+            "answer": 1
+          }
+        ]
+      }
+    ],
+    "schreiben": {
+      "id": "mock-b1-2-w",
+      "formal": true,
+      "min_words": 70,
+      "prompt": "telc B1 Schriftlicher Ausdruck: Sie haben eine neue Wohnung gemietet, aber beim Einzug funktioniert die Spülmaschine nicht und ein Fenster schließt nicht richtig. Schreiben Sie an die Hausverwaltung: Beschreiben Sie die Probleme, sagen Sie, wann Sie erreichbar sind, und bitten Sie um schnelle Reparatur.",
+      "must_include": [
+        "Wohnung",
+        "Reparatur",
+        "erreichbar"
+      ],
+      "model_answer": "Sehr geehrte Damen und Herren, seit gestern wohne ich in der Wohnung Nummer 7 in der Gartenstraße. Leider habe ich beim Einzug festgestellt, dass die Spülmaschine nicht funktioniert und das Fenster im Schlafzimmer nicht richtig schließt. Ich bitte Sie um eine schnelle Reparatur durch einen Handwerker. Telefonisch bin ich täglich ab 16 Uhr erreichbar. Mit freundlichen Grüßen, Lukas Meyer."
+    },
+    "sprechen": [
+      {
+        "prompt": "Teil 2: Sprechen Sie über ein Buch oder einen Film, der Ihnen besonders gut gefallen hat, und erklären Sie warum.",
+        "tip": "Mention the title/genre, brief plot without spoiling, and why you recommend it.",
+        "model_answer": "Vor Kurzem habe ich einen sehr spannenden Dokumentarfilm über nachhaltige Städte gesehen. Mir hat besonders gefallen, wie konkrete Lösungen für saubere Luft gezeigt wurden. Ich kann den Film jedem empfehlen, der sich für Umweltfragen interessiert."
+      },
+      {
+        "prompt": "Teil 3: Planen Sie mit Ihrem Partner einen gemeinsamen Ausflug für Ihre Deutschklasse (Ziel, Verkehrsmittel, Kosten).",
+        "tip": "Keep costs and travel time realistic for the whole group.",
+        "model_answer": "Sollen wir mit der ganzen Klasse am Samstag nach Heidelberg fahren? Mit dem Gruppenticket der Bahn kostet die Fahrt für jeden nur acht Euro. Wir könnten zuerst das Schloss besichtigen und danach zusammen picknicken."
+      }
+    ]
+  },
+  {
+    "id": "mock-b2-1",
+    "level": "B2",
+    "title": "Goethe-Zertifikat B2 — Mock Exam 1",
+    "duration": "180 min + 15 min Speaking",
+    "lesen": [
+      {
+        "title": "Teil 2: Kommentar – Recht auf Nichterreichbarkeit",
+        "text": "Durch Smartphones und mobile E-Mail-Postfächer verschwimmt die Grenze zwischen Berufs- und Privatleben zusehends. Einige Länder haben deshalb gesetzlich ein Recht auf Nichterreichbarkeit nach Feierabend eingeführt. Während Gewerkschaften dies als wichtigen Schutz vor Burn-out begrüßen, betonen Unternehmensverbände, dass globale Projekte gelegentlich flexible Absprachen erfordern. Entscheidend dürfte letztlich eine klare interne Unternehmenskultur sein.",
+        "questions": [
+          {
+            "q": "Was befürworten Gewerkschaften laut Text?",
+            "options": [
+              "Längere Mittagspausen",
+              "Ein Recht auf Nichterreichbarkeit als Schutz vor Burn-out",
+              "Verbot von Smartphones im Büro"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "Worauf verweisen Unternehmensverbände?",
+            "options": [
+              "Auf höhere Gehälter",
+              "Auf den Bedarf an Flexibilität bei globalen Projekten",
+              "Auf kürzere Verträge"
+            ],
+            "answer": 1
+          }
+        ]
+      },
+      {
+        "title": "Teil 3: Wissenschaftsbericht – Mikroplastik in Flüssen",
+        "text": "Eine aktuelle Langzeitstudie zeigt, dass der Großteil des Mikroplastiks in europäischen Flüssen nicht etwa von Verpackungen, sondern vom Reifenabrieb auf Straßen stammt. Regenwasser spült die winzigen Partikel ungefiltert in die Gewässer. Forschende fordern daher spezielle Filtersysteme an stark befahrenen Autobahnen sowie eine Förderung des Schienenverkehrs.",
+        "questions": [
+          {
+            "q": "Was ist laut Studie die Hauptquelle für Mikroplastik in Flüssen?",
+            "options": [
+              "Plastikflaschen",
+              "Reifenabrieb auf Straßen",
+              "Industrieabfälle"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "Welche Maßnahme schlagen Forschende vor?",
+            "options": [
+              "Verbot von Flussschiffen",
+              "Filtersysteme an Autobahnen und mehr Schienenverkehr",
+              "Höhere Wasserpreise"
+            ],
+            "answer": 1
+          }
+        ]
+      }
+    ],
+    "hoeren": [
+      {
+        "title": "Teil 2: Radiointerview – Architektur aus Holz",
+        "transcript": "Moderator: Herr Prof. Lenz, erleben wir derzeit eine Renaissance des Holzbaus? Prof. Lenz: Definitiv. Moderne Holzhybrid-Gebäude erreichen heute problemlos zehn oder zwölf Stockwerke. Da Holz während seines Wachstums CO2 speichert, verbessert es die Klimabilanz im Vergleich zu Stahlbeton erheblich. Voraussetzung ist allerdings eine nachhaltige Forstwirtschaft.",
+        "questions": [
+          {
+            "q": "Warum verbessert Holzbau die Klimabilanz?",
+            "options": [
+              "Weil Holz billiger als Beton ist",
+              "Weil Holz beim Wachsen CO2 speichert",
+              "Weil man keine Fenster braucht"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "Welche Bedingung nennt Prof. Lenz?",
+            "options": [
+              "Kürzere Bauzeiten",
+              "Nachhaltige Forstwirtschaft",
+              "Verbot von Stahlbeton"
+            ],
+            "answer": 1
+          }
+        ]
+      },
+      {
+        "title": "Teil 4: Vortrag – Entscheidungsmüdigkeit im Alltag",
+        "transcript": "Täglich treffen wir tausende kleine Entscheidungen – von der Kleidung bis zur Wahl des Mittagessens. Studien belegen, dass die Qualität unserer Urteile am späten Nachmittag spürbar nachlässt. Führungskräfte legen wichtige Verhandlungen daher bewusst in die Vormittagsstunden und automatisieren unwichtige Alltagsroutinen.",
+        "questions": [
+          {
+            "q": "Was geschieht am späten Nachmittag laut Studien?",
+            "options": [
+              "Die Kreativität verdoppelt sich",
+              "Die Qualität unserer Urteile lässt nach",
+              "Man schläft schneller ein"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "Wie reagieren Führungskräfte darauf?",
+            "options": [
+              "Sie arbeiten nachts",
+              "Sie legen wichtige Gespräche auf den Vormittag",
+              "Sie delegieren alle Entscheidungen"
+            ],
+            "answer": 1
+          }
+        ]
+      }
+    ],
+    "schreiben": {
+      "id": "mock-b2-1-w",
+      "formal": true,
+      "min_words": 140,
+      "prompt": "Goethe B2 Teil 1 (Forumsbeitrag): 'Sollten Studiengebühren für ein Zweitstudium eingeführt werden?' Äußern Sie Ihre Meinung, nennen Sie Gründe für mögliche Gebühren, erläutern Sie Nachteile und schlagen Sie eine faire Regelung vor.",
+      "must_include": [
+        "Studiengebühren",
+        "einerseits",
+        "andererseits",
+        "Bildung"
+      ],
+      "model_answer": "Die Diskussion über Studiengebühren für ein Zweitstudium berührt grundlegende Fragen der Bildungsgerechtigkeit. Einerseits lässt sich nachvollziehen, dass der Staat knappe Hochschulmittel effizient einsetzen möchte, da ein zweites Studium erhebliche Kosten verursacht. Andererseits erschweren hohe Gebühren berufliche Umorientierungen, die in einer sich schnell wandelnden Arbeitswelt immer häufiger nötig sind. Gerade lebenslanges Lernen sollte nicht vom Einkommen abhängen. Eine faire Regelung bestünde darin, ein Zweitstudium dann gebührenfrei zu halten, wenn es nachweislich der beruflichen Weiterqualifizierung in Mangelberufen dient."
+    },
+    "sprechen": [
+      {
+        "prompt": "Teil 1 (Vortrag): Thema 'Ehrenamtliche Arbeit als Pflichtfach in der Schule?' Stellen Sie Möglichkeiten vor und wägen Sie Vor- und Nachteile ab.",
+        "tip": "Contrast intrinsic motivation with mandatory social learning.",
+        "model_answer": "In meinem Vortrag beleuchte ich die Idee eines verpflichtenden sozialen Engagements an Schulen. Einerseits fördert ein solches Projekt Empathie und gesellschaftliches Bewusstsein bei Jugendlichen, die sonst kaum Kontakt zu sozialen Einrichtungen hätten. Andererseits widerspricht Zwang dem Grundgedanken des Ehrenamts. Sinnvoller wäre es, freiwilliges Engagement durch schulische Anerkennung gezielt zu fördern."
+      },
+      {
+        "prompt": "Teil 2 (Diskussion): 'Sollten Inlandsflüge verboten werden, sofern eine Bahnverbindung unter vier Stunden existiert?'",
+        "tip": "Address climate impact, business travel, and rail reliability.",
+        "model_answer": "Angesichts der hohen Emissionen auf Kurzstrecken halte ich ein Verbot bei gut ausgebauten Bahnverbindungen für folgerichtig. Zwar wenden Geschäftsreisende ein, dass Züge häufig Verspätung haben, doch genau deshalb muss der Ausbau der Schiene Priorität genießen."
+      }
+    ]
+  },
+  {
+    "id": "mock-b2-2",
+    "level": "B2",
+    "title": "telc Deutsch B2 — Mock Exam 2",
+    "duration": "150 min + 15 min Speaking",
+    "lesen": [
+      {
+        "title": "Leseverstehen: Coworking-Spaces auf dem Land",
+        "text": "Lange Zeit galt das Konzept der Coworking-Spaces als rein städtisches Phänomen. Inzwischen entstehen jedoch immer mehr Gemeinschaftsbüros in kleinen Gemeinden. Pendlerinnen und Pendler sparen dadurch lange Anfahrtswege, beleben tagsüber die örtlichen Bäckereien und entlasten gleichzeitig den Straßenverkehr in den Ballungsräumen.",
+        "questions": [
+          {
+            "q": "Wer profitiert neben den Pendlern von Coworking-Spaces auf dem Land?",
+            "options": [
+              "Autobahn-Raststätten",
+              "Örtliche Geschäfte wie Bäckereien",
+              "Große Hotels"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "Welcher positive Nebeneffekt wird für Ballungsräume genannt?",
+            "options": [
+              "Steigende Mieten",
+              "Entlastung des Straßenverkehrs",
+              "Mehr Parkplätze"
+            ],
+            "answer": 1
+          }
+        ]
+      },
+      {
+        "title": "Sprachbausteine-Kontext: Kritisches Lesen von Statistiken",
+        "text": "Statistiken wirken auf den ersten Blick objektiv, lassen sich jedoch leicht irreführend darstellen – etwa durch abgeschnittene Achsen in Diagrammen oder zu kleine Stichproben. Wer Zahlen in Medienberichten richtig einordnen möchte, sollte stets prüfen, wer die Erhebung in Auftrag gegeben hat.",
+        "questions": [
+          {
+            "q": "Wie können Statistiken irreführend dargestellt werden?",
+            "options": [
+              "Durch zu viele Farben",
+              "Durch abgeschnittene Achsen oder kleine Stichproben",
+              "Durch lange Überschriften"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "Was sollte man bei Statistiken in Medienberichten prüfen?",
+            "options": [
+              "Den Auftraggeber der Erhebung",
+              "Die Schriftgröße",
+              "Die Länge des Artikels"
+            ],
+            "answer": 0
+          }
+        ]
+      },
+      {
+        "title": "Sprachbausteine: Formeller Bericht ergänzen",
+        "text": "(1) ___ der hohen Nachfrage nach digitalen Kursen erweitert das Institut sein Online-Angebot. Die Teilnehmenden profitieren (2) ___, dass alle Sitzungen flexibel abrufbar sind.",
+        "questions": [
+          {
+            "q": "Lücke (1): '___ der hohen Nachfrage...'",
+            "options": [
+              "Wegen",
+              "Aufgrund",
+              "Trotzdem"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "Lücke (2): 'profitieren ___, dass...'",
+            "options": [
+              "davon",
+              "darauf",
+              "dafür"
+            ],
+            "answer": 0
+          }
+        ]
+      }
+    ],
+    "hoeren": [
+      {
+        "title": "Hörverstehen: Verbraucherschutz – Abofallen erkennen",
+        "transcript": "Verbraucherzentralen warnen aktuell vor versteckten Kosten bei kostenlosen Probe-Abonnements. Häufig verlängern sich Verträge automatisch um ein ganzes Jahr, wenn man nicht fristgerecht kündigt. Seit einer Gesetzesreform müssen Anbieter in Deutschland zwar einen deutlich sichtbaren Kündigungsbutton bereitstellen, dennoch lohnt sich ein genauer Blick ins Kleingedruckte.",
+        "questions": [
+          {
+            "q": "Was passiert oft bei kostenlosen Probe-Abos?",
+            "options": [
+              "Sie enden automatisch",
+              "Sie verlängern sich automatisch um ein Jahr",
+              "Man bekommt Geld zurück"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "Was müssen Anbieter seit der Gesetzesreform bereitstellen?",
+            "options": [
+              "Eine kostenlose Hotline",
+              "Einen deutlich sichtbaren Kündigungsbutton",
+              "Eine Papier-Rechnung"
+            ],
+            "answer": 1
+          }
+        ]
+      },
+      {
+        "title": "Radiofeature: Bilinguale Kindergärten",
+        "transcript": "In bilingualen Kindergärten sprechen zwei Fachkräfte konsequent jeweils ihre eigene Sprache mit den Kindern – nach dem Prinzip 'eine Person, eine Sprache'. Sprachwissenschaftler beobachten, dass Kinder auf diese Weise beide Sprachen mühelos und ohne Verwirrung im Alltag voneinander trennen.",
+        "questions": [
+          {
+            "q": "Nach welchem Prinzip arbeiten bilinguale Kindergärten oft?",
+            "options": [
+              "Jede Woche eine andere Sprache",
+              "Eine Person, eine Sprache",
+              "Nur morgens Deutsch"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "Was stellen Sprachwissenschaftler fest?",
+            "options": [
+              "Kinder verwechseln die Wörter dauerhaft",
+              "Kinder trennen beide Sprachen mühelos",
+              "Kinder sprechen später"
+            ],
+            "answer": 1
+          }
+        ]
+      }
+    ],
+    "schreiben": {
+      "id": "mock-b2-2-w",
+      "formal": true,
+      "min_words": 130,
+      "prompt": "telc B2 Schriftlicher Ausdruck (Beschwerde): Sie haben für Ihre Firma ein Seminarhotel gebucht, aber der Beamer im Tagungsraum war defekt und das vereinbarte vegetarische Buffet fehlte. Schreiben Sie eine formelle Beschwerde an die Hotelleitung.",
+      "must_include": [
+        "gebucht",
+        "defekt",
+        "Erstattung"
+      ],
+      "model_answer": "Sehr geehrte Damen und Herren, vom 14. bis 15. Oktober haben wir in Ihrem Haus einen Tagungsraum inklusive Technik und Verpflegung für zwanzig Personen gebucht. Leider entsprach die Leistung nicht unserer schriftlichen Vereinbarung: Der Beamer war am ersten Tag defekt, sodass unsere Präsentation um zwei Stunden verschoben werden musste. Darüber hinaus fehlte beim Mittagessen das ausdrücklich bestellte vegetarische Buffet vollständig. Aufgrund dieser erheblichen Beeinträchtigungen bitten wir um eine angemessene teilweise Erstattung des Rechnungsbetrags innerhalb von vierzehn Tagen. Mit freundlichen Grüßen, Sofia Rossi."
+    },
+    "sprechen": [
+      {
+        "prompt": "Teil 2 (Diskussion): 'Sollten Museen und Theater stärker digitalisiert werden (z. B. virtuelle Rundgänge), oder geht dabei das Live-Erlebnis verloren?'",
+        "tip": "Discuss accessibility vs. atmosphere.",
+        "model_answer": "Virtuelle Rundgänge bieten eine wunderbare Möglichkeit, Kultur auch Menschen zugänglich zu machen, die weit entfernt wohnen oder eingeschränkt mobil sind. Dennoch ersetzt kein Bildschirm die besondere Atmosphäre eines echten Theaterabends. Digitale Formate sollten daher als Ergänzung, nicht als Ersatz dienen."
+      },
+      {
+        "prompt": "Teil 3 (Gemeinsame Lösung): Ihre Abteilung soll den Papierverbrauch um 50 Prozent senken. Entwickeln Sie gemeinsam mit Ihrem Kollegen konkrete Maßnahmen.",
+        "tip": "Propose actionable workplace steps and assign responsibilities.",
+        "model_answer": "Um unseren Papierverbrauch zu halbieren, könnten wir zunächst alle internen Protokolle nur noch digital teilen und den Drucker standardmäßig auf doppelseitigen Druck umstellen. Wenn du die IT-Abteilung wegen der Druckereinstellungen ansprichst, erstelle ich eine kurze Checkliste für das Team."
+      }
+    ]
+  }
+]

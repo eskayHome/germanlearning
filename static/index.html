@@ -53,6 +53,7 @@ textarea { width:100%; min-height:140px; font-size:16px; padding:8px; border-rad
   <button data-s="speaking">🗣️ Speaking</button>
   <button data-s="grammar">📐 Grammar</button>
   <button data-s="exams">🎓 Goethe / telc</button>
+  <button data-s="mock_exams">📝 Mock Exams</button>
 </nav>
 <main id="app"><p>Loading…</p></main>
 
@@ -117,7 +118,7 @@ async function render() {
     if (!state.level) return await renderHome(app);
     if (!state.section) return await renderOverview(app);
     app.innerHTML = "<p>Loading…</p>";
-    const fn = { cards, reading, listening, writing, speaking, grammar, exams }[state.section];
+    const fn = { cards, reading, listening, writing, speaking, grammar, exams, mock_exams }[state.section];
     await fn(app);
   } catch (err) {
     app.innerHTML = `<div class="panel"><p class="bad">Could not load this section (${esc(err.message || err)}).</p><button class="btn" id="retry-btn">Retry</button></div>`;
@@ -390,6 +391,97 @@ async function exams(app) {
       <ul>${e.sections.map(s => `<li><b>${esc(s.skill)}:</b> ${esc(s.focus)}</li>`).join("")}</ul>
       ${(e.videos && e.videos.length) ? `<p class="small"><b>🎬 Speaking exam videos:</b> ${e.videos.map(v => `<a href="${esc(v.url)}" target="_blank" rel="noopener">${esc(v.label)}</a>`).join(" · ")}</p>` : ""}
       <p class="small">${esc(e.note)}</p></div>`).join("") || `<div class="panel">No info yet.</div>`;
+}
+
+/* ---------- Mock Exams: full 4-skill exam simulation per level ---------- */
+async function mock_exams(app) {
+  const items = (await data("mock_exams")).filter(i => i.level === state.level);
+  if (!items.length) { app.innerHTML = `<div class="panel">No mock exams for this level yet.</div>`; return; }
+  let mi = 0;
+  const draw = () => {
+    const m = items[mi];
+    const renderQs = (qs, prefix) => qs.map((q, qi) => `
+      <div><b>${esc(q.q)}</b>
+      ${q.options.map((o, oi) => `<button class="opt" data-q="${prefix}-${qi}" data-o="${oi}" data-a="${q.answer}">${esc(o)}</button>`).join("")}
+      </div>`).join("");
+
+    app.innerHTML = `
+      <div class="panel">
+        <div class="row" style="justify-content:space-between;align-items:center">
+          <h3 style="margin:0">${esc(m.title)}</h3>
+          <div class="row">${items.map((x, idx) => `<button class="btn ${idx === mi ? "" : "alt"}" data-msel="${idx}">Exam ${idx + 1}</button>`).join("")}</div>
+        </div>
+        <p class="small">Estimated duration: ${esc(m.duration)} · Pass threshold: 60% · ⏱️ <span id="mtimer">00:00</span> <button class="btn alt" id="mtimer-btn" style="padding:3px 8px;font-size:13px">Start Timer</button></p>
+      </div>
+      ${voiceBarHtml()}
+      <div class="panel">
+        <h3>1. Lesen (Reading)</h3>
+        ${m.lesen.map((part, pi) => `<div style="margin-bottom:14px"><b>${esc(part.title)}</b><p>${esc(part.text)}</p>${renderQs(part.questions, `ml-${pi}`)}</div>`).join("")}
+      </div>
+      <div class="panel">
+        <h3>2. Hören (Listening)</h3>
+        ${m.hoeren.map((part, pi) => `<div style="margin-bottom:14px"><b>${esc(part.title)}</b>
+          <div class="row" style="margin:6px 0"><button class="btn" data-mspeak="${pi}">🔊 Play Audio</button><button class="btn alt" data-mshow="${pi}">Show transcript</button></div>
+          <p class="small" id="mtr-${pi}" style="display:none">${esc(part.transcript)}</p>
+          ${renderQs(part.questions, `mh-${pi}`)}</div>`).join("")}
+      </div>
+      <div class="panel">
+        <h3>3. Schreiben (Writing)</h3>
+        <p>${esc(m.schreiben.prompt)}</p>
+        <p class="small">Minimum ${m.schreiben.min_words} words. ${m.schreiben.formal ? "Formal (Sie)." : "Informal (du)."}</p>
+        <textarea id="mwtext" placeholder="Schreiben Sie hier…"></textarea>
+        <div class="row"><button class="btn alt" id="mwmodel">Show model answer</button></div>
+        <div id="mwres"></div>
+      </div>
+      <div class="panel">
+        <h3>4. Sprechen (Speaking)</h3>
+        ${m.sprechen.map((sp, si) => `<div style="margin-bottom:12px">
+          <p><b>${esc(sp.prompt)}</b></p>
+          <p class="tip">${esc(sp.tip)}</p>
+          <div class="row"><button class="btn alt" data-sspeak="${si}">🔊 Hear model</button><button class="btn alt" data-srev="${si}">Show model</button></div>
+          <p id="mans-${si}" style="display:none"><b>Model:</b> ${esc(sp.model_answer)}</p>
+        </div>`).join("")}
+      </div>
+      <div class="panel">
+        <button class="btn" id="mfinish">Finish & Score Mock Exam</button>
+        <div id="mscore" style="margin-top:10px"></div>
+      </div>`;
+
+    wireVoiceBar(app);
+    wireQuiz(app);
+    let secs = 0, tid = null;
+    $("#mtimer-btn").onclick = () => {
+      if (tid) { clearInterval(tid); tid = null; $("#mtimer-btn").textContent = "Resume Timer"; return; }
+      $("#mtimer-btn").textContent = "Pause Timer";
+      tid = setInterval(() => {
+        if (!document.body.contains($("#mtimer"))) { clearInterval(tid); return; }
+        secs++;
+        const mm = String(Math.floor(secs / 60)).padStart(2, "0");
+        const ss = String(secs % 60).padStart(2, "0");
+        $("#mtimer").textContent = `${mm}:${ss}`;
+      }, 1000);
+    };
+    app.querySelectorAll("[data-msel]").forEach(b => b.onclick = () => { if (tid) clearInterval(tid); mi = +b.dataset.msel; draw(); });
+    app.querySelectorAll("[data-mspeak]").forEach(b => b.onclick = () => speak(m.hoeren[b.dataset.mspeak].transcript));
+    app.querySelectorAll("[data-mshow]").forEach(b => b.onclick = () => { const p = $("#mtr-" + b.dataset.mshow); p.style.display = p.style.display === "none" ? "block" : "none"; });
+    app.querySelectorAll("[data-sspeak]").forEach(b => b.onclick = () => speak(m.sprechen[b.dataset.sspeak].model_answer));
+    app.querySelectorAll("[data-srev]").forEach(b => b.onclick = () => { $("#mans-" + b.dataset.srev).style.display = "block"; });
+    $("#mwmodel").onclick = () => { $("#mwres").innerHTML = `<p><b>Model answer:</b> ${esc(m.schreiben.model_answer)}</p>`; };
+    $("#mfinish").onclick = async () => {
+      const groups = new Set([...app.querySelectorAll(".opt")].map(o => o.dataset.q));
+      let right = 0;
+      groups.forEach(g => { if (app.querySelector(`.opt.right[data-q="${g}"]`)) right++; });
+      const r = await fetch("/api/check-writing", { method: "POST", headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ id: m.schreiben.id, text: $("#mwtext").value }) });
+      const wd = await r.json();
+      const total = groups.size + 1;
+      const pts = right + (wd.passed ? 1 : 0);
+      const pct = Math.round((pts / total) * 100);
+      $("#mwres").innerHTML = `<p>Words: ${wd.word_count} / ${wd.min_words} · <span class="${wd.passed ? "ok" : "bad"}">${wd.passed ? "Writing passed ✔" : "Needs work"}</span></p>${wd.tips.map(x => `<p class="tip">• ${esc(x)}</p>`).join("")}`;
+      $("#mscore").innerHTML = `<p class="${pct >= 60 ? "ok" : "bad"}" style="font-size:18px">Total Score: ${pts} / ${total} (${pct}%) — ${pct >= 60 ? "Passed ✔" : "Keep practising (need 60%)"}</p>`;
+    };
+  };
+  draw();
 }
 
 /* ---------- Level selection (home) and level overview ---------- */
