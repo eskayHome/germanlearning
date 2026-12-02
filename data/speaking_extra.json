@@ -1,6 +1,254 @@
 [
-  {"id":"s-a1-4","level":"A1","prompt":"Sagen Sie, wie alt Sie sind und wo Sie arbeiten.","model_answer":"Ich bin 28 Jahre alt. Ich arbeite in einem Krankenhaus.","tip":"Use 'Ich bin … Jahre alt' and 'Ich arbeite in/bei …'."},
-  {"id":"s-a2-4","level":"A2","prompt":"Sprechen Sie über Ihr Hobby: Was machen Sie gern in der Freizeit und warum?","model_answer":"Ich spiele sehr gern Fußball, weil ich dabei Freunde treffe und Sport mache.","tip":"Use 'gern' with a verb and 'weil' to give a reason."},
-  {"id":"s-b1-3","level":"B1","prompt":"Sie diskutieren über Umweltschutz. Sagen Sie Ihre Meinung und begründen Sie sie: Sollte man Plastiktüten verbieten?","model_answer":"Meiner Meinung nach sollte man Plastiktüten verbieten, weil sie viel Müll verursachen. Allerdings müssen die Menschen auch Alternativen haben.","tip":"Use 'meiner Meinung nach' and 'allerdings'."},
-  {"id":"s-b2-3","level":"B2","prompt":"Halten Sie einen kurzen Vortrag: Welche Rolle spielt Social Media für junge Menschen? Nennen Sie Chancen und Risiken.","model_answer":"Ich möchte kurz auf die Rolle sozialer Medien eingehen. Einerseits ermöglichen sie den Kontakt zu Menschen weltweit. Andererseits besteht die Gefahr, dass junge Menschen zu viel Zeit online verbringen. Abschließend halte ich Medienkompetenz für den wichtigsten Schutz.","tip":"Structure your talk with einerseits/andererseits and end with a clear conclusion."}
+  {
+    "id": "s-a1-4",
+    "level": "A1",
+    "prompt": "Sagen Sie, wie alt Sie sind und wo Sie arbeiten.",
+    "model_answer": "Ich bin 28 Jahre alt. Ich arbeite in einem Krankenhaus.",
+    "tip": "Use 'Ich bin … Jahre alt' and 'Ich arbeite in/bei …'."
+  },
+  {
+    "id": "s-a2-4",
+    "level": "A2",
+    "prompt": "Sprechen Sie über Ihr Hobby: Was machen Sie gern in der Freizeit und warum?",
+    "model_answer": "Ich spiele sehr gern Fußball, weil ich dabei Freunde treffe und Sport mache.",
+    "tip": "Use 'gern' with a verb and 'weil' to give a reason."
+  },
+  {
+    "id": "s-b1-3",
+    "level": "B1",
+    "prompt": "Sie diskutieren über Umweltschutz. Sagen Sie Ihre Meinung und begründen Sie sie: Sollte man Plastiktüten verbieten?",
+    "model_answer": "Meiner Meinung nach sollte man Plastiktüten verbieten, weil sie viel Müll verursachen. Allerdings müssen die Menschen auch Alternativen haben.",
+    "tip": "Use 'meiner Meinung nach' and 'allerdings'."
+  },
+  {
+    "id": "s-b2-3",
+    "level": "B2",
+    "prompt": "Halten Sie einen kurzen Vortrag: Welche Rolle spielt Social Media für junge Menschen? Nennen Sie Chancen und Risiken.",
+    "model_answer": "Ich möchte kurz auf die Rolle sozialer Medien eingehen. Einerseits ermöglichen sie den Kontakt zu Menschen weltweit. Andererseits besteht die Gefahr, dass junge Menschen zu viel Zeit online verbringen. Abschließend halte ich Medienkompetenz für den wichtigsten Schutz.",
+    "tip": "Structure your talk with einerseits/andererseits and end with a clear conclusion."
+  },
+  {
+    "id": "s-a1-5",
+    "level": "A1",
+    "prompt": "Teil 1 (Sich vorstellen): Nennen Sie Ihren Namen, Ihr Alter, Ihr Land, Ihren Wohnort, Ihre Sprachen und Ihren Beruf.",
+    "model_answer": "Guten Tag! Ich heiße David, ich bin 28 Jahre alt. Ich komme aus Indien und wohne jetzt in München. Ich spreche Englisch, Hindi und ein bisschen Deutsch. Ich arbeite als Informatiker.",
+    "tip": "Cover all 6 Goethe/telc Teil 1 points in short, clear sentences."
+  },
+  {
+    "id": "s-a1-6",
+    "level": "A1",
+    "prompt": "Teil 1 (Buchstabieren & Zahlen): Buchstabieren Sie Ihren Nachnamen und sagen Sie Ihre Telefonnummer.",
+    "model_answer": "Mein Nachname ist Weber: W – E – B – E – R. Meine Telefonnummer ist null-eins-sieben-eins, vier-fünf-sechs-sieben.",
+    "tip": "Practise saying single digits clearly (0 = null, 2 = zwo/zwei) and German letter names."
+  },
+  {
+    "id": "s-a1-7",
+    "level": "A1",
+    "prompt": "Teil 2 (Themenkarte: Essen & Trinken – Stichwort 'Lieblingsessen'): Stellen Sie eine Frage und antworten Sie.",
+    "model_answer": "Was ist dein Lieblingsessen? – Mein Lieblingsessen ist Pizza mit Tomaten und Käse.",
+    "tip": "Keep the question simple: 'Was ist Ihr/dein...?' or 'Essen Sie gern...?'"
+  },
+  {
+    "id": "s-a1-8",
+    "level": "A1",
+    "prompt": "Teil 2 (Themenkarte: Einkaufen – Stichwort 'Supermarkt'): Fragen Sie, wann und wo der Partner einkauft.",
+    "model_answer": "Wann kaufst du im Supermarkt ein? – Ich kaufe meistens am Samstagmorgen im Supermarkt ein.",
+    "tip": "Use 'Wann', 'Wo', or 'Wie oft' with separable verb 'einkaufen' (kaufst ... ein)."
+  },
+  {
+    "id": "s-a1-9",
+    "level": "A1",
+    "prompt": "Teil 2 (Themenkarte: Arbeit & Beruf – Stichwort 'Arbeitszeit'): Fragen Sie nach der Arbeitszeit.",
+    "model_answer": "Wann arbeiten Sie? – Ich arbeite von Montag bis Freitag, von neun bis siebzehn Uhr.",
+    "tip": "Use 'von ... bis ... Uhr' for working hours."
+  },
+  {
+    "id": "s-a1-10",
+    "level": "A1",
+    "prompt": "Teil 2 (Themenkarte: Wochenende – Stichwort 'Sport'): Fragen Sie, was der Partner am Wochenende macht.",
+    "model_answer": "Machst du am Wochenende Sport? – Ja, am Sonntag spiele ich Fußball oder gehe schwimmen.",
+    "tip": "Use 'am Wochenende' and a hobby/sport verb."
+  },
+  {
+    "id": "s-a1-11",
+    "level": "A1",
+    "prompt": "Teil 3 (Eine Bitte formulieren – Karte 'Fenster'): Bitten Sie Ihren Partner höflich, das Fenster zu öffnen.",
+    "model_answer": "Können Sie bitte das Fenster öffnen? Es ist sehr warm hier. – Ja, gern!",
+    "tip": "Start with 'Können Sie bitte...' or 'Öffnen Sie bitte...'."
+  },
+  {
+    "id": "s-a1-12",
+    "level": "A1",
+    "prompt": "Teil 3 (Eine Bitte formulieren – Karte 'Kugelschreiber / Stift'): Bitten Sie um einen Stift.",
+    "model_answer": "Entschuldigung, haben Sie einen Stift für mich? – Ja, bitte schön, hier ist ein Stift.",
+    "tip": "Use 'Haben Sie...' or 'Kann ich bitte einen Stift haben?'"
+  },
+  {
+    "id": "s-a1-13",
+    "level": "A1",
+    "prompt": "Teil 3 (Eine Bitte formulieren): Sie verstehen jemanden nicht. Bitten Sie darum, langsamer zu sprechen.",
+    "model_answer": "Entschuldigung, ich verstehe das nicht. Können Sie bitte langsamer sprechen?",
+    "tip": "Very useful both in the exam and in real life: 'Können Sie bitte langsamer sprechen?'"
+  },
+  {
+    "id": "s-a1-14",
+    "level": "A1",
+    "prompt": "Teil 3 (Auf eine Bitte reagieren): Jemand fragt: 'Können Sie mir bitte helfen?' Antworten Sie höflich.",
+    "model_answer": "Ja, natürlich! Gern! Was brauchen Sie?",
+    "tip": "Positive answers: 'Ja, gern!', 'Kein Problem!', 'Natürlich!'."
+  },
+  {
+    "id": "s-a2-5",
+    "level": "A2",
+    "prompt": "Teil 1 (Fragen zur Person – Stichwort 'Wohnen'): Fragen Sie Ihren Partner nach seiner Wohnung und antworten Sie selbst.",
+    "model_answer": "Wie wohnen Sie? – Ich wohne mit meiner Familie in einer Dreizimmerwohnung im zweiten Stock. Wir haben auch einen kleinen Balkon.",
+    "tip": "Ask a W-question ('Wo/Wie wohnen Sie?') and give 2–3 details in your answer."
+  },
+  {
+    "id": "s-a2-6",
+    "level": "A2",
+    "prompt": "Teil 1 (Fragen zur Person – Stichwort 'Deutsch lernen'): Fragen Sie, seit wann und warum der Partner Deutsch lernt.",
+    "model_answer": "Seit wann lernen Sie Deutsch und warum? – Ich lerne seit acht Monaten Deutsch, weil ich hier arbeiten und studieren möchte.",
+    "tip": "Use 'seit + Dativ' and a 'weil' clause with the verb at the end."
+  },
+  {
+    "id": "s-a2-7",
+    "level": "A2",
+    "prompt": "Teil 2 (Monolog – Thema 'Mein letzter Urlaub'): Sprechen Sie über: Wohin? Mit wem? Wie lange? Was haben Sie gemacht?",
+    "model_answer": "Letzten Sommer bin ich mit meiner Familie für zehn Tage nach Italien gefahren. Wir haben in einem kleinen Hotel am Meer gewohnt. Jeden Tag sind wir geschwommen und haben gutes Essen probiert. Der Urlaub war wunderschön!",
+    "tip": "Use the Perfekt tense (bin gefahren, haben gewohnt, sind geschwommen) and cover all 4 points."
+  },
+  {
+    "id": "s-a2-8",
+    "level": "A2",
+    "prompt": "Teil 2 (Monolog – Thema 'Mein Beruf / Meine Arbeit'): Sprechen Sie über: Was machen Sie? Arbeitszeit? Kollegen? Was gefällt Ihnen?",
+    "model_answer": "Ich arbeite als Techniker in einer großen Firma. Meine Arbeitszeit ist von acht bis sechzehn Uhr dreißig. Meine Kollegen sind sehr hilfsbereit, und mir gefällt besonders, dass die Arbeit abwechslungsreich ist.",
+    "tip": "Connect ideas with 'und', 'deshalb', or 'weil'."
+  },
+  {
+    "id": "s-a2-9",
+    "level": "A2",
+    "prompt": "Teil 2 (Monolog – Thema 'Einkaufen & Geld'): Sprechen Sie über: Wo kaufen Sie ein? Wie oft? Wie bezahlen Sie? Was kaufen Sie gern?",
+    "model_answer": "Ich kaufe zweimal pro Woche im Supermarkt um die Ecke ein, weil es dort schnell geht. Obst und Gemüse hole ich lieber auf dem Markt. Meistens bezahle ich mit Karte, weil ich selten Bargeld dabei habe.",
+    "tip": "Mention frequency ('zweimal pro Woche') and give a reason with 'weil'."
+  },
+  {
+    "id": "s-a2-10",
+    "level": "A2",
+    "prompt": "Teil 2 (Monolog – Thema 'Gesundheit & Sport'): Sprechen Sie über: Welchen Sport machen Sie? Wie oft? Warum ist das gesund?",
+    "model_answer": "Um fit zu bleiben, gehe ich dreimal in der Woche joggen und fahre viel Fahrrad. Wenn das Wetter schlecht ist, gehe ich ins Schwimmbad. Nach dem Sport fühle ich mich immer energievoll und schlafe besser.",
+    "tip": "Use 'wenn' for conditions and 'immer / meistens' for habits."
+  },
+  {
+    "id": "s-a2-11",
+    "level": "A2",
+    "prompt": "Teil 3 (Gemeinsam etwas planen): Sie möchten am Samstag zusammen einen Ausflug machen. Machen Sie Vorschläge (Wohin? Wann treffen? Wie fahren? Was mitnehmen?).",
+    "model_answer": "Wollen wir am Samstag einen Ausflug an den See machen? Wir könnten um 10 Uhr mit dem Zug fahren. Ich bringe belegte Brote mit, und du könntest Getränke mitnehmen. Passt dir das?",
+    "tip": "Use 'Wollen wir...?', 'Wir könnten...', 'Ich schlage vor...', and ask 'Passt dir das?'."
+  },
+  {
+    "id": "s-a2-12",
+    "level": "A2",
+    "prompt": "Teil 3 (Gemeinsam etwas planen): Ihr gemeinsamer Kollege hat Geburtstag. Planen Sie ein Geschenk und eine kleine Feier im Büro.",
+    "model_answer": "Am Freitag hat Thomas Geburtstag. Was sollen wir ihm schenken? Ich finde ein Buch oder einen Gutschein gut. Wir könnten in der Mittagspause zusammen Kaffee und Kuchen essen.",
+    "tip": "Make a suggestion and ask your partner for their opinion ('Was findest du?')."
+  },
+  {
+    "id": "s-a2-13",
+    "level": "A2",
+    "prompt": "Teil 3 (Gemeinsam etwas planen): Sie wollen zusammen für die Deutschprüfung lernen. Einigen Sie sich auf Tag, Uhrzeit, Ort und Themen.",
+    "model_answer": "Sollen wir am Mittwoch nach dem Kurs zusammen lernen? Wir können in die Bibliothek gehen, weil es dort ruhig ist. Zuerst üben wir Hören und danach sprechen wir gemeinsam.",
+    "tip": "Propose a concrete day, place, and study plan."
+  },
+  {
+    "id": "s-a2-14",
+    "level": "A2",
+    "prompt": "Teil 3 (Auf einen Vorschlag reagieren): Ihr Partner schlägt vor, am Sonntag um 7 Uhr morgens wandern zu gehen. Reagieren Sie höflich und machen Sie einen Gegenvorschlag.",
+    "model_answer": "Um 7 Uhr morgens ist mir leider zu früh, weil ich am Sonntag gern ausschlafe. Könnten wir uns vielleicht um 10 Uhr treffen? Dann haben wir trotzdem genug Zeit für die Wanderung.",
+    "tip": "Politely decline with a reason ('ist mir zu früh, weil...') and offer an alternative ('Könnten wir vielleicht...?')."
+  },
+  {
+    "id": "s-b1-4",
+    "level": "B1",
+    "prompt": "Teil 1 (Gemeinsam etwas planen): Ihr Deutschkurs ist bald zu Ende. Planen Sie zusammen mit Ihrem Partner ein Abschiedsfest (Wann? Wo? Essen/Musik? Wer lädt die Lehrerin ein?).",
+    "model_answer": "Unser Kurs endet nächste Woche – sollen wir am Freitagabend ein Abschiedsfest organisieren? Ich schlage vor, wir treffen uns im Park oder bei mir zu Hause, falls es regnet. Jeder könnte etwas zu essen mitbringen, und ich kümmere mich um die Musik. Wer fragt unsere Lehrerin Frau Becker?",
+    "tip": "Use collaborative phrases: 'Sollen wir...?', 'Was hältst du davon?', 'Ich kümmere mich um...'."
+  },
+  {
+    "id": "s-b1-5",
+    "level": "B1",
+    "prompt": "Teil 2 (Präsentation): Thema 'Einkaufen im Internet oder im Geschäft?' (Eigene Erfahrungen, Situation im Heimatland, Vor- und Nachteile, eigene Meinung).",
+    "model_answer": "In meiner Präsentation geht es um Online-Shopping im Vergleich zum Einkaufen im Geschäft. Ich selbst bestelle Bücher und Technik gern online, aber Kleidung probiere ich lieber im Laden an. In meinem Heimatland wird Online-Shopping immer beliebter, besonders in den Großstädten. Ein Vorteil des Internets ist die große Auswahl rund um die Uhr; ein Nachteil ist der viele Verpackungsmüll. Insgesamt finde ich eine Mischung aus beiden am besten.",
+    "tip": "Follow the 4-part Goethe B1 structure: Introduction → Experience/Home country → Pros & Cons → Conclusion."
+  },
+  {
+    "id": "s-b1-6",
+    "level": "B1",
+    "prompt": "Teil 2 (Präsentation): Thema 'Brauchen wir heute noch Fremdsprachen, wenn es Übersetzungs-Apps gibt?'",
+    "model_answer": "Ich möchte heute darüber sprechen, ob man trotz moderner Apps noch Fremdsprachen lernen sollte. Im Urlaub sind Übersetzungs-Apps zwar sehr praktisch, wenn man schnell etwas fragen muss. Allerdings ersetzen sie kein echtes Gespräch, denn beim Sprachenlernen versteht man auch die Kultur und baut Vertrauen auf. Deshalb bin ich überzeugt, dass Fremdsprachen auch in Zukunft unverzichtbar bleiben.",
+    "tip": "Use 'zwar … aber/allerdings' to contrast apps with real communication."
+  },
+  {
+    "id": "s-b1-7",
+    "level": "B1",
+    "prompt": "Teil 2 (Präsentation): Thema 'Umweltschutz im Alltag – Was kann jeder Einzelne tun?'",
+    "model_answer": "Mein Thema ist Umweltschutz im Alltag. Ich versuche selbst, Müll zu trennen und öfter mit dem Fahrrad statt mit dem Auto zu fahren. In meinem Heimatland wird das Thema Recycling inzwischen immer ernster genommen. Einerseits denken manche, dass eine einzelne Person wenig ändern kann; andererseits summieren sich viele kleine Schritte. Meiner Meinung nach sollte jeder dort anfangen, wo es im Alltag leicht möglich ist.",
+    "tip": "Give concrete personal examples ('Müll trennen', 'Fahrrad fahren')."
+  },
+  {
+    "id": "s-b1-8",
+    "level": "B1",
+    "prompt": "Teil 3 (Rückmeldung & Nachfragen): Ihr Partner hat gerade eine Präsentation über 'Gesunde Ernährung' gehalten. Bedanken Sie sich und stellen Sie eine weiterführende Frage.",
+    "model_answer": "Vielen Dank für deine interessante Präsentation! Du hast gesagt, dass du selten Fast Food isst. Mich würde interessieren: Wie schaffst du es im stressigen Arbeitsalltag, regelmäßig frisch zu kochen?",
+    "tip": "Always compliment one specific point before asking your follow-up question."
+  },
+  {
+    "id": "s-b1-9",
+    "level": "B1",
+    "prompt": "Teil 1 (Gemeinsam etwas planen): Ein Freund aus dem Ausland besucht Ihre Stadt für zwei Tage. Planen Sie gemeinsam das Programm.",
+    "model_answer": "Am Samstagvormittag könnten wir zuerst eine Stadtführung machen, damit er die wichtigsten Sehenswürdigkeiten sieht. Mittags gehen wir in ein traditionelles Restaurant. Was könnten wir am Nachmittag unternehmen – lieber ins Museum oder eine Bootsfahrt machen?",
+    "tip": "Structure by time ('am Vormittag', 'mittags', 'am Nachmittag') and ask for agreement."
+  },
+  {
+    "id": "s-b2-4",
+    "level": "B2",
+    "prompt": "Teil 1 (Vortrag, ca. 4 Min.): Thema 'Lebenslanges Lernen – Pflicht oder Chance?' Stellen Sie verschiedene Möglichkeiten vor und bewerten Sie Vor- und Nachteile.",
+    "model_answer": "In meinem Vortrag befasse ich mich mit der Bedeutung des lebenslangen Lernens. Angesichts rascher digitaler Veränderungen reicht eine einzige Ausbildung heute kaum noch aus. Es gibt vielfältige Möglichkeiten: von betrieblichen Fortbildungen über Online-Kurse bis hin zu Sprachtandems. Ein wesentlicher Vorteil liegt darin, beruflich flexibel zu bleiben und neue Perspektiven zu gewinnen. Ein Nachteil besteht jedoch im hohen Zeitaufwand neben Familie und Vollzeitjob. Abschließend lässt sich sagen, dass Weiterbildung eine große Chance darstellt, sofern Arbeitgeber ausreichend zeitliche Freiräume schaffen.",
+    "tip": "Use B2 discourse markers: 'In meinem Vortrag befasse ich mich mit…', 'Ein wesentlicher Vorteil liegt darin…', 'Abschließend lässt sich sagen…'."
+  },
+  {
+    "id": "s-b2-5",
+    "level": "B2",
+    "prompt": "Teil 1 (Vortrag): Thema 'Autofreie Innenstädte – sinnvoll für Lebensqualität und Handel?' Wägen Sie Argumente für Anwohner, Pendler und Geschäfte ab.",
+    "model_answer": "Immer mehr Großstädte diskutieren über autofreie Innenstädte. Einerseits steigt dadurch die Lebensqualität erheblich: Weniger Lärm und bessere Luft machen Plätze für Cafés und Familien attraktiver. Andererseits befürchten Einzelhändler Umsatzeinbußen, und Pendler aus dem Umland brauchen zunächst verlässliche Alternativen wie Park-and-Ride-Anlagen. Meiner Ansicht nach gelingt eine Verkehrswende nur, wenn zuvor der öffentliche Nahverkehr deutlich ausgebaut wird.",
+    "tip": "Address multiple stakeholders (residents, commuters, shops) for a strong B2 score."
+  },
+  {
+    "id": "s-b2-6",
+    "level": "B2",
+    "prompt": "Teil 2 (Diskussion): 'Sollte Werbung für ungesunde Lebensmittel, die sich an Kinder richtet, verboten werden?' Vertreten Sie Ihren Standpunkt und reagieren Sie auf Gegenargumente.",
+    "model_answer": "Ich bin eindeutig für eine strenge Begrenzung solcher Werbung, da Kinder den Einfluss von Marketing noch nicht kritisch einordnen können. Zwar wird oft argumentiert, dass allein die Eltern die Verantwortung tragen, doch stehen diese im Supermarkt unter enormem Druck. Ein Werbeverbot würde Familien spürbar entlasten und langfristig Gesundheitskosten senken.",
+    "tip": "Acknowledge the counter-argument with 'Zwar wird oft argumentiert, dass…, doch…'."
+  },
+  {
+    "id": "s-b2-7",
+    "level": "B2",
+    "prompt": "Teil 2 (Diskussion): 'Sollten Hochschulen komplett auf digitale Prüfungen umstellen oder an Präsenzklausuren festhalten?'",
+    "model_answer": "Aus meiner Sicht spricht vieles für eine Kombination aus beiden Formaten. Digitale Prüfungen sparen Papier und lassen sich schneller auswerten, bergen allerdings technische Risiken sowie Täuschungsversuche. Bei mündlichen oder komplexen schriftlichen Prüfungen bietet die Präsenz vor Ort nach wie vor mehr Chancengleichheit. Daher plädiere ich für ein hybrides Prüfungskonzept.",
+    "tip": "Use precise B2 verbs/nouns: 'Chancengleichheit', 'plädiere ich für', 'bergen Risiken'."
+  },
+  {
+    "id": "s-b2-8",
+    "level": "B2",
+    "prompt": "Teil 2 (Diskussion / Kompromiss): Sie und Ihr Kollege müssen entscheiden, ob das jährliche Firmenbudget eher in ein Sommerfest oder in ergonomische Büroausstattung investiert wird.",
+    "model_answer": "Ich verstehe deinen Punkt, dass ein Sommerfest den Teamzusammenhalt stärkt. Gleichzeitig klagen viele Kolleginnen über Rückenschmerzen, weshalb ergonomische Stühle langfristig wichtiger sind. Könnten wir einen Kompromiss finden, indem wir den Großteil des Budgets in die Ausstattung investieren und zusätzlich ein kleineres, kostengünstiges Team-Picknick organisieren?",
+    "tip": "Validate your partner's view first, then propose a concrete compromise."
+  },
+  {
+    "id": "s-b2-9",
+    "level": "B2",
+    "prompt": "Teil 1 (Vortrag): Thema 'Tourismus – Wirtschaftsmotor oder Belastung für beliebte Reiseziele?'",
+    "model_answer": "Der Massentourismus stellt viele Regionen vor ein Dilemma. Einerseits schafft er tausende Arbeitsplätze und sichert das Einkommen ganzer Städte. Andererseits steigen durch Ferienwohnungen die Mieten für Einheimische, und empfindliche Naturgebiete werden stark belastet. Nachhaltige Konzepte wie Besucherbegrenzungen in der Hauptsaison könnten helfen, beide Interessen ins Gleichgewicht zu bringen.",
+    "tip": "Present the dilemma clearly and end with a balanced solution."
+  }
 ]

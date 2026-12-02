@@ -1,6 +1,782 @@
 [
-  {"id":"l-a1-3","level":"A1","title":"Telefonat mit Freundin","transcript":"Hallo Anna, hier ist Lisa. Hast du heute Zeit? Wir können um drei Uhr ins Café gehen. Ich bringe meinen Hund mit.","questions":[{"q":"Um wie viel Uhr treffen sie sich?","options":["um zwei Uhr","um drei Uhr","um vier Uhr"],"answer":1},{"q":"Was bringt Lisa mit?","options":["ihren Hund","ein Buch","Kuchen"],"answer":0}]},
-  {"id":"l-a2-3","level":"A2","title":"Ansage im Kaufhaus","transcript":"Liebe Kundinnen und Kunden, das Kaufhaus schließt heute eine Stunde früher, um neunzehn Uhr. Die Kasse im Erdgeschoss ist bis dahin geöffnet.","questions":[{"q":"Wann schließt das Kaufhaus heute?","options":["um achtzehn Uhr","um neunzehn Uhr","um zwanzig Uhr"],"answer":1},{"q":"Wo ist die Kasse?","options":["im Keller","im Erdgeschoss","im dritten Stock"],"answer":1}]},
-  {"id":"l-b1-3","level":"B1","title":"Radio: Tipps für den Urlaub","transcript":"Wenn Sie in diesem Sommer verreisen möchten, sollten Sie früh buchen. Die Preise steigen nämlich kurz vor den Schulferien deutlich. Außerdem empfehlen wir, eine Reiseversicherung abzuschließen.","questions":[{"q":"Wann sollte man laut Sprecher buchen?","options":["spät","früh","gar nicht"],"answer":1},{"q":"Was wird empfohlen?","options":["eine Reiseversicherung","ein neues Auto","mehr Gepäck"],"answer":0}]},
-  {"id":"l-b2-3","level":"B2","title":"Diskussion über Homeschooling","transcript":"Befürworter argumentieren, dass Kinder zu Hause individueller gefördert werden. Kritiker entgegnen jedoch, dass der soziale Austausch in der Schule unersetzlich ist. Ob sich beide Positionen vereinbaren lassen, hängt stark davon ab, wie gut Eltern pädagogisch vorbereitet sind.","questions":[{"q":"Was sagen die Befürworter?","options":["Kinder werden individueller gefördert.","Schule ist überflüssig.","Kinder lernen weniger."],"answer":0},{"q":"Wovon hängt die Vereinbarkeit laut Sprecher ab?","options":["vom Wetter","von der pädagogischen Vorbereitung der Eltern","vom Einkommen"],"answer":1}]}
+  {
+    "id": "l-a1-3",
+    "level": "A1",
+    "title": "Telefonat mit Freundin",
+    "transcript": "Hallo Anna, hier ist Lisa. Hast du heute Zeit? Wir können um drei Uhr ins Café gehen. Ich bringe meinen Hund mit.",
+    "questions": [
+      {
+        "q": "Um wie viel Uhr treffen sie sich?",
+        "options": [
+          "um zwei Uhr",
+          "um drei Uhr",
+          "um vier Uhr"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Was bringt Lisa mit?",
+        "options": [
+          "ihren Hund",
+          "ein Buch",
+          "Kuchen"
+        ],
+        "answer": 0
+      }
+    ]
+  },
+  {
+    "id": "l-a2-3",
+    "level": "A2",
+    "title": "Ansage im Kaufhaus",
+    "transcript": "Liebe Kundinnen und Kunden, das Kaufhaus schließt heute eine Stunde früher, um neunzehn Uhr. Die Kasse im Erdgeschoss ist bis dahin geöffnet.",
+    "questions": [
+      {
+        "q": "Wann schließt das Kaufhaus heute?",
+        "options": [
+          "um achtzehn Uhr",
+          "um neunzehn Uhr",
+          "um zwanzig Uhr"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Wo ist die Kasse?",
+        "options": [
+          "im Keller",
+          "im Erdgeschoss",
+          "im dritten Stock"
+        ],
+        "answer": 1
+      }
+    ]
+  },
+  {
+    "id": "l-b1-3",
+    "level": "B1",
+    "title": "Radio: Tipps für den Urlaub",
+    "transcript": "Wenn Sie in diesem Sommer verreisen möchten, sollten Sie früh buchen. Die Preise steigen nämlich kurz vor den Schulferien deutlich. Außerdem empfehlen wir, eine Reiseversicherung abzuschließen.",
+    "questions": [
+      {
+        "q": "Wann sollte man laut Sprecher buchen?",
+        "options": [
+          "spät",
+          "früh",
+          "gar nicht"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Was wird empfohlen?",
+        "options": [
+          "eine Reiseversicherung",
+          "ein neues Auto",
+          "mehr Gepäck"
+        ],
+        "answer": 0
+      }
+    ]
+  },
+  {
+    "id": "l-b2-3",
+    "level": "B2",
+    "title": "Diskussion über Homeschooling",
+    "transcript": "Befürworter argumentieren, dass Kinder zu Hause individueller gefördert werden. Kritiker entgegnen jedoch, dass der soziale Austausch in der Schule unersetzlich ist. Ob sich beide Positionen vereinbaren lassen, hängt stark davon ab, wie gut Eltern pädagogisch vorbereitet sind.",
+    "questions": [
+      {
+        "q": "Was sagen die Befürworter?",
+        "options": [
+          "Kinder werden individueller gefördert.",
+          "Schule ist überflüssig.",
+          "Kinder lernen weniger."
+        ],
+        "answer": 0
+      },
+      {
+        "q": "Wovon hängt die Vereinbarkeit laut Sprecher ab?",
+        "options": [
+          "vom Wetter",
+          "von der pädagogischen Vorbereitung der Eltern",
+          "vom Einkommen"
+        ],
+        "answer": 1
+      }
+    ]
+  },
+  {
+    "id": "l-a1-4",
+    "level": "A1",
+    "title": "Durchsage am Flughafen",
+    "transcript": "Achtung, eine Durchsage für alle Passagiere nach Wien: Der Flug LH 412 hat zwanzig Minuten Verspätung. Der Abflug ist jetzt um 14 Uhr 40 von Gate B 12.",
+    "questions": [
+      {
+        "q": "Wohin geht der Flug?",
+        "options": [
+          "Nach Zürich",
+          "Nach Wien",
+          "Nach Berlin"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Von welchem Gate fliegt das Flugzeug ab?",
+        "options": [
+          "Gate B 12",
+          "Gate A 20",
+          "Gate C 14"
+        ],
+        "answer": 0
+      }
+    ]
+  },
+  {
+    "id": "l-a1-5",
+    "level": "A1",
+    "title": "Im Supermarkt – Angebot",
+    "transcript": "Liebe Kunden, heute haben wir ein besonderes Angebot in der Obstabteilung: Ein Kilo rote Äpfel kostet nur ein Euro neunzig, und frische Bananen kosten ein Euro zwanzig.",
+    "questions": [
+      {
+        "q": "Was kostet ein Kilo Äpfel heute?",
+        "options": [
+          "1,20 Euro",
+          "1,90 Euro",
+          "2,10 Euro"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Wo gibt es das Angebot?",
+        "options": [
+          "An der Kasse",
+          "In der Bäckerei",
+          "In der Obstabteilung"
+        ],
+        "answer": 2
+      }
+    ]
+  },
+  {
+    "id": "l-a1-6",
+    "level": "A1",
+    "title": "Anrufbeantworter – Zahnarzt",
+    "transcript": "Guten Tag, hier spricht die Praxis Dr. Sommer. Herr Klein, Ihr Termin am Mittwoch um 10 Uhr muss leider verschoben werden. Können Sie am Donnerstag um 15 Uhr kommen? Bitte rufen Sie uns unter 45678 zurück.",
+    "questions": [
+      {
+        "q": "Wann soll der neue Termin sein?",
+        "options": [
+          "Mittwoch um 10 Uhr",
+          "Donnerstag um 15 Uhr",
+          "Freitag um 15 Uhr"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Was soll Herr Klein tun?",
+        "options": [
+          "Sofort kommen",
+          "Eine E-Mail schreiben",
+          "Zurückrufen"
+        ],
+        "answer": 2
+      }
+    ]
+  },
+  {
+    "id": "l-a1-7",
+    "level": "A1",
+    "title": "Im Hotel an der Rezeption",
+    "transcript": "Guten Abend! Ich habe ein Einzelzimmer auf den Namen Bauer reserviert. – Ja, Herr Bauer, drei Nächte mit Frühstück. Hier ist Ihr Schlüssel für Zimmer 204 im zweiten Stock. Frühstück gibt es von 7 bis 10 Uhr.",
+    "questions": [
+      {
+        "q": "Wie lange bleibt Herr Bauer?",
+        "options": [
+          "zwei Nächte",
+          "drei Nächte",
+          "vier Nächte"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Wann gibt es Frühstück?",
+        "options": [
+          "Von 6 bis 9 Uhr",
+          "Von 7 bis 10 Uhr",
+          "Von 8 bis 11 Uhr"
+        ],
+        "answer": 1
+      }
+    ]
+  },
+  {
+    "id": "l-a1-8",
+    "level": "A1",
+    "title": "Auf der Post",
+    "transcript": "Guten Tag, ich möchte dieses Paket nach Italien schicken. Wie viel kostet das? – Moment, es wiegt zwei Kilo. Das kostet neun Euro fünfzig. Möchten Sie bar oder mit Karte zahlen? – Mit Karte, bitte.",
+    "questions": [
+      {
+        "q": "Wohin geht das Paket?",
+        "options": [
+          "Nach Frankreich",
+          "Nach Italien",
+          "Nach Polen"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Wie bezahlt der Kunde?",
+        "options": [
+          "Bar",
+          "Mit Karte",
+          "Gar nicht"
+        ],
+        "answer": 1
+      }
+    ]
+  },
+  {
+    "id": "l-a1-9",
+    "level": "A1",
+    "title": "Wetterbericht",
+    "transcript": "Und hier ist das Wetter für morgen: Im Norden regnet es am Vormittag bei 12 Grad. Im Süden bleibt es trocken und sonnig mit Temperaturen bis 21 Grad.",
+    "questions": [
+      {
+        "q": "Wie wird das Wetter im Norden?",
+        "options": [
+          "Sonnig und warm",
+          "Es regnet",
+          "Es schneit"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Wie warm wird es im Süden?",
+        "options": [
+          "12 Grad",
+          "18 Grad",
+          "21 Grad"
+        ],
+        "answer": 2
+      }
+    ]
+  },
+  {
+    "id": "l-a1-10",
+    "level": "A1",
+    "title": "Im Bekleidungsgeschäft",
+    "transcript": "Entschuldigung, haben Sie diese blaue Jacke auch in Größe M? – Einen Moment, ich schaue nach. Ja, hier ist noch eine in Größe M. Die Umkleidekabinen sind dort links.",
+    "questions": [
+      {
+        "q": "Welche Größe sucht die Kundin?",
+        "options": [
+          "Größe S",
+          "Größe M",
+          "Größe L"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Wo sind die Umkleidekabinen?",
+        "options": [
+          "Dort links",
+          "Dort rechts",
+          "Im ersten Stock"
+        ],
+        "answer": 0
+      }
+    ]
+  },
+  {
+    "id": "l-a1-11",
+    "level": "A1",
+    "title": "Nachricht von Paul",
+    "transcript": "Hallo Sarah, hier ist Paul. Ich stehe leider im Stau und komme zwanzig Minuten später. Wir treffen uns nicht um halb sieben, sondern um zehn vor sieben vor dem Kino. Bis gleich!",
+    "questions": [
+      {
+        "q": "Warum kommt Paul später?",
+        "options": [
+          "Er hat den Bus verpasst",
+          "Er steht im Stau",
+          "Er arbeitet noch"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Wo treffen sich Paul und Sarah?",
+        "options": [
+          "Im Café",
+          "Am Bahnhof",
+          "Vor dem Kino"
+        ],
+        "answer": 2
+      }
+    ]
+  },
+  {
+    "id": "l-a2-4",
+    "level": "A2",
+    "title": "Radiomeldung: Verkehr und Wetter",
+    "transcript": "Guten Morgen! Auf der A3 Richtung Frankfurt gibt es nach einem Unfall sechs Kilometer Stau. Bitte umfahren Sie das Gebiet großräumig. Das Wetter bleibt heute unbeständig: Am Vormittag ziehen dichte Wolken auf, am Nachmittag gibt es einzelne Gewitter bei 19 Grad.",
+    "questions": [
+      {
+        "q": "Warum gibt es auf der A3 einen Stau?",
+        "options": [
+          "Wegen einer Baustelle",
+          "Wegen eines Unfalls",
+          "Wegen Nebel"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Wie wird das Wetter am Nachmittag?",
+        "options": [
+          "Sonnig und heiß",
+          "Es gibt Gewitter",
+          "Es schneit"
+        ],
+        "answer": 1
+      }
+    ]
+  },
+  {
+    "id": "l-a2-5",
+    "level": "A2",
+    "title": "Gespräch im Reisebüro",
+    "transcript": "Guten Tag, ich möchte im September eine Woche nach Griechenland fliegen, am liebsten auf eine ruhige Insel. – Gern! Wenn Sie außerhalb der Schulferien reisen, sind die Flüge deutlich günstiger. Ich kann Ihnen ein kleines Hotel direkt am Strand empfehlen.",
+    "questions": [
+      {
+        "q": "Wann möchte die Kundin reisen?",
+        "options": [
+          "Im Juli",
+          "Im August",
+          "Im September"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "Warum sind die Flüge dann günstiger?",
+        "options": [
+          "Weil es außerhalb der Schulferien ist",
+          "Weil es keinen Strand gibt",
+          "Weil das Hotel klein ist"
+        ],
+        "answer": 0
+      }
+    ]
+  },
+  {
+    "id": "l-a2-6",
+    "level": "A2",
+    "title": "Anruf von der Werkstatt",
+    "transcript": "Hallo Herr Weber, hier ist die Autowerkstatt Müller. Ihr Wagen ist fertig! Wir mussten allerdings auch die Bremsen wechseln, deshalb kostet die Reparatur 380 Euro statt 250 Euro. Sie können das Auto heute bis 18 Uhr abholen.",
+    "questions": [
+      {
+        "q": "Warum ist die Reparatur teurer geworden?",
+        "options": [
+          "Wegen neuer Reifen",
+          "Weil die Bremsen gewechselt wurden",
+          "Wegen einer Verzögerung"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Bis wann kann Herr Weber das Auto abholen?",
+        "options": [
+          "Bis 17 Uhr",
+          "Bis 18 Uhr",
+          "Erst morgen"
+        ],
+        "answer": 1
+      }
+    ]
+  },
+  {
+    "id": "l-a2-7",
+    "level": "A2",
+    "title": "Interview: Wie lernst du Sprachen?",
+    "transcript": "Moderator: Markus, du sprichst fließend Spanisch. Wie hast du das geschafft? Markus: Ich habe nicht nur Vokabeln auswendig gelernt, sondern jeden Tag zehn Minuten Nachrichten gehört und später Serien mit Untertiteln geschaut. Am meisten hat mir aber ein Sprachtandem geholfen.",
+    "questions": [
+      {
+        "q": "Was hat Markus am meisten geholfen?",
+        "options": [
+          "Nur Vokabeln lernen",
+          "Ein Sprachtandem",
+          "Allein Grammatik lesen"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Wie oft hat er Nachrichten gehört?",
+        "options": [
+          "Einmal pro Woche",
+          "Jeden Tag",
+          "Nur im Urlaub"
+        ],
+        "answer": 1
+      }
+    ]
+  },
+  {
+    "id": "l-a2-8",
+    "level": "A2",
+    "title": "Auf dem Fundbüro",
+    "transcript": "Guten Tag, ich habe gestern Abend meinen schwarzen Rucksack in der Straßenbahn Linie 4 vergessen. – Haben Sie schon nachgefragt? – Ja, aber niemand hat ihn abgegeben. – Moment, ich schaue im System nach. Ah, heute Morgen wurde ein schwarzer Rucksack mit einem Laptop darin gefunden! Haben Sie Ihren Ausweis dabei?",
+    "questions": [
+      {
+        "q": "Wo hat der Mann seinen Rucksack vergessen?",
+        "options": [
+          "Im Zug",
+          "In der Straßenbahn",
+          "Im Kino"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Was braucht der Mann, um den Rucksack abzuholen?",
+        "options": [
+          "Seine Fahrkarte",
+          "Seinen Ausweis",
+          "Bargeld"
+        ],
+        "answer": 1
+      }
+    ]
+  },
+  {
+    "id": "l-a2-9",
+    "level": "A2",
+    "title": "Im Möbelhaus",
+    "transcript": "Entschuldigung, gefällt Ihnen dieser Esstisch? – Ja, aber er ist ein bisschen zu groß für unsere Küche. Gibt es den auch eine Nummer kleiner? – Leider nicht in Eiche, aber in Weiß haben wir genau dieses Modell auch in 120 Zentimetern. Die Lieferzeit beträgt etwa zwei Wochen.",
+    "questions": [
+      {
+        "q": "Warum passt der erste Tisch nicht?",
+        "options": [
+          "Er ist zu teuer",
+          "Er ist zu groß",
+          "Die Farbe ist falsch"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Wie lange dauert die Lieferung des kleineren Tisches?",
+        "options": [
+          "Zwei Tage",
+          "Eine Woche",
+          "Etwa zwei Wochen"
+        ],
+        "answer": 2
+      }
+    ]
+  },
+  {
+    "id": "l-a2-10",
+    "level": "A2",
+    "title": "Nachricht auf der Mailbox: Einladung",
+    "transcript": "Hi Jonas, hier ist Laura. Du, unser Ausflug in die Berge am Samstag klappt leider doch nicht, weil es stark regnen soll. Ich schlage vor, wir gehen stattdessen ins neue Museum und danach zusammen essen. Ruf mich doch heute Abend kurz an!",
+    "questions": [
+      {
+        "q": "Warum fällt der Ausflug in die Berge aus?",
+        "options": [
+          "Jonas hat keine Zeit",
+          "Es soll stark regnen",
+          "Der Zug fährt nicht"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Was schlägt Laura stattdessen vor?",
+        "options": [
+          "Ins Kino gehen",
+          "Ins Museum und essen gehen",
+          "Zu Hause bleiben"
+        ],
+        "answer": 1
+      }
+    ]
+  },
+  {
+    "id": "l-a2-11",
+    "level": "A2",
+    "title": "Durchsage im Kulturzentrum",
+    "transcript": "Liebe Gäste, willkommen zum heutigen Konzert! Bitte schalten Sie während der Veranstaltung Ihre Handys aus. In der Pause ab 20:30 Uhr bieten wir im Foyer Getränke und kleine Snacks an. Wir wünschen Ihnen viel Vergnügen!",
+    "questions": [
+      {
+        "q": "Was sollen die Gäste tun?",
+        "options": [
+          "Fotos machen",
+          "Die Handys ausschalten",
+          "Im Foyer warten"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Wann beginnt die Pause?",
+        "options": [
+          "Um 20:00 Uhr",
+          "Um 20:30 Uhr",
+          "Um 21:00 Uhr"
+        ],
+        "answer": 1
+      }
+    ]
+  },
+  {
+    "id": "l-b1-4",
+    "level": "B1",
+    "title": "Führung im Stadtmuseum",
+    "transcript": "Herzlich willkommen zu unserer Führung zur Stadtgeschichte! Bevor wir in den ersten Saal gehen, ein kurzer Hinweis: Unsere Ausstellung über das 19. Jahrhundert im Obergeschoss wird heute umgebaut und ist daher geschlossen. Dafür dürfen Sie im Erdgeschoss historische Briefe und Fotografien aus dem Jahr 1920 anschauen.",
+    "questions": [
+      {
+        "q": "Welcher Bereich ist heute geschlossen?",
+        "options": [
+          "Das Erdgeschoss",
+          "Die Ausstellung im Obergeschoss",
+          "Das Museumscafé"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Was können die Besucher im Erdgeschoss sehen?",
+        "options": [
+          "Moderne Gemälde",
+          "Historische Briefe und Fotos",
+          "Alte Autos"
+        ],
+        "answer": 1
+      }
+    ]
+  },
+  {
+    "id": "l-b1-5",
+    "level": "B1",
+    "title": "Radio-Umfrage: Wann kaufst du regional ein?",
+    "transcript": "Sprecherin: Ich versuche, Obst und Gemüse möglichst aus der Region zu kaufen, weil die Transportwege kürzer sind und es frischer schmeckt. Allerdings schaffe ich es unter der Woche zeitlich kaum auf den Markt. Deshalb kaufe ich samstags dort ein und gehe montags bis freitags in den normalen Supermarkt.",
+    "questions": [
+      {
+        "q": "Warum kauft die Sprecherin gern regional?",
+        "options": [
+          "Weil es billiger ist",
+          "Wegen kürzerer Transportwege und Frische",
+          "Weil es dort mehr Auswahl gibt"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Wann geht sie auf den Markt?",
+        "options": [
+          "Unter der Woche",
+          "Samstags",
+          "Jeden zweiten Tag"
+        ],
+        "answer": 1
+      }
+    ]
+  },
+  {
+    "id": "l-b1-6",
+    "level": "B1",
+    "title": "Beratungsgespräch: Weiterbildung",
+    "transcript": "Guten Tag, ich arbeite seit fünf Jahren in der Buchhaltung und möchte mich beruflich weiterbilden. Gibt es Kurse, die man neben dem Beruf machen kann? – Ja, unsere Abendlehrgänge finden dienstags und donnerstags online statt. Außerdem können Sie unter bestimmten Voraussetzungen eine finanzielle Förderung beantragen.",
+    "questions": [
+      {
+        "q": "Wie finden die Abendlehrgänge statt?",
+        "options": [
+          "Nur am Wochenende",
+          "Dienstags und donnerstags online",
+          "Jeden Morgen vor Ort"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Was kann der Interessent eventuell beantragen?",
+        "options": [
+          "Längeren Urlaub",
+          "Eine finanzielle Förderung",
+          "Einen neuen Computer"
+        ],
+        "answer": 1
+      }
+    ]
+  },
+  {
+    "id": "l-b1-7",
+    "level": "B1",
+    "title": "Podcast: Digital Detox am Wochenende",
+    "transcript": "Viele meiner Freunde schauen schon vor dem Aufstehen auf ihr Smartphone. Ich habe mir vor einem Monat vorgenommen, mein Handy sonntags komplett auszuschalten. Am ersten Sonntag war ich etwas unruhig, aber mittlerweile genieße ich die Ruhe sehr. Ich lese wieder mehr und treffe Freunde ohne ständige Ablenkung.",
+    "questions": [
+      {
+        "q": "Wann schaltet der Sprecher sein Handy aus?",
+        "options": [
+          "Jeden Abend",
+          "Sonntags",
+          "Im Büro"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Wie fühlte er sich am ersten Sonntag?",
+        "options": [
+          "Sofort tiefenentspannt",
+          "Etwas unruhig",
+          "Gelangweilt"
+        ],
+        "answer": 1
+      }
+    ]
+  },
+  {
+    "id": "l-b1-8",
+    "level": "B1",
+    "title": "Durchsage bei einer Messe",
+    "transcript": "Liebe Besucherinnen und Besucher der Berufsmesse! Um 14 Uhr beginnt in Halle B der Vortrag zum Thema 'Erfolgreich bewerben in Deutschland'. Da die Plätze begrenzt sind, bitten wir Sie, zehn Minuten früher zu kommen. Im Anschluss haben Sie Gelegenheit, Ihre Bewerbungsunterlagen kostenlos prüfen zu lassen.",
+    "questions": [
+      {
+        "q": "Wo findet der Vortrag um 14 Uhr statt?",
+        "options": [
+          "In Halle A",
+          "In Halle B",
+          "Am Haupteingang"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Was wird nach dem Vortrag kostenlos angeboten?",
+        "options": [
+          "Ein Mittagessen",
+          "Prüfung der Bewerbungsunterlagen",
+          "Ein Sprachkurs"
+        ],
+        "answer": 1
+      }
+    ]
+  },
+  {
+    "id": "l-b2-4",
+    "level": "B2",
+    "title": "Radio-Interview: Stadtbegrünung gegen Hitze",
+    "transcript": "Moderator: Frau Dr. Brandt, warum reichen einzelne Bäume in Innenstädten oft nicht mehr aus? Dr. Brandt: Asphalt speichert tagsüber enorme Hitze und gibt sie nachts ab. Wenn wir Bäume mit begrünten Fassaden und offenen Wasserflächen kombinieren, lässt sich die gefühlte Temperatur an heißen Tagen um bis zu vier Grad senken. Entscheidend ist jedoch eine langfristige Pflege.",
+    "questions": [
+      {
+        "q": "Was trägt laut Dr. Brandt zur Senkung der gefühlten Temperatur bei?",
+        "options": [
+          "Nur mehr Klimaanlagen",
+          "Kombination aus Bäumen, Fassadengrün und Wasserflächen",
+          "Breitere Straßen"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Was ist langfristig entscheidend?",
+        "options": [
+          "Die Pflege der Grünflächen",
+          "Höhere Parkgebühren",
+          "Weniger Fußgängerzonen"
+        ],
+        "answer": 0
+      }
+    ]
+  },
+  {
+    "id": "l-b2-5",
+    "level": "B2",
+    "title": "Vortragsausschnitt: Lebenslanges Lernen",
+    "transcript": "Früher reichte eine einmalige Ausbildung oft für das gesamte Berufsleben. Angesichts des schnellen technologischen Wandels verändern sich Anforderungsprofile heute jedoch alle paar Jahre. Unternehmen, die Weiterbildung nicht als Kostenfaktor, sondern als strategische Investition begreifen, binden ihre Fachkräfte nachweislich langfristiger an sich.",
+    "questions": [
+      {
+        "q": "Warum reicht eine einmalige Ausbildung heute oft nicht mehr aus?",
+        "options": [
+          "Wegen längerer Arbeitszeiten",
+          "Wegen des schnellen technologischen Wandels",
+          "Weil Schulen kürzer sind"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Welchen Vorteil haben Unternehmen, die in Weiterbildung investieren?",
+        "options": [
+          "Sie binden Fachkräfte langfristiger",
+          "Sie zahlen weniger Steuern",
+          "Sie brauchen keine Büros"
+        ],
+        "answer": 0
+      }
+    ]
+  },
+  {
+    "id": "l-b2-6",
+    "level": "B2",
+    "title": "Diskussion: Bargeld oder digitales Bezahlen?",
+    "transcript": "Teilnehmerin A: Ich zahle fast alles per Karte, weil es hygienisch, schnell und übersichtlich ist. Teilnehmer B: Das stimmt zwar, aber beim Bargeld habe ich meine Ausgaben besser im Blick. Außerdem funktioniert es selbst dann, wenn die Technik oder das Internet einmal ausfällt. Ich bin daher froh, dass beide Möglichkeiten bestehen bleiben.",
+    "questions": [
+      {
+        "q": "Welches Argument nennt Teilnehmer B für Bargeld?",
+        "options": [
+          "Man bekommt Rabatt",
+          "Bessere Ausgabenkontrolle und Unabhängigkeit von Technik",
+          "Es ist schneller an der Kasse"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Welches Fazit zieht Teilnehmer B?",
+        "options": [
+          "Bargeld sollte abgeschafft werden",
+          "Beide Möglichkeiten sollten bestehen bleiben",
+          "Nur Karten sollten erlaubt sein"
+        ],
+        "answer": 1
+      }
+    ]
+  },
+  {
+    "id": "l-b2-7",
+    "level": "B2",
+    "title": "Verbrauchermagazin: Verpackungsmüll reduzieren",
+    "transcript": "Ein Großteil des Plastikmülls im Haushalt entsteht durch Einwegverpackungen im Supermarkt. Unverpackt-Läden bieten zwar eine konsequente Alternative, sind jedoch nicht überall erreichbar. Verbraucher können dennoch viel bewirken, indem sie Nachfüllpackungen wählen, eigene Stoffbeutel mitbringen und auf unnötig doppelt verpackte Produkte verzichten.",
+    "questions": [
+      {
+        "q": "Welcher Nachteil von Unverpackt-Läden wird genannt?",
+        "options": [
+          "Sie sind zu laut",
+          "Sie sind nicht überall erreichbar",
+          "Sie verkaufen kein Obst"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Was wird als praktischer Alltagstipp genannt?",
+        "options": [
+          "Nur online bestellen",
+          "Nachfüllpackungen und eigene Stoffbeutel nutzen",
+          "Alles einfrieren"
+        ],
+        "answer": 1
+      }
+    ]
+  },
+  {
+    "id": "l-b2-8",
+    "level": "B2",
+    "title": "Betriebsversammlung: Einführung flexibler Arbeitszeiten",
+    "transcript": "Liebe Kolleginnen und Kollegen, ab dem ersten Oktober führen wir ein neues Gleitzeitmodell ein. Die Kernarbeitszeit bleibt zwischen zehn und fünfzehn Uhr, sodass gemeinsame Besprechungen problemlos stattfinden können. Außerhalb dieser Zeit können Sie Arbeitsbeginn und -ende flexibel gestalten. Überstunden lassen sich künftig auch tageweise abbauen.",
+    "questions": [
+      {
+        "q": "Wann liegt die Kernarbeitszeit?",
+        "options": [
+          "Von 8 bis 12 Uhr",
+          "Von 10 bis 15 Uhr",
+          "Von 12 bis 18 Uhr"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Was ändert sich bei den Überstunden?",
+        "options": [
+          "Sie verfallen sofort",
+          "Sie können künftig tageweise abgebaut werden",
+          "Sie werden verboten"
+        ],
+        "answer": 1
+      }
+    ]
+  }
 ]

@@ -131,12 +131,14 @@ function drawCard(app) {
       </div>
       <div class="row">
         <button class="btn alt" id="prev">◀ Prev</button>
+        <button class="btn alt" id="hear">🔊 Listen</button>
         <button class="btn alt" id="shuffle">🔀 Shuffle</button>
         <button class="btn" id="next">Next ▶</button>
       </div>
       <p class="small">Tip: say the word aloud while you look at the picture. The picture links the German word to a memory.</p>
     </div>`;
   $("#flip").onclick = () => $("#flip").classList.toggle("show");
+  $("#hear").onclick = () => speak(`${c.de}. ${c.example}`);
   $("#prev").onclick = () => { idx = (idx - 1 + deck.length) % deck.length; drawCard(app); };
   $("#next").onclick = () => { idx = (idx + 1) % deck.length; drawCard(app); };
   $("#shuffle").onclick = () => { deck.sort(() => Math.random() - 0.5); idx = 0; drawCard(app); };
@@ -157,11 +159,32 @@ async function reading(app) {
   wireQuiz(app);
 }
 
-/* ---------- Listening: browser text-to-speech reads the transcript ---------- */
+/* ---------- Listening: native neural German TTS with browser fallback ---------- */
+const ttsState = { voice: "katja", slow: false, audio: null };
+function voiceBarHtml() {
+  return `<div class="panel row" style="align-items:center">
+    <span class="small">Voice:</span>
+    <select id="tts-voice" class="btn alt" style="padding:5px 8px">
+      <option value="katja"${ttsState.voice === "katja" ? " selected" : ""}>Katja (de-DE)</option>
+      <option value="conrad"${ttsState.voice === "conrad" ? " selected" : ""}>Conrad (de-DE)</option>
+      <option value="amala"${ttsState.voice === "amala" ? " selected" : ""}>Amala (de-DE)</option>
+    </select>
+    <label class="small" style="display:flex;align-items:center;gap:4px;cursor:pointer">
+      <input type="checkbox" id="tts-slow"${ttsState.slow ? " checked" : ""}> Slow (A1)
+    </label>
+  </div>`;
+}
+function wireVoiceBar(app) {
+  const v = app.querySelector("#tts-voice");
+  const s = app.querySelector("#tts-slow");
+  if (v) v.onchange = () => { ttsState.voice = v.value; };
+  if (s) s.onchange = () => { ttsState.slow = s.checked; };
+}
+
 async function listening(app) {
   const items = (await data("listening")).filter(i => i.level === state.level);
   if (!items.length) { app.innerHTML = `<div class="panel">No audio exercises for this level yet.</div>`; return; }
-  app.innerHTML = items.map((t, n) => `
+  app.innerHTML = voiceBarHtml() + items.map((t, n) => `
     <div class="panel">
       <h3>${esc(t.title)}</h3>
       <div class="row"><button class="btn" data-speak="${n}">🔊 Play</button><button class="btn alt" data-show="${n}">Show transcript</button></div>
@@ -171,15 +194,52 @@ async function listening(app) {
         ${q.options.map((o, oi) => `<button class="opt" data-q="${n}-${qi}" data-o="${oi}" data-a="${q.answer}">${esc(o)}</button>`).join("")}
         </div>`).join("")}
     </div>`).join("");
+  wireVoiceBar(app);
   app.querySelectorAll("[data-speak]").forEach(b => b.onclick = () => speak(items[b.dataset.speak].transcript));
   app.querySelectorAll("[data-show]").forEach(b => b.onclick = () => { const p = $("#tr-" + b.dataset.show); p.style.display = p.style.display === "none" ? "block" : "none"; });
   wireQuiz(app);
 }
-function speak(text) {
+
+function pickGermanVoice() {
+  if (!("speechSynthesis" in window)) return null;
+  const voices = speechSynthesis.getVoices().filter(v => /^de([-_]|$)/i.test(v.lang));
+  if (!voices.length) return null;
+  const score = (v) => {
+    let s = v.lang.toLowerCase() === "de-de" ? 10 : 5;
+    if (/natural|neural|google|microsoft|premium|enhanced|siri/i.test(v.name)) s += 20;
+    if (/anna|katja|conrad|helena|petra|markus|viktor|yannick/i.test(v.name)) s += 10;
+    return s;
+  };
+  return voices.sort((a, b) => score(b) - score(a))[0];
+}
+if ("speechSynthesis" in window) speechSynthesis.onvoiceschanged = () => speechSynthesis.getVoices();
+
+function speakFallback(text) {
   if (!("speechSynthesis" in window)) return alert("Text-to-speech not supported in this browser.");
   const u = new SpeechSynthesisUtterance(text);
-  u.lang = "de-DE"; u.rate = 0.85;
-  speechSynthesis.cancel(); speechSynthesis.speak(u);
+  const voice = pickGermanVoice();
+  if (voice) u.voice = voice;
+  u.lang = voice ? voice.lang : "de-DE";
+  u.rate = ttsState.slow ? 0.8 : 0.95;
+  speechSynthesis.cancel();
+  speechSynthesis.speak(u);
+}
+
+async function speak(text) {
+  if (ttsState.audio) { ttsState.audio.pause(); ttsState.audio = null; }
+  if ("speechSynthesis" in window) speechSynthesis.cancel();
+  const url = `/api/tts?text=${encodeURIComponent(text)}&voice=${encodeURIComponent(ttsState.voice)}&slow=${ttsState.slow ? "1" : "0"}`;
+  try {
+    const r = await fetch(url);
+    if (!r.ok) throw new Error("tts unavailable");
+    const blobUrl = URL.createObjectURL(await r.blob());
+    const audio = new Audio(blobUrl);
+    audio.onended = () => URL.revokeObjectURL(blobUrl);
+    ttsState.audio = audio;
+    await audio.play();
+  } catch {
+    speakFallback(text);
+  }
 }
 
 /* ---------- Quiz wiring shared by reading and listening ---------- */
@@ -226,7 +286,7 @@ async function speaking(app) {
   const SR = window.SpeechRecognition || window.webkitSpeechRecognition;
   const draw = () => {
     const s = items[i];
-    app.innerHTML = `
+    app.innerHTML = voiceBarHtml() + `
       <div class="panel">
         <h3>Sprechen (${esc(state.level)}) · ${i + 1}/${items.length}</h3>
         <p><b>${esc(s.prompt)}</b></p>
@@ -241,6 +301,7 @@ async function speaking(app) {
         <p id="ans" style="display:none"><b>Model:</b> ${esc(s.model_answer)}</p>
         <p class="small">${SR ? "" : "Speech recognition needs Chrome or Edge; you can still practise out loud and compare with the model."}</p>
       </div>`;
+    wireVoiceBar(app);
     $("#listen").onclick = () => speak(s.model_answer);
     $("#reveal").onclick = () => { $("#ans").style.display = "block"; };
     $("#nx").onclick = () => { i = (i + 1) % items.length; draw(); };

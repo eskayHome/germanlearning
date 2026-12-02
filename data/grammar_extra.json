@@ -1,10 +1,945 @@
 [
-  {"id":"g-a1-5","level":"A1","title":"Sein und haben","explanation":"'Sein' (to be) and 'haben' (to have) are the two most important verbs. They are irregular in the present tense.","examples":["ich bin / du bist / er ist","ich habe / du hast / er hat"],"exercise":{"q":"Wir ___ müde.","options":["sind","haben","seid"],"answer":0}},
-  {"id":"g-a1-6","level":"A1","title":"Personal pronouns","explanation":"Pronouns replace nouns: ich, du, er, sie, es, wir, ihr, sie, Sie. 'Sie' with a capital letter is the polite form for 'you' and always takes the verb form of 'sie' (they).","examples":["Peter kommt. Er ist nett.","Frau Schmidt, wo wohnen Sie?"],"exercise":{"q":"Anna hat einen Hund. ___ heißt Max.","options":["Er","Sie","Es"],"answer":0}},
-  {"id":"g-a2-5","level":"A2","title":"Dative case","explanation":"The dative marks the indirect object (to whom or for whom). Articles change: der/das → dem, die → der, plural → den (+ -n on the noun in the plural).","examples":["Ich gebe dem Kind ein Buch.","Ich helfe meiner Mutter.","Er dankt den Gästen."],"exercise":{"q":"Ich schreibe ___ Freund eine E-Mail.","options":["meinem","meinen","meine"],"answer":0}},
-  {"id":"g-a2-6","level":"A2","title":"Comparison: comparative and superlative","explanation":"Add -er for the comparative and am ...-sten for the superlative. Many one-syllable words also take an umlaut (alt → älter). Use 'als' for comparisons.","examples":["Berlin ist größer als Bonn.","Der Berg ist am höchsten.","Das ist teurer als gestern."],"exercise":{"q":"Mein Bruder ist ___ als ich. (older)","options":["älter","alter","am ältesten"],"answer":0}},
-  {"id":"g-b1-5","level":"B1","title":"Two-way prepositions (Wechselpräpositionen)","explanation":"Prepositions like in, an, auf, neben take the accusative for movement toward a place (wohin?) and the dative for a fixed location (wo?).","examples":["Ich gehe in die Küche. (wohin? – Akkusativ)","Ich bin in der Küche. (wo? – Dativ)"],"exercise":{"q":"Das Buch liegt ___ Tisch. (where? on the table)","options":["auf dem","auf den","auf das"],"answer":0}},
-  {"id":"g-b1-6","level":"B1","title":"Relative clauses (basic)","explanation":"A relative clause adds information about a noun. It begins with a relative pronoun (der, die, das, which agrees with the noun) and the verb goes to the end.","examples":["Das ist der Mann, der hier wohnt.","Die Frau, die ich kenne, ist Ärztin."],"exercise":{"q":"Das ist das Auto, ___ mir gehört.","options":["das","der","die"],"answer":0}},
-  {"id":"g-b2-5","level":"B2","title":"Infinitive clauses with zu","explanation":"After many verbs and adjectives, use 'zu + infinitive'. With separable verbs, zu goes between the prefix and the verb: aufzuhören, anzufangen.","examples":["Ich habe keine Zeit, Deutsch zu lernen.","Es ist wichtig, pünktlich anzukommen."],"exercise":{"q":"Es ist schwierig, die Sprache ___. (learn)","options":["zu lernen","lernen zu","zu lerne"],"answer":0}},
-  {"id":"g-b2-6","level":"B2","title":"Nominalisation","explanation":"German often turns verbs into nouns in formal writing: entscheiden → die Entscheidung, verbessern → die Verbesserung. The noun takes the gender of its suffix (-ung feminine, -heit/-keit feminine, -ment neuter).","examples":["Die Entwicklung der Stadt ist beeindruckend.","Die Verbesserung der Luft ist wichtig."],"exercise":{"q":"Die ___ des Projekts dauert zwei Jahre. (planning)","options":["Planung","planen","geplant"],"answer":0}}
+  {
+    "id": "g-a1-5",
+    "level": "A1",
+    "title": "Sein und haben",
+    "explanation": "'Sein' (to be) and 'haben' (to have) are the two most important verbs. They are irregular in the present tense.",
+    "examples": [
+      "ich bin / du bist / er ist",
+      "ich habe / du hast / er hat"
+    ],
+    "exercise": {
+      "q": "Wir ___ müde.",
+      "options": [
+        "sind",
+        "haben",
+        "seid"
+      ],
+      "answer": 0
+    }
+  },
+  {
+    "id": "g-a1-6",
+    "level": "A1",
+    "title": "Personal pronouns",
+    "explanation": "Pronouns replace nouns: ich, du, er, sie, es, wir, ihr, sie, Sie. 'Sie' with a capital letter is the polite form for 'you' and always takes the verb form of 'sie' (they).",
+    "examples": [
+      "Peter kommt. Er ist nett.",
+      "Frau Schmidt, wo wohnen Sie?"
+    ],
+    "exercise": {
+      "q": "Anna hat einen Hund. ___ heißt Max.",
+      "options": [
+        "Er",
+        "Sie",
+        "Es"
+      ],
+      "answer": 0
+    }
+  },
+  {
+    "id": "g-a2-5",
+    "level": "A2",
+    "title": "Dative case",
+    "explanation": "The dative marks the indirect object (to whom or for whom). Articles change: der/das → dem, die → der, plural → den (+ -n on the noun in the plural).",
+    "examples": [
+      "Ich gebe dem Kind ein Buch.",
+      "Ich helfe meiner Mutter.",
+      "Er dankt den Gästen."
+    ],
+    "exercise": {
+      "q": "Ich schreibe ___ Freund eine E-Mail.",
+      "options": [
+        "meinem",
+        "meinen",
+        "meine"
+      ],
+      "answer": 0
+    }
+  },
+  {
+    "id": "g-a2-6",
+    "level": "A2",
+    "title": "Comparison: comparative and superlative",
+    "explanation": "Add -er for the comparative and am ...-sten for the superlative. Many one-syllable words also take an umlaut (alt → älter). Use 'als' for comparisons.",
+    "examples": [
+      "Berlin ist größer als Bonn.",
+      "Der Berg ist am höchsten.",
+      "Das ist teurer als gestern."
+    ],
+    "exercise": {
+      "q": "Mein Bruder ist ___ als ich. (older)",
+      "options": [
+        "älter",
+        "alter",
+        "am ältesten"
+      ],
+      "answer": 0
+    }
+  },
+  {
+    "id": "g-b1-5",
+    "level": "B1",
+    "title": "Two-way prepositions (Wechselpräpositionen)",
+    "explanation": "Prepositions like in, an, auf, neben take the accusative for movement toward a place (wohin?) and the dative for a fixed location (wo?).",
+    "examples": [
+      "Ich gehe in die Küche. (wohin? – Akkusativ)",
+      "Ich bin in der Küche. (wo? – Dativ)"
+    ],
+    "exercise": {
+      "q": "Das Buch liegt ___ Tisch. (where? on the table)",
+      "options": [
+        "auf dem",
+        "auf den",
+        "auf das"
+      ],
+      "answer": 0
+    }
+  },
+  {
+    "id": "g-b1-6",
+    "level": "B1",
+    "title": "Relative clauses (basic)",
+    "explanation": "A relative clause adds information about a noun. It begins with a relative pronoun (der, die, das, which agrees with the noun) and the verb goes to the end.",
+    "examples": [
+      "Das ist der Mann, der hier wohnt.",
+      "Die Frau, die ich kenne, ist Ärztin."
+    ],
+    "exercise": {
+      "q": "Das ist das Auto, ___ mir gehört.",
+      "options": [
+        "das",
+        "der",
+        "die"
+      ],
+      "answer": 0
+    }
+  },
+  {
+    "id": "g-b2-5",
+    "level": "B2",
+    "title": "Infinitive clauses with zu",
+    "explanation": "After many verbs and adjectives, use 'zu + infinitive'. With separable verbs, zu goes between the prefix and the verb: aufzuhören, anzufangen.",
+    "examples": [
+      "Ich habe keine Zeit, Deutsch zu lernen.",
+      "Es ist wichtig, pünktlich anzukommen."
+    ],
+    "exercise": {
+      "q": "Es ist schwierig, die Sprache ___. (learn)",
+      "options": [
+        "zu lernen",
+        "lernen zu",
+        "zu lerne"
+      ],
+      "answer": 0
+    }
+  },
+  {
+    "id": "g-b2-6",
+    "level": "B2",
+    "title": "Nominalisation",
+    "explanation": "German often turns verbs into nouns in formal writing: entscheiden → die Entscheidung, verbessern → die Verbesserung. The noun takes the gender of its suffix (-ung feminine, -heit/-keit feminine, -ment neuter).",
+    "examples": [
+      "Die Entwicklung der Stadt ist beeindruckend.",
+      "Die Verbesserung der Luft ist wichtig."
+    ],
+    "exercise": {
+      "q": "Die ___ des Projekts dauert zwei Jahre. (planning)",
+      "options": [
+        "Planung",
+        "planen",
+        "geplant"
+      ],
+      "answer": 0
+    }
+  },
+  {
+    "id": "g-a1-7",
+    "level": "A1",
+    "title": "Indefinite articles (ein / eine) and plurals",
+    "explanation": "Use 'ein' for masculine (der) and neuter (das) nouns, and 'eine' for feminine (die) nouns. Plural nouns have no indefinite article, and always take 'die' in the definite form.",
+    "examples": [
+      "Das ist ein Tisch (der Tisch).",
+      "Das ist eine Lampe (die Lampe).",
+      "Das sind Äpfel (die Äpfel)."
+    ],
+    "exercise": {
+      "q": "Ergänzen Sie: Ich brauche ___ Tasche (die Tasche).",
+      "options": [
+        "ein",
+        "eine",
+        "einen"
+      ],
+      "answer": 1
+    }
+  },
+  {
+    "id": "g-a1-8",
+    "level": "A1",
+    "title": "Accusative case (der → den, ein → einen)",
+    "explanation": "Direct objects (after verbs like haben, kaufen, essen, trinken, brauchen, suchen, sehen) take the accusative case. Only masculine nouns change: der → den, ein → einen, kein → keinen.",
+    "examples": [
+      "Ich habe einen Bruder.",
+      "Er trinkt den Kaffee.",
+      "Wir kaufen eine Zeitung und ein Brot."
+    ],
+    "exercise": {
+      "q": "Ergänzen Sie: Ich suche ___ Schlüssel (der Schlüssel).",
+      "options": [
+        "der",
+        "den",
+        "das"
+      ],
+      "answer": 1
+    }
+  },
+  {
+    "id": "g-a1-9",
+    "level": "A1",
+    "title": "Possessive articles (mein, dein, Ihr)",
+    "explanation": "Possessive articles show ownership: ich → mein, du → dein, er/es → sein, sie → ihr, wir → unser, Sie → Ihr. They take -e for feminine and plural nouns, and -en for masculine accusative.",
+    "examples": [
+      "Mein Vater wohnt in Köln.",
+      "Meine Mutter arbeitet im Büro.",
+      "Wie ist Ihre Telefonnummer?"
+    ],
+    "exercise": {
+      "q": "Ergänzen Sie: Das ist ___ Schwester (ich).",
+      "options": [
+        "mein",
+        "meine",
+        "meinen"
+      ],
+      "answer": 1
+    }
+  },
+  {
+    "id": "g-a1-10",
+    "level": "A1",
+    "title": "Modal verbs and sentence bracket",
+    "explanation": "Modal verbs (können, müssen, wollen, dürfen, möchten) go in position 2 and are conjugated, while the main verb goes to the very end of the sentence in the infinitive.",
+    "examples": [
+      "Ich kann gut Deutsch sprechen.",
+      "Wir müssen heute früh aufstehen.",
+      "Möchten Sie einen Tee trinken?"
+    ],
+    "exercise": {
+      "q": "Ergänzen Sie: Du ___ heute nicht arbeiten (müssen).",
+      "options": [
+        "muss",
+        "musst",
+        "müssen"
+      ],
+      "answer": 1
+    }
+  },
+  {
+    "id": "g-a1-11",
+    "level": "A1",
+    "title": "Separable verbs (trennbare Verben)",
+    "explanation": "Verbs with prefixes like auf-, ein-, an-, mit-, ab- split in the present tense: the verb stem stays in position 2 and the prefix moves to the end of the sentence.",
+    "examples": [
+      "Ich stehe um sieben Uhr auf.",
+      "Der Zug fährt um 10:15 Uhr ab.",
+      "Wir kaufen am Samstag im Supermarkt ein."
+    ],
+    "exercise": {
+      "q": "Ergänzen Sie: Der Deutschkurs fängt um 9 Uhr ___.",
+      "options": [
+        "an",
+        "auf",
+        "ein"
+      ],
+      "answer": 0
+    }
+  },
+  {
+    "id": "g-a1-12",
+    "level": "A1",
+    "title": "Stem-changing verbs (a → ä, e → i/ie)",
+    "explanation": "Some common verbs change their stem vowel in the du and er/sie/es forms: fahren → fährst/fährt, schlafen → schläfst/schläft, sprechen → sprichst/spricht, essen → isst, lesen → liest.",
+    "examples": [
+      "Er fährt mit dem Bus zur Arbeit.",
+      "Sprichst du Englisch?",
+      "Sie liest gern Bücher."
+    ],
+    "exercise": {
+      "q": "Ergänzen Sie: Anna ___ (fahren) nach München.",
+      "options": [
+        "fahrt",
+        "fährt",
+        "fahre"
+      ],
+      "answer": 1
+    }
+  },
+  {
+    "id": "g-a1-13",
+    "level": "A1",
+    "title": "Yes/No questions and W-questions",
+    "explanation": "In W-questions, the question word (wer, was, wo, wann, wie) is in position 1 and the verb in position 2. In Yes/No questions, the verb comes first (position 1).",
+    "examples": [
+      "Woher kommen Sie?",
+      "Wann beginnt der Film?",
+      "Wohnen Sie in Berlin? – Ja, ich wohne hier."
+    ],
+    "exercise": {
+      "q": "Welche Frage ist richtig?",
+      "options": [
+        "Sie sprechen Deutsch?",
+        "Sprechen Sie Deutsch?",
+        "Deutsch sprechen Sie?"
+      ],
+      "answer": 1
+    }
+  },
+  {
+    "id": "g-a1-14",
+    "level": "A1",
+    "title": "Imperative (requests and instructions)",
+    "explanation": "For polite requests (Sie), put the verb first followed by 'Sie' and often 'bitte': 'Sprechen Sie bitte langsam!' For 'du', drop the -st ending: 'Komm bitte!'",
+    "examples": [
+      "Nehmen Sie bitte Platz!",
+      "Schreiben Sie Ihren Namen.",
+      "Öffne bitte das Fenster!"
+    ],
+    "exercise": {
+      "q": "Ergänzen Sie die höfliche Bitte: ___ Sie bitte das Formular aus!",
+      "options": [
+        "Füllen",
+        "Füllt",
+        "Fülle"
+      ],
+      "answer": 0
+    }
+  },
+  {
+    "id": "g-a1-15",
+    "level": "A1",
+    "title": "Time prepositions: am, um, im",
+    "explanation": "Use 'am' for days and parts of the day (am Montag, am Morgen, am Wochenende), 'um' for clock times (um acht Uhr), and 'im' for months and seasons (im Mai, im Sommer).",
+    "examples": [
+      "Am Dienstag habe ich einen Termin.",
+      "Der Zug fährt um 14 Uhr ab.",
+      "Im Winter ist es kalt."
+    ],
+    "exercise": {
+      "q": "Ergänzen Sie: Der Kurs beginnt ___ neun Uhr.",
+      "options": [
+        "am",
+        "im",
+        "um"
+      ],
+      "answer": 2
+    }
+  },
+  {
+    "id": "g-a1-16",
+    "level": "A1",
+    "title": "Place and direction prepositions (aus, in, nach, zu)",
+    "explanation": "Use 'aus' for origin (aus Spanien), 'in' for location/countries with articles (in Berlin, in der Schweiz), 'nach' for cities/countries without articles and 'nach Hause', and 'zu' for people/places (zum Arzt, zur Arbeit).",
+    "examples": [
+      "Ich komme aus der Türkei.",
+      "Wir fahren nach Hamburg.",
+      "Ich gehe zum Supermarkt."
+    ],
+    "exercise": {
+      "q": "Ergänzen Sie: Am Wochenende fahren wir ___ Köln.",
+      "options": [
+        "nach",
+        "zu",
+        "aus"
+      ],
+      "answer": 0
+    }
+  },
+  {
+    "id": "g-a1-17",
+    "level": "A1",
+    "title": "Conjunctions: und, oder, aber, denn",
+    "explanation": "The coordinating conjunctions 'und' (and), 'oder' (or), 'aber' (but), and 'denn' (because) connect two clauses without changing word order (the verb stays in position 2).",
+    "examples": [
+      "Ich trinke Kaffee und esse ein Brot.",
+      "Möchten Sie Tee oder Kaffee?",
+      "Die Wohnung ist schön, aber sie ist teuer."
+    ],
+    "exercise": {
+      "q": "Ergänzen Sie: Ich komme gern, ___ ich habe heute keine Zeit.",
+      "options": [
+        "und",
+        "oder",
+        "aber"
+      ],
+      "answer": 2
+    }
+  },
+  {
+    "id": "g-a1-18",
+    "level": "A1",
+    "title": "Simple past of sein/haben and basic Perfekt",
+    "explanation": "For talking about the past at A1, use 'war' (sein) and 'hatte' (haben), or simple Perfekt with 'haben/sein' + Partizip II at the end (gearbeitet, gekauft, gefahren).",
+    "examples": [
+      "Gestern war ich im Kino.",
+      "Ich hatte leider keine Zeit.",
+      "Am Sonntag habe ich meine Familie besucht."
+    ],
+    "exercise": {
+      "q": "Ergänzen Sie: Gestern ___ (sein) wir in Frankfurt.",
+      "options": [
+        "sind",
+        "waren",
+        "hatten"
+      ],
+      "answer": 1
+    }
+  },
+  {
+    "id": "g-a2-7",
+    "level": "A2",
+    "title": "Perfekt with haben vs. sein",
+    "explanation": "Most verbs form the Perfekt with 'haben'. Use 'sein' for verbs of movement from A to B (gehen, fahren, fliegen, kommen, laufen) and change of state (aufstehen, einschlafen, werden) plus bleiben and passieren.",
+    "examples": [
+      "Ich bin nach Berlin gefahren.",
+      "Wir haben den ganzen Tag gearbeitet.",
+      "Am Sonntag ist sie früh aufgestanden."
+    ],
+    "exercise": {
+      "q": "Ergänzen Sie: Wann ___ ihr gestern nach Hause gekommen?",
+      "options": [
+        "habt",
+        "seid",
+        "sind"
+      ],
+      "answer": 1
+    }
+  },
+  {
+    "id": "g-a2-8",
+    "level": "A2",
+    "title": "Präteritum of modal verbs (konnte, musste, wollte)",
+    "explanation": "In the past tense, modal verbs usually use the Präteritum instead of Perfekt: können → konnte, müssen → musste, wollen → wollte, dürfen → durfte, sollen → sollte.",
+    "examples": [
+      "Gestern konnte ich nicht kommen.",
+      "Wir mussten bis 19 Uhr arbeiten.",
+      "Als Kind wollte er Pilot werden."
+    ],
+    "exercise": {
+      "q": "Ergänzen Sie: Er war krank und ___ (müssen) im Bett bleiben.",
+      "options": [
+        "muss",
+        "musste",
+        "gemusst"
+      ],
+      "answer": 1
+    }
+  },
+  {
+    "id": "g-a2-9",
+    "level": "A2",
+    "title": "Reflexive verbs (sich freuen, sich treffen, sich ärgern)",
+    "explanation": "Reflexive verbs take a reflexive pronoun (mich, dich, sich, uns, euch, sich). Many express feelings or daily routines: sich freuen auf/über, sich ärgern über, sich interessieren für, sich ausruhen.",
+    "examples": [
+      "Ich freue mich auf den Urlaub.",
+      "Wir treffen uns um 18 Uhr.",
+      "Interessierst du dich für Musik?"
+    ],
+    "exercise": {
+      "q": "Ergänzen Sie: Ich muss ___ heute ausruhen.",
+      "options": [
+        "mir",
+        "mich",
+        "sich"
+      ],
+      "answer": 1
+    }
+  },
+  {
+    "id": "g-a2-10",
+    "level": "A2",
+    "title": "Two-way prepositions (Wo? + Dativ / Wohin? + Akkusativ)",
+    "explanation": "The prepositions in, an, auf, unter, über, vor, hinter, neben, zwischen take Dative for a static position (Wo?) and Accusative for movement/direction (Wohin?).",
+    "examples": [
+      "Das Buch liegt auf dem Tisch (Wo? – Dativ).",
+      "Ich lege das Buch auf den Tisch (Wohin? – Akkusativ).",
+      "Wir sitzen im (in dem) Café."
+    ],
+    "exercise": {
+      "q": "Ergänzen Sie: Die Lampe hängt über ___ Tisch (der Tisch – Wo?).",
+      "options": [
+        "den",
+        "dem",
+        "der"
+      ],
+      "answer": 1
+    }
+  },
+  {
+    "id": "g-a2-11",
+    "level": "A2",
+    "title": "Fixed Dative and Accusative prepositions",
+    "explanation": "Always Dative: aus, bei, mit, nach, seit, von, zu (e.g. mit dem Bus, zum Arzt, seit einem Jahr). Always Accusative: durch, für, gegen, ohne, um (e.g. für meinen Bruder, ohne einen Schirm).",
+    "examples": [
+      "Ich fahre mit der U-Bahn.",
+      "Das Geschenk ist für meinen Vater.",
+      "Seit einem Monat lerne ich A2."
+    ],
+    "exercise": {
+      "q": "Ergänzen Sie: Ich wohne seit ___ Jahr in Hamburg (das Jahr).",
+      "options": [
+        "ein",
+        "einen",
+        "einem"
+      ],
+      "answer": 2
+    }
+  },
+  {
+    "id": "g-a2-12",
+    "level": "A2",
+    "title": "Time clauses: wenn vs. als",
+    "explanation": "Both send the conjugated verb to the end. Use 'wenn' for present, future, or repeated events in the past. Use 'als' for a single completed event in the past.",
+    "examples": [
+      "Wenn ich Zeit habe, lese ich ein Buch.",
+      "Immer wenn es regnete, blieben wir zu Hause.",
+      "Als ich zehn Jahre alt war, wohnte ich in Rom."
+    ],
+    "exercise": {
+      "q": "Ergänzen Sie: ___ ich nach Deutschland kam, sprach ich kein Deutsch.",
+      "options": [
+        "Wenn",
+        "Als",
+        "Wann"
+      ],
+      "answer": 1
+    }
+  },
+  {
+    "id": "g-a2-13",
+    "level": "A2",
+    "title": "Concessive clauses with obwohl",
+    "explanation": "'obwohl' (although) introduces a subordinate clause, so the conjugated verb moves to the end. It expresses a contrast.",
+    "examples": [
+      "Wir gehen spazieren, obwohl es regnet.",
+      "Obwohl der Kurs schwer ist, macht er Spaß."
+    ],
+    "exercise": {
+      "q": "Welche Wortstellung ist richtig?",
+      "options": [
+        "Obwohl er ist müde, arbeitet er.",
+        "Obwohl er müde ist, arbeitet er.",
+        "Obwohl müde er ist, arbeitet er."
+      ],
+      "answer": 1
+    }
+  },
+  {
+    "id": "g-a2-14",
+    "level": "A2",
+    "title": "Indirect questions (ob and W-questions)",
+    "explanation": "Polite indirect questions use 'ob' (for Yes/No questions) or a question word (wann, wo, wie), with the conjugated verb at the very end.",
+    "examples": [
+      "Können Sie mir sagen, wann der Zug abfährt?",
+      "Ich weiß nicht, ob das Geschäft geöffnet ist."
+    ],
+    "exercise": {
+      "q": "Ergänzen Sie: Wissen Sie, ___ der Bus hier hält?",
+      "options": [
+        "ob",
+        "dass",
+        "weil"
+      ],
+      "answer": 0
+    }
+  },
+  {
+    "id": "g-a2-15",
+    "level": "A2",
+    "title": "Adjective endings after definite articles (der/die/das)",
+    "explanation": "After der, die, das (and dieser), adjectives in the nominative take -e (der nette Mann, die nette Frau, das nette Kind), and -en in plural or accusative masculine (den netten Mann, die netten Leute).",
+    "examples": [
+      "Der neue Kollege kommt aus Spanien.",
+      "Ich kenne den neuen Kollegen.",
+      "Die kleinen Kinder spielen im Park."
+    ],
+    "exercise": {
+      "q": "Ergänzen Sie: Wir kaufen das ___ Sofa (neu).",
+      "options": [
+        "neue",
+        "neuer",
+        "neuen"
+      ],
+      "answer": 0
+    }
+  },
+  {
+    "id": "g-a2-16",
+    "level": "A2",
+    "title": "Adjective endings after indefinite articles (ein/eine)",
+    "explanation": "After ein/eine/kein/mein, the adjective shows the gender in the nominative: ein neuer Tisch (m), eine neue Lampe (f), ein neues Buch (n). In masculine accusative, it takes -en: einen neuen Tisch.",
+    "examples": [
+      "Das ist ein schöner Tag.",
+      "Sie trägt eine blaue Jacke.",
+      "Er hat einen kleinen Hund."
+    ],
+    "exercise": {
+      "q": "Ergänzen Sie: Ich suche eine ___ Wohnung (groß).",
+      "options": [
+        "großer",
+        "große",
+        "großes"
+      ],
+      "answer": 1
+    }
+  },
+  {
+    "id": "g-a2-17",
+    "level": "A2",
+    "title": "Konjunktiv II for polite requests (könnte, würde, hätte)",
+    "explanation": "Use Konjunktiv II to sound extra polite: 'Könnten Sie mir helfen?', 'Ich hätte gern...', 'Ich würde gern nach Wien fahren.'",
+    "examples": [
+      "Könnten Sie bitte das Fenster schließen?",
+      "Ich hätte gern einen Kaffee mit Milch.",
+      "Würden Sie das bitte wiederholen?"
+    ],
+    "exercise": {
+      "q": "Welche Bitte ist besonders höflich?",
+      "options": [
+        "Könnten Sie mir bitte helfen?",
+        "Helfen Sie mir!",
+        "Sie müssen mir helfen."
+      ],
+      "answer": 0
+    }
+  },
+  {
+    "id": "g-a2-18",
+    "level": "A2",
+    "title": "Connectors deshalb and trotzdem (inversion)",
+    "explanation": "'deshalb' (therefore) and 'trotzdem' (nevertheless) occupy position 1, so the conjugated verb must come immediately after them in position 2 (before the subject).",
+    "examples": [
+      "Ich habe Fieber, deshalb bleibe ich zu Hause.",
+      "Es ist kalt, trotzdem gehen wir schwimmen."
+    ],
+    "exercise": {
+      "q": "Ergänzen Sie: Der Zug hatte Verspätung, deshalb ___ ich zu spät.",
+      "options": [
+        "ich kam",
+        "kam ich",
+        "gekommen ich"
+      ],
+      "answer": 1
+    }
+  },
+  {
+    "id": "g-b1-7",
+    "level": "B1",
+    "title": "Infinitive clauses: um … zu, ohne … zu, statt … zu",
+    "explanation": "When both clauses share the same subject, use 'um … zu' (in order to), 'ohne … zu' (without …-ing), or 'statt … zu' (instead of …-ing). Place 'zu' before the infinitive at the end (for separable verbs: aufzustehen).",
+    "examples": [
+      "Ich lerne Deutsch, um in Deutschland zu studieren.",
+      "Er ging weg, ohne sich zu verabschieden.",
+      "Statt fernzusehen, liest sie ein Buch."
+    ],
+    "exercise": {
+      "q": "Ergänzen Sie: Wir sparen Geld, ___ eine Weltreise zu machen.",
+      "options": [
+        "um",
+        "damit",
+        "ohne"
+      ],
+      "answer": 0
+    }
+  },
+  {
+    "id": "g-b1-8",
+    "level": "B1",
+    "title": "Präteritum (written narrative past)",
+    "explanation": "Präteritum is used in newspapers, stories, and formal reports. Regular verbs add -te- (machte, lernte); strong verbs change their stem vowel (ging, kam, schrieb, sprach).",
+    "examples": [
+      "Im letzten Jahr reiste sie nach Japan.",
+      "Er schrieb eine lange E-Mail an seinen Chef.",
+      "Plötzlich begann es zu regnen."
+    ],
+    "exercise": {
+      "q": "Ergänzen Sie im Präteritum: Gestern ___ (sprechen) wir über das Projekt.",
+      "options": [
+        "sprecht",
+        "sprachen",
+        "gesprochen"
+      ],
+      "answer": 1
+    }
+  },
+  {
+    "id": "g-b1-9",
+    "level": "B1",
+    "title": "Plusquamperfekt and nachdem",
+    "explanation": "Plusquamperfekt (hatte/war + Partizip II) expresses an action that happened before another past action. It is frequently used with 'nachdem' (after).",
+    "examples": [
+      "Nachdem ich gefrühstückt hatte, fuhr ich zur Arbeit.",
+      "Nachdem der Zug abgefahren war, kam er am Gleis an."
+    ],
+    "exercise": {
+      "q": "Ergänzen Sie: Nachdem wir gegessen ___, gingen wir spazieren.",
+      "options": [
+        "haben",
+        "hatten",
+        "waren"
+      ],
+      "answer": 1
+    }
+  },
+  {
+    "id": "g-b1-10",
+    "level": "B1",
+    "title": "Temporal clauses: während, bevor, seitdem, bis",
+    "explanation": "These subordinating conjunctions send the conjugated verb to the end: 'während' (while), 'bevor' (before), 'seitdem' (since), and 'bis' (until).",
+    "examples": [
+      "Während ich koche, deckst du den Tisch.",
+      "Mach das Licht aus, bevor du gehst.",
+      "Seitdem sie in Berlin wohnt, fährt sie nur Fahrrad."
+    ],
+    "exercise": {
+      "q": "Ergänzen Sie: ___ du die Prüfung machst, solltest du gut schlafen.",
+      "options": [
+        "Seitdem",
+        "Bevor",
+        "Während"
+      ],
+      "answer": 1
+    }
+  },
+  {
+    "id": "g-b1-11",
+    "level": "B1",
+    "title": "Two-part connectors (nicht nur … sondern auch, entweder … oder)",
+    "explanation": "Paired connectors link two parallel elements: 'nicht nur … sondern auch' (not only … but also), 'sowohl … als auch' (both … and), 'entweder … oder' (either … or), 'weder … noch' (neither … nor).",
+    "examples": [
+      "Sie spricht sowohl Deutsch als auch Spanisch.",
+      "Wir fahren entweder nach Wien oder nach Prag.",
+      "Er hat weder Zeit noch Geld."
+    ],
+    "exercise": {
+      "q": "Ergänzen Sie: Das Hotel war nicht nur sauber, ___ auch sehr zentral.",
+      "options": [
+        "oder",
+        "als auch",
+        "sondern"
+      ],
+      "answer": 2
+    }
+  },
+  {
+    "id": "g-b1-12",
+    "level": "B1",
+    "title": "Futur I (werden + Infinitiv)",
+    "explanation": "Futur I is formed with conjugated 'werden' in position 2 + infinitive at the end. It expresses future plans, promises, or assumptions about the present.",
+    "examples": [
+      "Nächstes Jahr werde ich eine neue Stelle suchen.",
+      "Es wird morgen wahrscheinlich regnen."
+    ],
+    "exercise": {
+      "q": "Ergänzen Sie: Wir ___ (werden) das Problem sicher lösen.",
+      "options": [
+        "wird",
+        "werden",
+        "werdet"
+      ],
+      "answer": 1
+    }
+  },
+  {
+    "id": "g-b1-13",
+    "level": "B1",
+    "title": "N-Deklination (masculine weak nouns)",
+    "explanation": "Certain masculine nouns (der Student, der Kollege, der Mensch, der Nachbar, der Herr) add -n or -en in all cases except the nominative singular.",
+    "examples": [
+      "Ich frage meinen Kollegen (Akkusativ).",
+      "Wir helfen dem neuen Studenten (Dativ).",
+      "Das Büro des Herrn Müller (Genitiv)."
+    ],
+    "exercise": {
+      "q": "Ergänzen Sie: Kennst du den neuen ___ (der Nachbar)?",
+      "options": [
+        "Nachbar",
+        "Nachbarn",
+        "Nachbars"
+      ],
+      "answer": 1
+    }
+  },
+  {
+    "id": "g-b1-14",
+    "level": "B1",
+    "title": "Prepositional adverbs (da-/wo- compounds)",
+    "explanation": "For things (not people), combine da(r)- + preposition to refer back (darauf, dafür, damit) and wo(r)- + preposition to ask questions (worauf, wofür, womit).",
+    "examples": [
+      "Ich freue mich auf den Urlaub → Ich freue mich darauf.",
+      "Worüber sprechen Sie gerade?"
+    ],
+    "exercise": {
+      "q": "Ergänzen Sie: Ich warte auf den Bus. Ich warte ___ schon zehn Minuten.",
+      "options": [
+        "darauf",
+        "auf ihn",
+        "worauf"
+      ],
+      "answer": 0
+    }
+  },
+  {
+    "id": "g-b2-7",
+    "level": "B2",
+    "title": "Subjective modal verbs (assumptions & claims)",
+    "explanation": "Modal verbs can express speaker certainty or hearsay: muss (almost certain), dürfte (likely), könnte/kann (possible), soll (it is said that…), will (claims to…).",
+    "examples": [
+      "Er ist nicht da; er dürfte noch im Stau stehen.",
+      "Das neue Medikament soll sehr wirksam sein.",
+      "Sie will die gesamte Arbeit allein gemacht haben."
+    ],
+    "exercise": {
+      "q": "Welcher Satz drückt ein Gerücht / Hörensagen aus?",
+      "options": [
+        "Die Mieten sollen bald steigen.",
+        "Die Mieten müssen bald steigen.",
+        "Die Mieten können bald steigen."
+      ],
+      "answer": 0
+    }
+  },
+  {
+    "id": "g-b2-8",
+    "level": "B2",
+    "title": "Zustandspassiv (sein + Partizip II) vs. Vorgangspassiv",
+    "explanation": "Vorgangspassiv (werden + Partizip II) describes an ongoing action/process. Zustandspassiv (sein + Partizip II) describes the resulting state after the action is complete.",
+    "examples": [
+      "Die Tür wird gerade geöffnet (action).",
+      "Die Tür ist geöffnet (state).",
+      "Das Problem wurde gelöst → Jetzt ist es gelöst."
+    ],
+    "exercise": {
+      "q": "Welcher Satz beschreibt einen Zustand?",
+      "options": [
+        "Das Fenster wird geputzt.",
+        "Das Fenster ist schon geputzt.",
+        "Das Fenster wurde geputzt."
+      ],
+      "answer": 1
+    }
+  },
+  {
+    "id": "g-b2-9",
+    "level": "B2",
+    "title": "Partizip I and Partizip II as adjectives",
+    "explanation": "Partizip I (infinitive + -d + ending) expresses an active, ongoing action (die steigenden Preise). Partizip II expresses a completed/passive state (das gelöste Problem).",
+    "examples": [
+      "Die lachenden Kinder laufen über den Platz.",
+      "Der unterschriebene Vertrag liegt auf dem Tisch."
+    ],
+    "exercise": {
+      "q": "Ergänzen Sie: Die ___ (wachsen) Kosten belasten viele Betriebe.",
+      "options": [
+        "gewachsenen",
+        "wachsenden",
+        "wachsende"
+      ],
+      "answer": 1
+    }
+  },
+  {
+    "id": "g-b2-10",
+    "level": "B2",
+    "title": "Konjunktiv II in the past (hätte/wäre + Partizip II)",
+    "explanation": "To express unreal conditions or regrets in the past, use 'hätte' or 'wäre' + Partizip II (with modal verbs: hätte + Infinitiv + Modal-Infinitiv).",
+    "examples": [
+      "Wenn ich mehr gelernt hätte, hätte ich die Prüfung bestanden.",
+      "Ohne deine Hilfe wäre ich zu spät gekommen.",
+      "Das hättest du mir früher sagen können!"
+    ],
+    "exercise": {
+      "q": "Ergänzen Sie: Wenn wir früher losgefahren ___, hätten wir den Zug erreicht.",
+      "options": [
+        "hätten",
+        "wären",
+        "würden"
+      ],
+      "answer": 1
+    }
+  },
+  {
+    "id": "g-b2-11",
+    "level": "B2",
+    "title": "Proportional & instrumental clauses (je … desto, indem)",
+    "explanation": "'je + comparative …, desto + comparative …' expresses a proportional relationship. 'indem' explains how/by what means something is achieved.",
+    "examples": [
+      "Je mehr man übt, desto sicherer spricht man.",
+      "Man spart Energie, indem man das Licht ausschaltet."
+    ],
+    "exercise": {
+      "q": "Ergänzen Sie: Je länger wir warten, ___ schwieriger wird die Lösung.",
+      "options": [
+        "desto",
+        "als",
+        "wie"
+      ],
+      "answer": 0
+    }
+  },
+  {
+    "id": "g-b2-12",
+    "level": "B2",
+    "title": "Genitive prepositions (trotz, während, wegen, aufgrund)",
+    "explanation": "Formal and academic German relies heavily on prepositions taking the genitive case: trotz (despite), während (during), wegen (because of), aufgrund (due to), innerhalb (within), statt (instead of).",
+    "examples": [
+      "Trotz des starken Regens fand das Konzert statt.",
+      "Aufgrund der hohen Nachfrage wird ein zweiter Kurs angeboten."
+    ],
+    "exercise": {
+      "q": "Ergänzen Sie: Während ___ (der Sommer) arbeiten viele Studierende.",
+      "options": [
+        "dem Sommer",
+        "des Sommers",
+        "den Sommer"
+      ],
+      "answer": 1
+    }
+  },
+  {
+    "id": "g-b2-13",
+    "level": "B2",
+    "title": "Futur II (assumptions about the past)",
+    "explanation": "Futur II (werden + Partizip II + haben/sein) is mostly used to express a likely assumption about something already completed in the past.",
+    "examples": [
+      "Er wird den Zug wohl verpasst haben.",
+      "Bis morgen Abend werden wir das Projekt abgeschlossen haben."
+    ],
+    "exercise": {
+      "q": "Ergänzen Sie: Sie antwortet nicht – sie wird ihr Handy zu Hause ___.",
+      "options": [
+        "vergessen haben",
+        "vergessen hat",
+        "vergisst haben"
+      ],
+      "answer": 0
+    }
+  },
+  {
+    "id": "g-b2-14",
+    "level": "B2",
+    "title": "Correlative 'es' with infinitive/dass clauses",
+    "explanation": "Verbs with prepositions (es geht um, sich freuen auf, achten auf) use 'darauf / darum / daran' as a placeholder before a 'dass' or 'zu'-infinitive clause.",
+    "examples": [
+      "Es geht darum, eine nachhaltige Lösung zu finden.",
+      "Wir achten darauf, dass alle Daten geschützt sind."
+    ],
+    "exercise": {
+      "q": "Ergänzen Sie: Ich freue mich ___, bald wieder von Ihnen zu hören.",
+      "options": [
+        "darauf",
+        "damit",
+        "daran"
+      ],
+      "answer": 0
+    }
+  }
 ]

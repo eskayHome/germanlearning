@@ -1,8 +1,834 @@
 [
-  {"id":"r-a1-3","level":"A1","title":"Mein Wochenende","text":"Am Samstag stehe ich spät auf. Ich frühstücke mit meiner Schwester. Danach gehen wir in den Park. Am Abend kochen wir Nudeln und sehen einen Film.","questions":[{"q":"Wann steht die Person auf?","options":["früh","spät","gar nicht"],"answer":1},{"q":"Was kochen sie am Abend?","options":["Suppe","Nudeln","Reis"],"answer":1}]},
-  {"id":"r-a1-4","level":"A1","title":"Im Supermarkt","text":"Ich brauche Brot, Käse und Wasser. Das Brot kostet zwei Euro. Der Käse ist teuer, aber lecker. Die Kasse ist links.","questions":[{"q":"Was kostet das Brot?","options":["ein Euro","zwei Euro","drei Euro"],"answer":1},{"q":"Wo ist die Kasse?","options":["rechts","links","im Keller"],"answer":1}]},
-  {"id":"r-a2-3","level":"A2","title":"Mein Job","text":"Ich arbeite seit drei Jahren in einer Bäckerei. Mein Chef ist nett und die Kollegen helfen mir gern. Die Arbeit beginnt früh um sechs Uhr. Deshalb gehe ich am Abend schon um neun ins Bett.","questions":[{"q":"Seit wann arbeitet die Person dort?","options":["seit einem Jahr","seit drei Jahren","seit zehn Jahren"],"answer":1},{"q":"Wann beginnt die Arbeit?","options":["um sechs Uhr","um acht Uhr","um zehn Uhr"],"answer":0}]},
-  {"id":"r-a2-4","level":"A2","title":"Eine Reise nach Italien","text":"Letzten Sommer bin ich nach Italien gefahren. Ich habe in einem kleinen Hotel gewohnt. Das Essen war sehr gut, und das Wetter war warm. Ich habe viele Fotos gemacht.","questions":[{"q":"Wohin ist die Person gefahren?","options":["nach Italien","nach Spanien","nach Frankreich"],"answer":0},{"q":"Wie war das Wetter?","options":["kalt","warm","nass"],"answer":1}]},
-  {"id":"r-b1-3","level":"B1","title":"Leben auf dem Land","text":"Immer mehr junge Familien ziehen aufs Land. Sie suchen mehr Ruhe und günstigere Wohnungen. Allerdings gibt es dort oft weniger Busse und Geschäfte. Viele Familien pendeln deshalb täglich in die Stadt, was viel Zeit kostet.","questions":[{"q":"Warum ziehen Familien aufs Land?","options":["für mehr Ruhe und günstigere Wohnungen","wegen mehr Busse","wegen mehr Geschäfte"],"answer":0},{"q":"Was ist ein Nachteil laut Text?","options":["Man muss pendeln.","Es gibt zu viel Lärm.","Die Wohnungen sind zu teuer."],"answer":0}]},
-  {"id":"r-b2-3","level":"B2","title":"Die Macht der Gewohnheit","text":"Gewohnheiten bestimmen einen großen Teil unseres Alltags. Forscher gehen davon aus, dass rund vierzig Prozent unserer täglichen Handlungen automatisch ablaufen. Wer schlechte Gewohnheiten ändern möchte, sollte daher nicht auf Willenskraft allein setzen, sondern die Umgebung verändern, etwa indem er Süßigkeiten aus dem Blickfeld entfernt.","questions":[{"q":"Wie viele tägliche Handlungen laufen laut Text automatisch ab?","options":["etwa zehn Prozent","etwa vierzig Prozent","etwa neunzig Prozent"],"answer":1},{"q":"Was empfiehlt der Text zum Ändern von Gewohnheiten?","options":["nur Willenskraft nutzen","die Umgebung verändern","mehr Süßigkeiten essen"],"answer":1}]}
+  {
+    "id": "r-a1-3",
+    "level": "A1",
+    "title": "Mein Wochenende",
+    "text": "Am Samstag stehe ich spät auf. Ich frühstücke mit meiner Schwester. Danach gehen wir in den Park. Am Abend kochen wir Nudeln und sehen einen Film.",
+    "questions": [
+      {
+        "q": "Wann steht die Person auf?",
+        "options": [
+          "früh",
+          "spät",
+          "gar nicht"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Was kochen sie am Abend?",
+        "options": [
+          "Suppe",
+          "Nudeln",
+          "Reis"
+        ],
+        "answer": 1
+      }
+    ]
+  },
+  {
+    "id": "r-a1-4",
+    "level": "A1",
+    "title": "Im Supermarkt",
+    "text": "Ich brauche Brot, Käse und Wasser. Das Brot kostet zwei Euro. Der Käse ist teuer, aber lecker. Die Kasse ist links.",
+    "questions": [
+      {
+        "q": "Was kostet das Brot?",
+        "options": [
+          "ein Euro",
+          "zwei Euro",
+          "drei Euro"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Wo ist die Kasse?",
+        "options": [
+          "rechts",
+          "links",
+          "im Keller"
+        ],
+        "answer": 1
+      }
+    ]
+  },
+  {
+    "id": "r-a2-3",
+    "level": "A2",
+    "title": "Mein Job",
+    "text": "Ich arbeite seit drei Jahren in einer Bäckerei. Mein Chef ist nett und die Kollegen helfen mir gern. Die Arbeit beginnt früh um sechs Uhr. Deshalb gehe ich am Abend schon um neun ins Bett.",
+    "questions": [
+      {
+        "q": "Seit wann arbeitet die Person dort?",
+        "options": [
+          "seit einem Jahr",
+          "seit drei Jahren",
+          "seit zehn Jahren"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Wann beginnt die Arbeit?",
+        "options": [
+          "um sechs Uhr",
+          "um acht Uhr",
+          "um zehn Uhr"
+        ],
+        "answer": 0
+      }
+    ]
+  },
+  {
+    "id": "r-a2-4",
+    "level": "A2",
+    "title": "Eine Reise nach Italien",
+    "text": "Letzten Sommer bin ich nach Italien gefahren. Ich habe in einem kleinen Hotel gewohnt. Das Essen war sehr gut, und das Wetter war warm. Ich habe viele Fotos gemacht.",
+    "questions": [
+      {
+        "q": "Wohin ist die Person gefahren?",
+        "options": [
+          "nach Italien",
+          "nach Spanien",
+          "nach Frankreich"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "Wie war das Wetter?",
+        "options": [
+          "kalt",
+          "warm",
+          "nass"
+        ],
+        "answer": 1
+      }
+    ]
+  },
+  {
+    "id": "r-b1-3",
+    "level": "B1",
+    "title": "Leben auf dem Land",
+    "text": "Immer mehr junge Familien ziehen aufs Land. Sie suchen mehr Ruhe und günstigere Wohnungen. Allerdings gibt es dort oft weniger Busse und Geschäfte. Viele Familien pendeln deshalb täglich in die Stadt, was viel Zeit kostet.",
+    "questions": [
+      {
+        "q": "Warum ziehen Familien aufs Land?",
+        "options": [
+          "für mehr Ruhe und günstigere Wohnungen",
+          "wegen mehr Busse",
+          "wegen mehr Geschäfte"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "Was ist ein Nachteil laut Text?",
+        "options": [
+          "Man muss pendeln.",
+          "Es gibt zu viel Lärm.",
+          "Die Wohnungen sind zu teuer."
+        ],
+        "answer": 0
+      }
+    ]
+  },
+  {
+    "id": "r-b2-3",
+    "level": "B2",
+    "title": "Die Macht der Gewohnheit",
+    "text": "Gewohnheiten bestimmen einen großen Teil unseres Alltags. Forscher gehen davon aus, dass rund vierzig Prozent unserer täglichen Handlungen automatisch ablaufen. Wer schlechte Gewohnheiten ändern möchte, sollte daher nicht auf Willenskraft allein setzen, sondern die Umgebung verändern, etwa indem er Süßigkeiten aus dem Blickfeld entfernt.",
+    "questions": [
+      {
+        "q": "Wie viele tägliche Handlungen laufen laut Text automatisch ab?",
+        "options": [
+          "etwa zehn Prozent",
+          "etwa vierzig Prozent",
+          "etwa neunzig Prozent"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Was empfiehlt der Text zum Ändern von Gewohnheiten?",
+        "options": [
+          "nur Willenskraft nutzen",
+          "die Umgebung verändern",
+          "mehr Süßigkeiten essen"
+        ],
+        "answer": 1
+      }
+    ]
+  },
+  {
+    "id": "r-a1-5",
+    "level": "A1",
+    "title": "Einladung zum Geburtstag",
+    "text": "Hallo Lukas, am Samstag habe ich Geburtstag! Ich mache am Abend ab 19 Uhr eine kleine Party bei mir zu Hause in der Bergstraße 12. Es gibt Pizza und Salat. Kannst du kommen? Bitte schreib mir bis Donnerstag. Viele Grüße, Mia.",
+    "questions": [
+      {
+        "q": "Wann ist die Party?",
+        "options": [
+          "Am Donnerstag",
+          "Am Samstag",
+          "Am Sonntag"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Was gibt es zu essen?",
+        "options": [
+          "Suppe und Brot",
+          "Fisch und Reis",
+          "Pizza und Salat"
+        ],
+        "answer": 2
+      }
+    ]
+  },
+  {
+    "id": "r-a1-6",
+    "level": "A1",
+    "title": "Wohnung zu vermieten (Anzeige)",
+    "text": "Schöne 2-Zimmer-Wohnung im Zentrum von Bonn. 55 Quadratmeter, Küche, Bad mit Dusche und kleiner Balkon. Miete: 650 Euro plus 120 Euro Nebenkosten. Ab 1. Mai frei. Keine Haustiere. Kontakt: 0228-987654.",
+    "questions": [
+      {
+        "q": "Wie viele Zimmer hat die Wohnung?",
+        "options": [
+          "ein Zimmer",
+          "zwei Zimmer",
+          "drei Zimmer"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Was ist in der Wohnung erlaubt?",
+        "options": [
+          "Ein Hund",
+          "Eine Katze",
+          "Keine Haustiere"
+        ],
+        "answer": 2
+      }
+    ]
+  },
+  {
+    "id": "r-a1-7",
+    "level": "A1",
+    "title": "Schild an der Arztpraxis",
+    "text": "Praxis Dr. Weber – Sprechzeiten: Montag bis Freitag von 8:00 bis 12:00 Uhr. Dienstag und Donnerstag auch nachmittags von 15:00 bis 18:00 Uhr. Am Wochenende geschlossen. Im Notfall rufen Sie bitte 112 an.",
+    "questions": [
+      {
+        "q": "Wann ist die Praxis nachmittags geöffnet?",
+        "options": [
+          "Montag und Mittwoch",
+          "Dienstag und Donnerstag",
+          "Freitag und Samstag"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Was macht man am Wochenende im Notfall?",
+        "options": [
+          "In die Praxis kommen",
+          "112 anrufen",
+          "Bis Montag warten"
+        ],
+        "answer": 1
+      }
+    ]
+  },
+  {
+    "id": "r-a1-8",
+    "level": "A1",
+    "title": "Postkarte aus dem Urlaub",
+    "text": "Liebe Oma, viele Grüße aus Österreich! Das Wetter ist super: die Sonne scheint und es ist 25 Grad warm. Wir wohnen in einem kleinen Hotel am See. Morgens gehen wir schwimmen und abends essen wir im Restaurant. Bis nächste Woche! Dein Jan.",
+    "questions": [
+      {
+        "q": "Wo macht Jan Urlaub?",
+        "options": [
+          "In Deutschland",
+          "In Österreich",
+          "In Spanien"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Wie ist das Wetter?",
+        "options": [
+          "Es regnet",
+          "Es schneit",
+          "Die Sonne scheint"
+        ],
+        "answer": 2
+      }
+    ]
+  },
+  {
+    "id": "r-a1-9",
+    "level": "A1",
+    "title": "Deutschkurs an der Sprachschule",
+    "text": "Neuer A1-Abendkurs ab 10. September! Immer montags und mittwochs von 18:30 bis 20:00 Uhr. Kleine Gruppen mit maximal 10 Personen. Preis: 180 Euro für 8 Wochen. Anmeldung im Büro oder per E-Mail an info@sprachschule-nord.de.",
+    "questions": [
+      {
+        "q": "An welchen Tagen findet der Kurs statt?",
+        "options": [
+          "Montag und Mittwoch",
+          "Dienstag und Donnerstag",
+          "Samstag und Sonntag"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "Wie lange dauert ein Kursabend?",
+        "options": [
+          "eine Stunde",
+          "eineinhalb Stunden",
+          "zwei Stunden"
+        ],
+        "answer": 1
+      }
+    ]
+  },
+  {
+    "id": "r-a1-10",
+    "level": "A1",
+    "title": "Hinweis im Museum",
+    "text": "Willkommen im Stadtmuseum! Eintritt: Erwachsene 8 Euro, Kinder bis 12 Jahre frei. Bitte lassen Sie große Taschen und Rucksäcke an der Garderobe. Fotografieren ohne Blitz ist erlaubt. Das Café im Erdgeschoss hat bis 17:30 Uhr geöffnet.",
+    "questions": [
+      {
+        "q": "Wie viel zahlen Kinder unter 12 Jahren?",
+        "options": [
+          "8 Euro",
+          "4 Euro",
+          "nichts (frei)"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "Darf man im Museum fotografieren?",
+        "options": [
+          "Ja, ohne Blitz",
+          "Ja, mit Blitz",
+          "Nein, nie"
+        ],
+        "answer": 0
+      }
+    ]
+  },
+  {
+    "id": "r-a1-11",
+    "level": "A1",
+    "title": "Nachricht von der Kollegin",
+    "text": "Guten Morgen Thomas, ich habe heute leider hohes Fieber und kann nicht ins Büro kommen. Kannst du bitte um 10 Uhr das Meeting mit Frau Becker übernehmen? Die Unterlagen liegen auf meinem Tisch. Danke! Liebe Grüße, Sandra.",
+    "questions": [
+      {
+        "q": "Warum kommt Sandra nicht ins Büro?",
+        "options": [
+          "Sie hat Urlaub",
+          "Sie hat Fieber",
+          "Sie hat einen Zug verpasst"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Wo liegen die Unterlagen?",
+        "options": [
+          "Auf Sandras Tisch",
+          "Im Meetingraum",
+          "Bei Frau Becker"
+        ],
+        "answer": 0
+      }
+    ]
+  },
+  {
+    "id": "r-a1-12",
+    "level": "A1",
+    "title": "Im Kaufhaus",
+    "text": "Information im Kaufhaus: Erdgeschoss – Kosmetik und Taschen. 1. Stock – Damenkleidung und Schuhe. 2. Stock – Herrenkleidung und Sport. 3. Stock – Bücher, Spielzeug und Restaurant. Aufzüge sind rechts neben der Treppe.",
+    "questions": [
+      {
+        "q": "Wo findet man Schuhe?",
+        "options": [
+          "Im Erdgeschoss",
+          "Im 1. Stock",
+          "Im 2. Stock"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "In welchem Stock kann man etwas essen?",
+        "options": [
+          "Im 1. Stock",
+          "Im 2. Stock",
+          "Im 3. Stock"
+        ],
+        "answer": 2
+      }
+    ]
+  },
+  {
+    "id": "r-a2-5",
+    "level": "A2",
+    "title": "Zeitungsartikel: Mit dem Fahrrad zur Arbeit",
+    "text": "Immer mehr Menschen in Hamburg fahren mit dem Fahrrad ins Büro, obwohl das Wetter im Norden oft windig ist. Grund dafür sind die vielen Staus am Morgen und die hohen Benzinpreise. Viele Firmen bieten ihren Mitarbeitern jetzt sogar sichere Fahrradplätze und Duschen an.",
+    "questions": [
+      {
+        "q": "Warum fahren viele Menschen in Hamburg mit dem Fahrrad?",
+        "options": [
+          "Weil das Wetter immer sonnig ist",
+          "Wegen der Staus und Benzinpreise",
+          "Weil es keine Busse gibt"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Was bieten manche Firmen an?",
+        "options": [
+          "Kostenlose Fahrräder",
+          "Sichere Fahrradplätze und Duschen",
+          "Längere Mittagspausen"
+        ],
+        "answer": 1
+      }
+    ]
+  },
+  {
+    "id": "r-a2-6",
+    "level": "A2",
+    "title": "E-Mail vom Vermieter",
+    "text": "Liebe Mieterinnen und Mieter, am kommenden Donnerstag wird zwischen 9:00 und 13:00 Uhr die Heizung im ganzen Haus repariert. In dieser Zeit gibt es leider kein warmes Wasser. Bitte lassen Sie die Haustür für die Handwerker offen. Vielen Dank für Ihr Verständnis! Hausverwaltung Becker.",
+    "questions": [
+      {
+        "q": "Was passiert am Donnerstag?",
+        "options": [
+          "Das Haus wird gestrichen",
+          "Die Heizung wird repariert",
+          "Die Miete wird erhöht"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Was funktioniert von 9 bis 13 Uhr nicht?",
+        "options": [
+          "Der Strom",
+          "Das Internet",
+          "Das warme Wasser"
+        ],
+        "answer": 2
+      }
+    ]
+  },
+  {
+    "id": "r-a2-7",
+    "level": "A2",
+    "title": "Kursprogramm der Volkshochschule",
+    "text": "Kochkurs 'Schnelle Küche für Berufstätige': Lernen Sie in vier Abenden einfache und gesunde Gerichte für jeden Tag. Kursnummer: 402. Beginn: Dienstag, 12. Oktober, 18:30–21:00 Uhr. Gebühr: 65 Euro inklusive Zutaten. Bitte bringen Sie eine Schürze und Behälter für Reste mit.",
+    "questions": [
+      {
+        "q": "Für wen ist der Kochkurs gedacht?",
+        "options": [
+          "Für Berufstätige",
+          "Für Profiköche",
+          "Nur für Kinder"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "Was ist im Preis von 65 Euro enthalten?",
+        "options": [
+          "Eine Schürze",
+          "Die Zutaten",
+          "Ein Kochbuch"
+        ],
+        "answer": 1
+      }
+    ]
+  },
+  {
+    "id": "r-a2-8",
+    "level": "A2",
+    "title": "Erfahrungsbericht: Mein erstes Jahr in Deutschland",
+    "text": "Als ich vor einem Jahr aus Brasilien nach Stuttgart gekommen bin, war alles neu für mich. Am Anfang hatte ich Schwierigkeiten mit der Sprache, besonders beim Telefonieren. Deshalb habe ich einen Intensivkurs besucht und bin einem Sportverein beigetreten. Dort habe ich schnell nette Freunde gefunden.",
+    "questions": [
+      {
+        "q": "Was fiel der Person am Anfang besonders schwer?",
+        "options": [
+          "Einkaufen",
+          "Telefonieren",
+          "Zugfahren"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Wie hat sie Freunde gefunden?",
+        "options": [
+          "In einem Sportverein",
+          "Auf einer Party",
+          "Im Büro"
+        ],
+        "answer": 0
+      }
+    ]
+  },
+  {
+    "id": "r-a2-9",
+    "level": "A2",
+    "title": "Online-Shop: Rückgabe und Umtausch",
+    "text": "Wenn Ihnen ein Artikel nicht passt oder nicht gefällt, können Sie ihn innerhalb von 14 Tagen kostenlos zurückschicken. Benutzen Sie dafür einfach das Rücksendeetikett aus dem Paket. Sobald die Ware bei uns ankommt, überweisen wir das Geld innerhalb von fünf Werktagen auf Ihr Konto zurück.",
+    "questions": [
+      {
+        "q": "Wie lange kann man Artikel kostenlos zurückschicken?",
+        "options": [
+          "7 Tage",
+          "14 Tage",
+          "30 Tage"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Wann bekommt man das Geld zurück?",
+        "options": [
+          "Sofort beim Abschicken",
+          "Innerhalb von fünf Werktagen nach Ankunft",
+          "Erst nach einem Monat"
+        ],
+        "answer": 1
+      }
+    ]
+  },
+  {
+    "id": "r-a2-10",
+    "level": "A2",
+    "title": "Informationstafel im Schwimmbad",
+    "text": "Herzlich willkommen im Hallenbad! Bitte duschen Sie vor dem Schwimmen gründlich. Im Beckenbereich ist das Laufen und Springen vom Beckenrand verboten. Wertsachen können Sie in den Schließfächern in der Umkleidekabine sicher aufbewahren. Dafür benötigen Sie eine 1-Euro-Münze.",
+    "questions": [
+      {
+        "q": "Was muss man vor dem Schwimmen tun?",
+        "options": [
+          "Gründlich duschen",
+          "Einen Euro zahlen",
+          "Vom Beckenrand springen"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "Was braucht man für die Schließfächer?",
+        "options": [
+          "Einen Schlüssel von der Kasse",
+          "Eine 1-Euro-Münze",
+          "Einen Ausweis"
+        ],
+        "answer": 1
+      }
+    ]
+  },
+  {
+    "id": "r-a2-11",
+    "level": "A2",
+    "title": "Stellenanzeige: Aushilfe im Café gesucht",
+    "text": "Wir suchen ab sofort eine freundliche Aushilfe für unser Café in der Altstadt. Arbeitszeit: samstags und sonntags von 9:00 bis 15:00 Uhr. Erfahrung im Service ist ein Vorteil, aber nicht nötig – wir lernen Sie gern an! Bewerbungen bitte telefonisch unter 0176-554433.",
+    "questions": [
+      {
+        "q": "Wann muss man arbeiten?",
+        "options": [
+          "Montag bis Freitag",
+          "Am Wochenende",
+          "Nur abends"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Wie soll man sich bewerben?",
+        "options": [
+          "Per Post",
+          "Per Telefon",
+          "Persönlich mit Lebenslauf"
+        ],
+        "answer": 1
+      }
+    ]
+  },
+  {
+    "id": "r-a2-12",
+    "level": "A2",
+    "title": "Nachricht über den Umzug",
+    "text": "Hallo Lena, wir sind endlich in unsere neue Wohnung umgezogen! Sie liegt etwas weiter außerhalb, deshalb brauche ich jetzt 25 Minuten zur Arbeit. Aber dafür haben wir einen großen Balkon und es ist abends total ruhig. Nächsten Samstag machen wir eine kleine Einweihungsparty – kommst du?",
+    "questions": [
+      {
+        "q": "Was ist ein Nachteil der neuen Wohnung?",
+        "options": [
+          "Sie hat keinen Balkon",
+          "Es ist sehr laut",
+          "Der Arbeitsweg ist länger"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "Was plant der Absender für nächsten Samstag?",
+        "options": [
+          "Einen Umzug",
+          "Eine Einweihungsparty",
+          "Einen Ausflug"
+        ],
+        "answer": 1
+      }
+    ]
+  },
+  {
+    "id": "r-b1-4",
+    "level": "B1",
+    "title": "Blogbeitrag: Leben ohne eigenes Auto",
+    "text": "Vor zwei Jahren habe ich mein Auto verkauft, weil die Kosten für Versicherung, Benzin und Reparaturen immer höher wurden. Seitdem nutze ich den öffentlichen Nahverkehr und ein Carsharing-Angebot, wenn ich doch einmal etwas Schweres transportieren muss. Obwohl man bei Regen manchmal länger auf den Bus wartet, bin ich heute entspannter und spare jeden Monat rund 250 Euro.",
+    "questions": [
+      {
+        "q": "Warum hat der Autor sein Auto verkauft?",
+        "options": [
+          "Wegen eines Unfalls",
+          "Wegen der hohen Kosten",
+          "Weil er umgezogen ist"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Was nutzt er für schwere Transporte?",
+        "options": [
+          "Ein Taxi",
+          "Ein Carsharing-Angebot",
+          "Das Fahrrad"
+        ],
+        "answer": 1
+      }
+    ]
+  },
+  {
+    "id": "r-b1-5",
+    "level": "B1",
+    "title": "Leserbrief: Schuluniformen in Deutschland?",
+    "text": "In vielen Ländern tragen Schülerinnen und Schüler eine Uniform, in Deutschland wird darüber immer wieder diskutiert. Befürworter meinen, dass dadurch weniger Druck entsteht, teure Markenkleidung zu kaufen. Kritiker betonen hingegen, dass Jugendliche über ihre Kleidung ihre Persönlichkeit ausdrücken möchten. Ich persönlich fände zumindest einfache Regeln für angemessene Kleidung sinnvoll.",
+    "questions": [
+      {
+        "q": "Welches Argument spricht laut Text für Schuluniformen?",
+        "options": [
+          "Sie sind wärmer",
+          "Weniger Druck durch teure Markenkleidung",
+          "Bessere Schulnoten"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Was befürchten Kritiker?",
+        "options": [
+          "Zu hohe Kosten für Eltern",
+          "Dass Jugendliche ihre Persönlichkeit weniger ausdrücken können",
+          "Dass die Uniformen unbequem sind"
+        ],
+        "answer": 1
+      }
+    ]
+  },
+  {
+    "id": "r-b1-6",
+    "level": "B1",
+    "title": "Ratgeber: Sicher im Homeoffice arbeiten",
+    "text": "Wer regelmäßig von zu Hause aus arbeitet, sollte nicht nur auf einen ergonomischen Stuhl achten, sondern auch feste Arbeitszeiten einhalten. Ohne klare Grenzen zwischen Beruf und Freizeit fällt es vielen schwer, abends abzuschalten. Experten empfehlen außerdem, mittags mindestens zwanzig Minuten an die frische Luft zu gehen, um die Konzentration zu stärken.",
+    "questions": [
+      {
+        "q": "Welches Problem entsteht oft ohne feste Arbeitszeiten im Homeoffice?",
+        "options": [
+          "Man verdient weniger",
+          "Man kann abends schwer abschalten",
+          "Das Internet wird langsamer"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Was raten Experten für die Mittagspause?",
+        "options": [
+          "Länger zu schlafen",
+          "An die frische Luft zu gehen",
+          "Schneller zu essen"
+        ],
+        "answer": 1
+      }
+    ]
+  },
+  {
+    "id": "r-b1-7",
+    "level": "B1",
+    "title": "Freiwilliges Engagement im Tierheim",
+    "text": "Das städtische Tierheim sucht zuverlässige Ehrenamtliche, die zweimal pro Woche mit den Hunden spazieren gehen oder bei der Pflege der Katzen helfen. Vorkenntnisse sind nicht erforderlich, allerdings sollten Interessierte mindestens 18 Jahre alt sein und eine kurze Einführung besuchen. Wer mitmachen möchte, kann sich direkt über das Online-Formular anmelden.",
+    "questions": [
+      {
+        "q": "Welche Voraussetzung gilt für Ehrenamtliche?",
+        "options": [
+          "Eine Ausbildung als Tierarzt",
+          "Mindestalter 18 Jahre",
+          "Ein eigenes Auto"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Wie meldet man sich an?",
+        "options": [
+          "Über ein Online-Formular",
+          "Nur per Brief",
+          "Telefonisch am Wochenende"
+        ],
+        "answer": 0
+      }
+    ]
+  },
+  {
+    "id": "r-b1-8",
+    "level": "B1",
+    "title": "Nachhaltiges Reisen mit dem Nachtzug",
+    "text": "Immer mehr Europäer entdecken den Nachtzug als umweltfreundliche Alternative zum Flugzeug. Man steigt abends im Stadtzentrum ein, schläft im Liege- oder Schlafwagen und kommt am nächsten Morgen ausgeruht am Zielort an. Zwar sind die Tickets bei kurzfristiger Buchung oft teurer als Billigflüge, doch spart man sich gleichzeitig eine Übernachtung im Hotel.",
+    "questions": [
+      {
+        "q": "Welchen Vorteil hat der Nachtzug gegenüber dem Flugzeug?",
+        "options": [
+          "Er ist immer billiger",
+          "Man spart eine Hotelübernachtung",
+          "Man kommt schneller an"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Wann sind Nachtzug-Tickets oft teuer?",
+        "options": [
+          "Bei kurzfristiger Buchung",
+          "Im Winter",
+          "Wenn man zu zweit reist"
+        ],
+        "answer": 0
+      }
+    ]
+  },
+  {
+    "id": "r-b2-4",
+    "level": "B2",
+    "title": "Leitartikel: Die Vier-Tage-Woche auf dem Prüfstand",
+    "text": "Mehrere europäische Pilotprojekte zur Vier-Tage-Woche bei vollem Lohnausgleich liefern überraschend positive Ergebnisse: Während die Gesamtarbeitszeit sank, blieb die Produktivität nicht nur stabil, sondern stieg in einigen Betrieben sogar leicht an. Zugleich gingen die krankheitsbedingten Fehlzeiten deutlich zurück. Kritiker aus dem Handwerk und der Pflege wenden jedoch ein, dass sich Präsenzberufe kaum ohne zusätzliches Personal auf vier Tage komprimieren lassen.",
+    "questions": [
+      {
+        "q": "Was zeigten die Pilotprojekte zur Produktivität?",
+        "options": [
+          "Sie sank stark",
+          "Sie blieb stabil oder stieg leicht",
+          "Sie wurde nicht gemessen"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Wo sehen Kritiker besondere Schwierigkeiten?",
+        "options": [
+          "In der IT-Branche",
+          "In Präsenzberufen wie Pflege und Handwerk",
+          "Bei großen Konzernen"
+        ],
+        "answer": 1
+      }
+    ]
+  },
+  {
+    "id": "r-b2-5",
+    "level": "B2",
+    "title": "Wissenschaft: Schlafmangel und Gedächtnis",
+    "text": "Neurowissenschaftliche Studien belegen, dass während des Tiefschlafs neu gelernte Informationen vom Kurzzeit- ins Langzeitgedächtnis übertragen werden. Wer vor einer Prüfung die Nacht durchlernt, schadet seiner Leistungsfähigkeit demzufolge mehr, als er ihr nützt. Bereits eine Schlafdauer von unter sechs Stunden beeinträchtigt sowohl die Konzentrationsspanne als auch die Fähigkeit, komplexe Zusammenhänge zu erkennen.",
+    "questions": [
+      {
+        "q": "Was geschieht laut Studien im Tiefschlaf?",
+        "options": [
+          "Informationen werden gelöscht",
+          "Wissen wird ins Langzeitgedächtnis übertragen",
+          "Das Gehirn verbraucht keine Energie"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Warum ist Durchlernen vor einer Prüfung kontraproduktiv?",
+        "options": [
+          "Es beeinträchtigt Konzentration und Verständnis",
+          "Es erhöht den Blutdruck dauerhaft",
+          "Man vergisst alte Sprachen"
+        ],
+        "answer": 0
+      }
+    ]
+  },
+  {
+    "id": "r-b2-6",
+    "level": "B2",
+    "title": "Medienkompetenz im Zeitalter sozialer Netzwerke",
+    "text": "Algorithmen sozialer Plattformen bevorzugen Inhalte, die starke Emotionen wie Empörung oder Begeisterung auslösen, da diese besonders häufig geteilt werden. Dadurch entsteht leicht der Eindruck, die Gesellschaft sei stärker polarisiert, als sie es tatsächlich ist. Medienpädagogen fordern daher, bereits in der Schule zu vermitteln, wie man Quellen überprüft und Meinung von belegter Information unterscheidet.",
+    "questions": [
+      {
+        "q": "Welche Beiträge werden von Algorithmen bevorzugt?",
+        "options": [
+          "Lange wissenschaftliche Texte",
+          "Stark emotionale Inhalte",
+          "Neutrale Nachrichtenagenturen"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Was fordern Medienpädagogen?",
+        "options": [
+          "Ein Verbot sozialer Medien",
+          "Quellenprüfung bereits in der Schule zu lehren",
+          "Weniger Werbung im Fernsehen"
+        ],
+        "answer": 1
+      }
+    ]
+  },
+  {
+    "id": "r-b2-7",
+    "level": "B2",
+    "title": "Stadtplanung: Schwammstädte gegen Extremwetter",
+    "text": "Angesichts häufigerer Starkregenereignisse und längerer Hitzeperioden setzen viele Kommunen auf das Konzept der sogenannten Schwammstadt. Anstatt Regenwasser möglichst schnell über die Kanalisation abzuleiten, wird es durch begrünte Dächer, versickerungsfähige Gehwege und Parks vor Ort gespeichert. Bei Hitze verdunstet dieses Wasser wieder und kühlt die Umgebung spürbar ab.",
+    "questions": [
+      {
+        "q": "Was ist das Grundprinzip einer Schwammstadt?",
+        "options": [
+          "Wasser schneller ins Meer leiten",
+          "Regenwasser lokal speichern und nutzen",
+          "Mehr Tiefgaragen bauen"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Welchen Effekt hat das gespeicherte Wasser bei Hitze?",
+        "options": [
+          "Es kühlt die Umgebung durch Verdunstung",
+          "Es schädigt die Straßen",
+          "Es verhindert Regen"
+        ],
+        "answer": 0
+      }
+    ]
+  },
+  {
+    "id": "r-b2-8",
+    "level": "B2",
+    "title": "Künstliche Intelligenz in der Medizin",
+    "text": "In der Radiologie unterstützen KI-Systeme Ärztinnen und Ärzte bereits dabei, kleinste Auffälligkeiten auf Röntgenbildern schneller zu entdecken. Dennoch warnen Ethikkommissionen davor, Entscheidungen vollständig an automatisierte Systeme zu delegieren. Die endgültige Verantwortung sowie das persönliche Gespräch mit den Patientinnen und Patienten müsse weiterhin beim Menschen bleiben.",
+    "questions": [
+      {
+        "q": "Wo hilft KI heute schon in der Medizin?",
+        "options": [
+          "Beim Erkennen von Auffälligkeiten auf Röntgenbildern",
+          "Sie ersetzt alle Chirurgen",
+          "Sie stellt Medikamente her"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "Was betonen Ethikkommissionen?",
+        "options": [
+          "KI sollte teurer werden",
+          "Verantwortung und Gespräch müssen beim Menschen bleiben",
+          "Patienten sollten ihre Bilder selbst auswerten"
+        ],
+        "answer": 1
+      }
+    ]
+  }
 ]

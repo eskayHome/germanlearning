@@ -1,6 +1,393 @@
 [
-  {"id":"w-a1-3","level":"A1","formal":false,"min_words":15,"prompt":"Schreiben Sie eine kurze Nachricht an Ihre Kollegin: Sagen Sie, wann Sie Zeit haben, und fragen Sie nach einem Treffen.","must_include":["ich habe","Zeit","treffen"],"model_answer":"Hallo Julia, ich habe am Donnerstag Zeit. Können wir uns um zehn Uhr im Café treffen? Bis dann, Max."},
-  {"id":"w-a2-3","level":"A2","formal":true,"min_words":30,"prompt":"Sie haben eine Wohnung gefunden, aber Ihr Mietvertrag beginnt später. Schreiben Sie eine E-Mail an den Vermieter und bitten Sie um einen späteren Einzugstermin.","must_include":["Sehr geehrte","einziehen","Dank"],"model_answer":"Sehr geehrte Frau Berger, vielen Dank für die Zusage zur Wohnung. Leider kann ich erst ab dem 15. August einziehen. Wäre das für Sie in Ordnung? Vielen Dank für Ihr Verständnis. Mit freundlichen Grüßen, Ali Yilmaz."},
-  {"id":"w-b1-3","level":"B1","formal":true,"min_words":80,"prompt":"Sie haben eine Beschwerde über einen Online-Kauf. Schreiben Sie eine E-Mail an den Shop: Beschreiben Sie das Problem, nennen Sie einen Grund und schlagen Sie eine Lösung vor.","must_include":["beschädigt","Grund","schlage vor"],"model_answer":"Sehr geehrte Damen und Herren, ich habe vor zwei Wochen einen Laptop bei Ihnen bestellt. Leider ist das Gerät beschädigt angekommen. Der Grund liegt vermutlich im Transport. Ich schlage vor, dass Sie mir ein neues Gerät schicken oder den Kaufpreis erstatten. Ich freue mich auf Ihre Antwort. Mit freundlichen Grüßen, Sara Weber."},
-  {"id":"w-b2-3","level":"B2","formal":true,"min_words":150,"prompt":"Schreiben Sie einen Leserbrief zum Thema 'Lohnt sich ein Studium noch?'. Wägen Sie Vor- und Nachteile ab und ziehen Sie ein begründetes Fazit.","must_include":["einerseits","andererseits","Fazit"],"model_answer":"Sehr geehrte Redaktion, die Frage, ob sich ein Studium noch lohnt, beschäftigt viele junge Menschen. Einerseits eröffnet ein Abschluss oft bessere Berufschancen und ein höheres Einkommen. Andererseits sind die Kosten hoch, und nicht jede Tätigkeit verlangt einen akademischen Abschluss. Mein Fazit lautet daher, dass ein Studium sinnvoll ist, wenn man ein klares Berufsziel hat. Mit freundlichen Grüßen, Lena Fischer."}
+  {
+    "id": "w-a1-3",
+    "level": "A1",
+    "formal": false,
+    "min_words": 15,
+    "prompt": "Schreiben Sie eine kurze Nachricht an Ihre Kollegin: Sagen Sie, wann Sie Zeit haben, und fragen Sie nach einem Treffen.",
+    "must_include": [
+      "ich habe",
+      "Zeit",
+      "treffen"
+    ],
+    "model_answer": "Hallo Julia, ich habe am Donnerstag Zeit. Können wir uns um zehn Uhr im Café treffen? Bis dann, Max."
+  },
+  {
+    "id": "w-a2-3",
+    "level": "A2",
+    "formal": true,
+    "min_words": 30,
+    "prompt": "Sie haben eine Wohnung gefunden, aber Ihr Mietvertrag beginnt später. Schreiben Sie eine E-Mail an den Vermieter und bitten Sie um einen späteren Einzugstermin.",
+    "must_include": [
+      "Sehr geehrte",
+      "einziehen",
+      "Dank"
+    ],
+    "model_answer": "Sehr geehrte Frau Berger, vielen Dank für die Zusage zur Wohnung. Leider kann ich erst ab dem 15. August einziehen. Wäre das für Sie in Ordnung? Vielen Dank für Ihr Verständnis. Mit freundlichen Grüßen, Ali Yilmaz."
+  },
+  {
+    "id": "w-b1-3",
+    "level": "B1",
+    "formal": true,
+    "min_words": 80,
+    "prompt": "Sie haben eine Beschwerde über einen Online-Kauf. Schreiben Sie eine E-Mail an den Shop: Beschreiben Sie das Problem, nennen Sie einen Grund und schlagen Sie eine Lösung vor.",
+    "must_include": [
+      "beschädigt",
+      "Grund",
+      "schlage vor"
+    ],
+    "model_answer": "Sehr geehrte Damen und Herren, ich habe vor zwei Wochen einen Laptop bei Ihnen bestellt. Leider ist das Gerät beschädigt angekommen. Der Grund liegt vermutlich im Transport. Ich schlage vor, dass Sie mir ein neues Gerät schicken oder den Kaufpreis erstatten. Ich freue mich auf Ihre Antwort. Mit freundlichen Grüßen, Sara Weber."
+  },
+  {
+    "id": "w-b2-3",
+    "level": "B2",
+    "formal": true,
+    "min_words": 150,
+    "prompt": "Schreiben Sie einen Leserbrief zum Thema 'Lohnt sich ein Studium noch?'. Wägen Sie Vor- und Nachteile ab und ziehen Sie ein begründetes Fazit.",
+    "must_include": [
+      "einerseits",
+      "andererseits",
+      "Fazit"
+    ],
+    "model_answer": "Sehr geehrte Redaktion, die Frage, ob sich ein Studium noch lohnt, beschäftigt viele junge Menschen. Einerseits eröffnet ein Abschluss oft bessere Berufschancen und ein höheres Einkommen. Andererseits sind die Kosten hoch, und nicht jede Tätigkeit verlangt einen akademischen Abschluss. Mein Fazit lautet daher, dass ein Studium sinnvoll ist, wenn man ein klares Berufsziel hat. Mit freundlichen Grüßen, Lena Fischer."
+  },
+  {
+    "id": "w-a1-4",
+    "level": "A1",
+    "formal": true,
+    "min_words": 25,
+    "prompt": "Sie möchten ein Hotelzimmer in München reservieren. Schreiben Sie eine E-Mail an das Hotel: Wann kommen Sie? Wie viele Nächte bleiben Sie? Fragen Sie nach dem Preis.",
+    "must_include": [
+      "Zimmer",
+      "Nächte",
+      "kostet"
+    ],
+    "model_answer": "Sehr geehrte Damen und Herren, ich möchte vom 10. bis 13. Mai ein Einzelzimmer reservieren. Ich bleibe drei Nächte. Wie viel kostet das Zimmer mit Frühstück? Vielen Dank. Mit freundlichen Grüßen, Peter Neumann."
+  },
+  {
+    "id": "w-a1-5",
+    "level": "A1",
+    "formal": false,
+    "min_words": 25,
+    "prompt": "Sie laden Ihren Freund Tim zu Ihrer Geburtstagsparty ein. Schreiben Sie eine Nachricht: Wann ist die Party? Wo findet sie statt? Was soll Tim mitbringen?",
+    "must_include": [
+      "Geburtstag",
+      "Uhr",
+      "mitbringen"
+    ],
+    "model_answer": "Hallo Tim, am Samstag feiere ich meinen Geburtstag! Die Party beginnt um 19 Uhr bei mir zu Hause. Kannst du bitte Musik mitbringen? Ich freue mich auf dich! Liebe Grüße, Anna."
+  },
+  {
+    "id": "w-a1-6",
+    "level": "A1",
+    "formal": true,
+    "min_words": 25,
+    "prompt": "Sie haben am Dienstag einen Termin beim Arzt, aber Sie können nicht kommen. Schreiben Sie an die Praxis: Entschuldigen Sie sich, nennen Sie den Grund und bitten Sie um einen neuen Termin.",
+    "must_include": [
+      "Termin",
+      "nicht kommen",
+      "neu"
+    ],
+    "model_answer": "Sehr geehrte Damen und Herren, ich habe am Dienstag um 10 Uhr einen Termin bei Ihnen. Leider kann ich nicht kommen, weil ich arbeiten muss. Kann ich bitte einen neuen Termin am Donnerstag bekommen? Vielen Dank! Mit freundlichen Grüßen, Sara Ali."
+  },
+  {
+    "id": "w-a1-7",
+    "level": "A1",
+    "formal": false,
+    "min_words": 25,
+    "prompt": "Sie sind im Urlaub am Meer. Schreiben Sie eine Postkarte an Ihre Freundin Lena: Wo sind Sie? Wie ist das Wetter? Was machen Sie jeden Tag?",
+    "must_include": [
+      "Urlaub",
+      "Wetter",
+      "jeden Tag"
+    ],
+    "model_answer": "Liebe Lena, viele Grüße aus meinem Urlaub in Spanien! Das Wetter ist wunderbar und die Sonne scheint. Ich gehe jeden Tag im Meer schwimmen und esse viel Obst. Bis bald! Dein Max."
+  },
+  {
+    "id": "w-a1-8",
+    "level": "A1",
+    "formal": true,
+    "min_words": 25,
+    "prompt": "Sie haben eine Anzeige für eine Wohnung gelesen. Schreiben Sie an den Vermieter, Herrn Wolf: Sagen Sie, Sie interessieren sich für die Wohnung, fragen Sie nach der Miete und einem Besichtigungstermin.",
+    "must_include": [
+      "Wohnung",
+      "Miete",
+      "Termin"
+    ],
+    "model_answer": "Sehr geehrter Herr Wolf, ich interessiere mich sehr für Ihre Wohnung. Wie hoch ist die Miete mit Nebenkosten? Wann kann ich die Wohnung sehen? Bitte geben Sie mir einen Termin. Mit freundlichen Grüßen, Nadia Kaya."
+  },
+  {
+    "id": "w-a1-9",
+    "level": "A1",
+    "formal": true,
+    "min_words": 20,
+    "prompt": "Sie sind krank und können heute nicht zum Deutschkurs gehen. Schreiben Sie eine E-Mail an Ihre Lehrerin, Frau Becker: Sagen Sie, warum Sie fehlen, und fragen Sie nach den Hausaufgaben.",
+    "must_include": [
+      "krank",
+      "Kurs",
+      "Hausaufgaben"
+    ],
+    "model_answer": "Liebe Frau Becker, ich bin heute leider krank und habe Fieber. Deshalb kann ich nicht in den Kurs kommen. Welche Hausaufgaben haben wir für morgen? Vielen Dank! Viele Grüße, Daniel."
+  },
+  {
+    "id": "w-a1-10",
+    "level": "A1",
+    "formal": true,
+    "min_words": 25,
+    "prompt": "Goethe A1 Klassiker: Sie möchten im Sommer nach Dresden fahren. Schreiben Sie an die Touristeninformation: Wann kommen Sie? Bitten Sie um Informationen über Hotels und Sehenswürdigkeiten.",
+    "must_include": [
+      "Dresden",
+      "Hotels",
+      "Informationen"
+    ],
+    "model_answer": "Sehr geehrte Damen und Herren, ich fahre im August für vier Tage nach Dresden. Können Sie mir bitte Informationen über günstige Hotels und das Stadtprogramm schicken? Vielen Dank für Ihre Hilfe! Mit freundlichen Grüßen, Sofia Rossi."
+  },
+  {
+    "id": "w-a1-11",
+    "level": "A1",
+    "formal": false,
+    "min_words": 20,
+    "prompt": "Sie möchten am Sonntag mit Ihrem Freund Paul ins Kino gehen. Schreiben Sie ihm: Welchen Film wollen Sie sehen? Wann und wo treffen Sie sich?",
+    "must_include": [
+      "Sonntag",
+      "Kino",
+      "treffen"
+    ],
+    "model_answer": "Hallo Paul, hast du am Sonntag Zeit? Ich möchte gern ins Kino gehen und einen neuen Film sehen. Wollen wir uns um 17 Uhr vor dem Kino treffen? Schreib mir! Grüße, Jonas."
+  },
+  {
+    "id": "w-a2-4",
+    "level": "A2",
+    "formal": false,
+    "min_words": 30,
+    "prompt": "Goethe A2 Teil 1 (SMS/Kurznachricht): Sie sind mit Ihrem Freund Marco verabredet, aber Ihr Zug hat 30 Minuten Verspätung. Schreiben Sie ihm: Warum kommen Sie zu spät? Wann sind Sie da? Was soll Marco inzwischen machen?",
+    "must_include": [
+      "Verspätung",
+      "Minuten",
+      "warten"
+    ],
+    "model_answer": "Hallo Marco, es tut mir leid, aber mein Zug hat leider 30 Minuten Verspätung! Deshalb komme ich erst um 18:30 Uhr an. Kannst du bitte im Café neben dem Bahnhof auf mich warten? Bis gleich!"
+  },
+  {
+    "id": "w-a2-5",
+    "level": "A2",
+    "formal": true,
+    "min_words": 40,
+    "prompt": "Goethe A2 Teil 2 (E-Mail): Sie haben eine Einladung zum Vorstellungsgespräch bei der Firma 'TechNord' bekommen. Schreiben Sie an Frau Klein: Bedanken Sie sich für die Einladung, bestätigen Sie den Termin und fragen Sie nach der genauen Adresse / Anfahrt.",
+    "must_include": [
+      "Einladung",
+      "Termin",
+      "Adresse"
+    ],
+    "model_answer": "Sehr geehrte Frau Klein, vielen Dank für Ihre freundliche Einladung zum Vorstellungsgespräch. Ich bestätige gern den Termin am Donnerstag um 10 Uhr. Könnten Sie mir bitte noch sagen, wie die genaue Adresse ist und welche U-Bahn-Station in der Nähe liegt? Mit freundlichen Grüßen, Lukas Meyer."
+  },
+  {
+    "id": "w-a2-6",
+    "level": "A2",
+    "formal": true,
+    "min_words": 40,
+    "prompt": "Sie haben online ein Hemd bestellt, aber die Größe passt nicht. Schreiben Sie an den Kundenservice: Was haben Sie bestellt? Warum schicken Sie es zurück? Was möchten Sie (Umtausch oder Geld zurück)?",
+    "must_include": [
+      "bestellt",
+      "Größe",
+      "umtauschen"
+    ],
+    "model_answer": "Sehr geehrte Damen und Herren, letzte Woche habe ich bei Ihnen ein weißes Hemd in Größe M bestellt. Leider ist es mir zu klein. Deshalb möchte ich das Hemd zurückschicken und in Größe L umtauschen. Bitte schicken Sie mir ein Rücksendeetikett. Mit freundlichen Grüßen, Sara Ali."
+  },
+  {
+    "id": "w-a2-7",
+    "level": "A2",
+    "formal": false,
+    "min_words": 35,
+    "prompt": "Ihre Freundin Julia hat Sie zu ihrer Hochzeit eingeladen. Schreiben Sie eine E-Mail: Gratulieren Sie ihr, sagen Sie zu und fragen Sie, was Sie schenken oder mitbringen können.",
+    "must_include": [
+      "Hochzeit",
+      "freue mich",
+      "Geschenk"
+    ],
+    "model_answer": "Liebe Julia, herzlichen Glückwunsch zur Hochzeit! Ich freue mich sehr über deine Einladung und komme natürlich sehr gern. Sag mir bitte, was ich euch als Geschenk mitbringen kann. Bis bald und liebe Grüße, Anna."
+  },
+  {
+    "id": "w-a2-8",
+    "level": "A2",
+    "formal": true,
+    "min_words": 40,
+    "prompt": "Sie interessieren sich für einen Deutsch-Abendkurs an einer Sprachschule. Schreiben Sie eine E-Mail: Sagen Sie, welches Niveau Sie haben, fragen Sie nach den Kurstagen und nach dem Preis.",
+    "must_include": [
+      "Deutschkurs",
+      "Niveau",
+      "kostet"
+    ],
+    "model_answer": "Sehr geehrte Damen und Herren, ich habe bereits A1 abgeschlossen und suche jetzt einen A2-Deutschkurs am Abend. An welchen Tagen findet der nächste Kurs statt und wie viel kostet er? Über eine schnelle Antwort würde ich mich freuen. Mit freundlichen Grüßen, Omar Hassan."
+  },
+  {
+    "id": "w-a2-9",
+    "level": "A2",
+    "formal": true,
+    "min_words": 40,
+    "prompt": "In Ihrer Mietwohnung funktioniert die Heizung nicht. Schreiben Sie eine E-Mail an Ihren Vermieter, Herrn Bauer: Beschreiben Sie das Problem, sagen Sie, seit wann es besteht, und schlagen Sie vor, wann ein Handwerker kommen kann.",
+    "must_include": [
+      "Heizung",
+      "kalt",
+      "Handwerker"
+    ],
+    "model_answer": "Sehr geehrter Herr Bauer, seit gestern Abend funktioniert unsere Heizung im Wohnzimmer nicht mehr, deshalb ist es in der Wohnung sehr kalt. Könnten Sie bitte bald einen Handwerker schicken? Ich bin morgen ab 16 Uhr zu Hause. Vielen Dank! Mit freundlichen Grüßen, Nadia Kaya."
+  },
+  {
+    "id": "w-a2-10",
+    "level": "A2",
+    "formal": false,
+    "min_words": 35,
+    "prompt": "Sie ziehen nächste Woche in eine neue Wohnung um und brauchen Hilfe. Schreiben Sie an Ihren Freund Tom: Wann ziehen Sie um? Wobei brauchen Sie Hilfe? Was gibt es danach als Dankeschön?",
+    "must_include": [
+      "umziehen",
+      "helfen",
+      "Pizza"
+    ],
+    "model_answer": "Hallo Tom, am nächsten Samstag werde ich umziehen! Hast du ab 10 Uhr Zeit, mir beim Tragen der Kartons und Möbel zu helfen? Danach bestelle ich für uns alle Pizza und Getränke. Bitte gib mir bis Mittwoch Bescheid! Viele Grüße, Max."
+  },
+  {
+    "id": "w-a2-11",
+    "level": "A2",
+    "formal": true,
+    "min_words": 40,
+    "prompt": "Sie waren im Hotel 'Seeblick', aber Ihr Zimmer war sehr laut und das Frühstück war kalt. Schreiben Sie eine höfliche Beschwerde an das Hotel: Wann waren Sie dort? Was war das Problem? Was erwarten Sie?",
+    "must_include": [
+      "Zimmer",
+      "laut",
+      "Frühstück"
+    ],
+    "model_answer": "Sehr geehrte Damen und Herren, vom 5. bis 7. Mai habe ich in Ihrem Hotel übernachtet. Leider war mein Zimmer zur Straße sehr laut, sodass ich schlecht geschlafen habe. Außerdem war das Frühstück am Sonntag kalt. Ich bitte um eine teilweise Erstattung des Preises. Mit freundlichen Grüßen, Elena Novak."
+  },
+  {
+    "id": "w-b1-4",
+    "level": "B1",
+    "formal": false,
+    "min_words": 70,
+    "prompt": "Goethe B1 Teil 1 (Persönliche E-Mail): Sie haben am Wochenende Ihren Geburtstag gefeiert. Schreiben Sie an Ihre Freundin, die leider krank war und nicht kommen konnte: Beschreiben Sie, wie das Fest war, bedanken Sie sich für ihr Geschenk und schlagen Sie ein Treffen vor.",
+    "must_include": [
+      "Geburtstag",
+      "Geschenk",
+      "treffen"
+    ],
+    "model_answer": "Liebe Lisa, schade, dass du am Samstag wegen deiner Erkältung nicht zu meinem Geburtstag kommen konntest! Ich hoffe, es geht dir inzwischen viel besser. Das Fest war richtig schön: Wir haben zusammen gekocht, viel gelacht und bis Mitternacht Musik gehört. Vielen Dank für dein tolles Geschenk, das Buch wollte ich schon lange lesen! Wollen wir uns nächsten Mittwoch auf einen Kaffee treffen? Liebe Grüße, Sara."
+  },
+  {
+    "id": "w-b1-5",
+    "level": "B1",
+    "formal": false,
+    "min_words": 75,
+    "prompt": "Goethe B1 Teil 2 (Forumsbeitrag / Meinung): In einem Online-Forum wird diskutiert, ob Kinder schon in der Grundschule ein eigenes Smartphone haben sollten. Schreiben Sie Ihre Meinung: Nennen Sie Vor- und Nachteile und begründen Sie Ihren Standpunkt.",
+    "must_include": [
+      "Meinung",
+      "Vorteil",
+      "Nachteil"
+    ],
+    "model_answer": "Meiner Meinung nach brauchen Kinder in der Grundschule noch kein eigenes Smartphone. Einerseits ist es zwar ein Vorteil, dass Eltern ihre Kinder im Notfall jederzeit erreichen können. Andererseits überwiegen für mich die Nachteile: Viele Kinder verbringen zu viel Zeit vor dem Bildschirm und bewegen sich weniger. Außerdem besteht die Gefahr von Ablenkung im Unterricht. Für den Notfall reicht meiner Ansicht nach ein einfaches Handy ohne Internet."
+  },
+  {
+    "id": "w-b1-6",
+    "level": "B1",
+    "formal": true,
+    "min_words": 60,
+    "prompt": "Goethe B1 Teil 3 (Formelle E-Mail): Sie haben sich für einen Sprachkurs angemeldet, aber der Termin überschneidet sich jetzt mit Ihrer neuen Arbeitszeit. Schreiben Sie an die Sprachschule: Erklären Sie die Situation und bitten Sie um einen Wechsel in den Abendkurs.",
+    "must_include": [
+      "Kurs",
+      "Arbeitszeit",
+      "wechseln"
+    ],
+    "model_answer": "Sehr geehrte Damen und Herren, ich habe mich vor zwei Wochen für den B1-Vormittagskurs ab dem 5. Mai angemeldet. Leider hat sich meine Arbeitszeit kurzfristig geändert, sodass ich vormittags im Büro sein muss. Wäre es möglich, kostenlos in den Abendkurs ab 18 Uhr zu wechseln? Für Ihr Verständnis und eine kurze Rückmeldung danke ich Ihnen im Voraus. Mit freundlichen Grüßen, Daniel Weber."
+  },
+  {
+    "id": "w-b1-7",
+    "level": "B1",
+    "formal": true,
+    "min_words": 70,
+    "prompt": "telc B1 Schreiben: Sie haben eine Anzeige für ein Praktikum gelesen. Schreiben Sie eine E-Mail: Warum interessieren Sie sich für das Praktikum? Welche Erfahrungen haben Sie? Fragen Sie nach den Arbeitszeiten und einer Vergütung.",
+    "must_include": [
+      "Praktikum",
+      "Erfahrung",
+      "Arbeitszeiten"
+    ],
+    "model_answer": "Sehr geehrte Damen und Herren, mit großem Interesse habe ich Ihre Anzeige für ein Sommerpraktikum gelesen. Da ich Betriebswirtschaft studiere und bereits erste Erfahrungen im Kundenservice gesammelt habe, möchte ich mein Wissen gern in Ihrem Team anwenden. Könnten Sie mir bitte mitteilen, wie die genauen Arbeitszeiten sind und ob das Praktikum vergütet wird? Mit freundlichen Grüßen, Elena Novak."
+  },
+  {
+    "id": "w-b1-8",
+    "level": "B1",
+    "formal": false,
+    "min_words": 70,
+    "prompt": "Forumsbeitrag: Sollte der öffentliche Nahverkehr in Städten kostenlos sein? Schreiben Sie Ihre Meinung mit mindestens zwei Argumenten.",
+    "must_include": [
+      "Nahverkehr",
+      "kostenlos",
+      "Umwelt"
+    ],
+    "model_answer": "Ich bin der Ansicht, dass ein kostenloser Nahverkehr eine sehr sinnvolle Idee für große Städte ist. Wenn Busse und Bahnen nichts kosten, würden bestimmt mehr Menschen auf das Auto verzichten. Das wäre sowohl gut für die Umwelt als auch gegen die täglichen Staus. Natürlich müsste die Stadt die Kosten über Steuern finanzieren, aber langfristig profitieren alle Bewohner von sauberer Luft."
+  },
+  {
+    "id": "w-b2-4",
+    "level": "B2",
+    "formal": true,
+    "min_words": 130,
+    "prompt": "Goethe B2 Teil 1 (Forumsbeitrag): 'Arbeiten im Homeoffice – Zukunft oder Risiko für den Teamgeist?' Schreiben Sie einen strukturierten Beitrag: Äußern Sie Ihre Meinung, nennen Sie Gründe für die Verbreitung von Homeoffice, erläutern Sie Nachteile und nennen Sie Alternativen (z. B. hybride Modelle).",
+    "must_include": [
+      "Homeoffice",
+      "einerseits",
+      "andererseits",
+      "Modell"
+    ],
+    "model_answer": "Die Frage, wie viel Homeoffice sinnvoll ist, beschäftigt derzeit viele Unternehmen. Meiner Überzeugung nach bietet mobiles Arbeiten große Chancen, sofern es nicht ausschließlich stattfindet. Einerseits ist Homeoffice weit verbreitet, weil Beschäftigte Zeit beim Pendeln sparen und Familie sowie Beruf besser vereinbaren können. Andererseits birgt dauerhafte Distanzarbeit Risiken: Spontane Gespräche in der Kaffeeküche fallen weg, was den Teamgeist schwächen und neue Kolleginnen oder Kollegen isolieren kann. Zudem verschwimmen oft die Grenzen zwischen Arbeit und Freizeit. Eine überzeugende Alternative stellt daher das hybride Modell dar, bei dem zwei bis drei Bürotage mit Homeoffice-Tagen kombiniert werden. So bleiben sowohl Effizienz als auch persönlicher Austausch erhalten."
+  },
+  {
+    "id": "w-b2-5",
+    "level": "B2",
+    "formal": true,
+    "min_words": 120,
+    "prompt": "Goethe B2 Teil 2 (Formelle E-Mail): Sie arbeiten in einer Firma und möchten Ihrem Vorgesetzten, Herrn Dr. Hoffmann, vorschlagen, eine umweltfreundlichere Kantine (mehr regionale und vegetarische Gerichte) einzuführen. Begründen Sie Ihren Vorschlag höflich und schlagen Sie einen konkreten nächsten Schritt vor.",
+    "must_include": [
+      "Vorschlag",
+      "nachhaltig",
+      "Umfrage"
+    ],
+    "model_answer": "Sehr geehrter Herr Dr. Hoffmann, ich möchte mich heute mit einem Vorschlag zur Verbesserung unseres Kantinenangebots an Sie wenden. Viele Kolleginnen und Kollegen wünschen sich zunehmend mehr regionale sowie vegetarische Gerichte, da Gesundheit und Nachhaltigkeit im Arbeitsalltag an Bedeutung gewinnen. Ein entsprechendes Angebot würde nicht nur die Mitarbeiterzufriedenheit steigern, sondern auch das nachhaltige Profil unseres Unternehmens stärken. Um den tatsächlichen Bedarf zu ermitteln, schlage ich vor, zunächst eine kurze interne Umfrage durchzuführen. Gern bin ich bereit, diese gemeinsam mit dem Betriebsrat vorzubereiten. Über ein kurzes Gespräch zu diesem Thema würde ich mich sehr freuen. Mit freundlichen Grüßen, Lukas Meyer."
+  },
+  {
+    "id": "w-b2-6",
+    "level": "B2",
+    "formal": true,
+    "min_words": 130,
+    "prompt": "telc B2 Beschwerde: Sie haben eine zweiwöchige Sprachreise gebucht, aber der Unterricht fand in zu großen Gruppen statt und die Unterkunft entsprach nicht der Beschreibung. Schreiben Sie eine formelle Beschwerde an den Veranstalter und fordern Sie eine angemessene Lösung.",
+    "must_include": [
+      "gebucht",
+      "entsprach nicht",
+      "Erstattung"
+    ],
+    "model_answer": "Sehr geehrte Damen und Herren, vom 1. bis 14. August habe ich über Ihre Agentur eine Sprachreise nach Wien gebucht (Buchungsnummer 88412). Leider muss ich mich über erhebliche Mängel beschweren. In Ihrer Beschreibung wurden Kleingruppen mit maximal acht Teilnehmenden garantiert; tatsächlich saßen wir jedoch zu sechzehnt in einem viel zu kleinen Raum. Darüber hinaus entsprach die Unterkunft nicht den Angaben, da das WLAN während des gesamten Aufenthalts nicht funktionierte und die Straße extrem laut war. Dadurch war ein effektives Lernen kaum möglich. Aufgrund dieser Abweichungen bitte ich um eine angemessene teilweise Erstattung des Reisepreises bis zum 30. September. Mit freundlichen Grüßen, Nadia Kaya."
+  },
+  {
+    "id": "w-b2-7",
+    "level": "B2",
+    "formal": true,
+    "min_words": 130,
+    "prompt": "Erörterung: 'Künstliche Intelligenz im Bildungswesen – Unterstützung oder Gefahr für eigenständiges Denken?' Nehmen Sie Stellung und wägen Sie Argumente ab.",
+    "must_include": [
+      "Künstliche Intelligenz",
+      "Chance",
+      "Risiko"
+    ],
+    "model_answer": "Künstliche Intelligenz hält zunehmend Einzug in Schulen und Hochschulen. Während Befürworter sie als wertvolle Lernhilfe betrachten, warnen Skeptiker vor einem Verlust eigenständigen Denkens. Eine große Chance liegt zweifellos in der individuellen Förderung: KI-Tutoren können Aufgaben an das jeweilige Lerntempo anpassen und sofortiges Feedback geben. Demgegenüber steht jedoch das Risiko, dass Lernende komplexe Aufgaben einfach generieren lassen, anstatt selbst zu recherchieren und zu argumentieren. Entscheidend ist daher nicht ein Verbot, sondern ein reflektierter Umgang. Wenn Lehrkräfte Aufgaben so gestalten, dass kritische Analyse und mündliche Verteidigung im Mittelpunkt stehen, bleibt KI ein nützliches Werkzeug."
+  },
+  {
+    "id": "w-b2-8",
+    "level": "B2",
+    "formal": true,
+    "min_words": 120,
+    "prompt": "Bewerbungsschreiben: Sie bewerben sich auf eine Stelle als Projektkoordinator/in bei einer internationalen Organisation. Heben Sie Ihre Sprachkenntnisse, Berufserfahrung und Motivation hervor.",
+    "must_include": [
+      "bewerbe",
+      "Erfahrung",
+      "Vorstellungsgespräch"
+    ],
+    "model_answer": "Sehr geehrte Frau Klein, mit großem Interesse habe ich Ihre Stellenausschreibung für die Position der Projektkoordinatorin gelesen und bewerbe mich hiermit herzlich darauf. In meiner bisherigen Tätigkeit bei einem Bildungsunternehmen habe ich internationale Teams geleitet, Budgets überwacht und Veranstaltungen erfolgreich organisiert. Neben Deutsch auf B2-Niveau spreche ich fließend Englisch und Spanisch, was die Kommunikation mit internationalen Partnern erheblich erleichtert. Besonders reizt mich an Ihrer Organisation die Verbindung von Nachhaltigkeit und gesellschaftlichem Engagement. Über eine Einladung zu einem persönlichen Vorstellungsgespräch freue ich mich sehr. Mit freundlichen Grüßen, Sofia Rossi."
+  }
 ]
