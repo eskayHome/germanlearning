@@ -9,14 +9,63 @@
       "ich habe / du hast / er hat"
     ],
     "exercise": {
-      "q": "Wir ___ müde.",
+      "q": "Ergänzen Sie: Wir ___ aus Spanien.",
       "options": [
         "sind",
         "haben",
         "seid"
       ],
-      "answer": 0
-    }
+      "answer": 0,
+      "option_explanations": [
+        "Richtig: 'wir sind' ist die 1. Person Plural von 'sein'.",
+        "Falsch: Für Herkunft ('aus Spanien') benutzt man 'sein', nicht 'haben'.",
+        "Falsch: 'seid' gehört zu 'ihr'."
+      ]
+    },
+    "exercises": [
+      {
+        "q": "Ergänzen Sie: Wir ___ aus Spanien.",
+        "options": [
+          "sind",
+          "haben",
+          "seid"
+        ],
+        "answer": 0,
+        "option_explanations": [
+          "Richtig: 'wir sind' ist die 1. Person Plural von 'sein'.",
+          "Falsch: Für Herkunft ('aus Spanien') benutzt man 'sein', nicht 'haben'.",
+          "Falsch: 'seid' gehört zu 'ihr'."
+        ]
+      },
+      {
+        "q": "Ergänzen Sie: ___ du heute Zeit?",
+        "options": [
+          "Bist",
+          "Hast",
+          "Habt"
+        ],
+        "answer": 1,
+        "option_explanations": [
+          "Falsch: 'Zeit haben' benutzt immer 'haben', nicht 'sein'.",
+          "Richtig: 2. Person Singular von 'haben' ist 'du hast'.",
+          "Falsch: 'habt' gehört zu 'ihr'."
+        ]
+      },
+      {
+        "q": "Ergänzen Sie: Das ___ meine Kollegen.",
+        "options": [
+          "ist",
+          "sind",
+          "haben"
+        ],
+        "answer": 1,
+        "option_explanations": [
+          "Falsch: 'meine Kollegen' ist Plural, deshalb braucht man Plural 'sind'.",
+          "Richtig: Mit Plural-Nomen benutzt man 'Das sind...'.",
+          "Falsch: Um Personen vorzustellen benutzt man 'sein'."
+        ]
+      }
+    ]
   },
   {
     "id": "g-a1-6",
@@ -28,14 +77,63 @@
       "Frau Schmidt, wo wohnen Sie?"
     ],
     "exercise": {
-      "q": "Anna hat einen Hund. ___ heißt Max.",
+      "q": "Ergänzen Sie: Das ist Maria. ___ wohnt in München.",
       "options": [
         "Er",
         "Sie",
         "Es"
       ],
-      "answer": 0
-    }
+      "answer": 1,
+      "option_explanations": [
+        "Falsch: 'Er' steht für maskuline Personen.",
+        "Richtig: 'Sie' ersetzt weibliche Personen (Maria).",
+        "Falsch: 'Es' steht für neutrale Nomen (z. B. das Kind)."
+      ]
+    },
+    "exercises": [
+      {
+        "q": "Ergänzen Sie: Das ist Maria. ___ wohnt in München.",
+        "options": [
+          "Er",
+          "Sie",
+          "Es"
+        ],
+        "answer": 1,
+        "option_explanations": [
+          "Falsch: 'Er' steht für maskuline Personen.",
+          "Richtig: 'Sie' ersetzt weibliche Personen (Maria).",
+          "Falsch: 'Es' steht für neutrale Nomen (z. B. das Kind)."
+        ]
+      },
+      {
+        "q": "Ergänzen Sie: Wie geht es ___? (formell)",
+        "options": [
+          "dir",
+          "Ihnen",
+          "euch"
+        ],
+        "answer": 1,
+        "option_explanations": [
+          "Falsch: 'dir' ist informell (du).",
+          "Richtig: Die formelle Dativform von 'Sie' ist 'Ihnen' (großgeschrieben).",
+          "Falsch: 'euch' ist informell Plural (ihr)."
+        ]
+      },
+      {
+        "q": "Ergänzen Sie: Wo ist der Schlüssel? – Hier ist ___!",
+        "options": [
+          "er",
+          "sie",
+          "es"
+        ],
+        "answer": 0,
+        "option_explanations": [
+          "Richtig: 'der Schlüssel' ist maskulin → Pronomen 'er'.",
+          "Falsch: 'sie' ersetzt feminine Nomen (die Lampe).",
+          "Falsch: 'es' ersetzt neutrale Nomen (das Buch)."
+        ]
+      }
+    ]
   },
   {
     "id": "g-a2-5",
@@ -48,14 +146,63 @@
       "Er dankt den Gästen."
     ],
     "exercise": {
-      "q": "Ich schreibe ___ Freund eine E-Mail.",
+      "q": "Ergänzen Sie: Ich danke ___ (der Freund).",
       "options": [
-        "meinem",
-        "meinen",
-        "meine"
+        "dem Freund",
+        "den Freund",
+        "der Freund"
       ],
-      "answer": 0
-    }
+      "answer": 0,
+      "option_explanations": [
+        "Richtig: 'danken' verlangt den Dativ; maskulin Dativ 'der' wird zu 'dem'.",
+        "Falsch: 'den' ist Akkusativ.",
+        "Falsch: 'der' ist Nominativ."
+      ]
+    },
+    "exercises": [
+      {
+        "q": "Ergänzen Sie: Ich danke ___ (der Freund).",
+        "options": [
+          "dem Freund",
+          "den Freund",
+          "der Freund"
+        ],
+        "answer": 0,
+        "option_explanations": [
+          "Richtig: 'danken' verlangt den Dativ; maskulin Dativ 'der' wird zu 'dem'.",
+          "Falsch: 'den' ist Akkusativ.",
+          "Falsch: 'der' ist Nominativ."
+        ]
+      },
+      {
+        "q": "Ergänzen Sie: Das Buch gehört ___ (die Lehrerin).",
+        "options": [
+          "die Lehrerin",
+          "der Lehrerin",
+          "den Lehrerin"
+        ],
+        "answer": 1,
+        "option_explanations": [
+          "Falsch: 'die' ist Nominativ/Akkusativ.",
+          "Richtig: 'gehören' verlangt Dativ; feminin 'die' wird im Dativ zu 'der'.",
+          "Falsch: 'den' ist kein femininer Singular."
+        ]
+      },
+      {
+        "q": "Ergänzen Sie: Wie geht es ___ Kindern? (die Kinder, Plural)",
+        "options": [
+          "die",
+          "der",
+          "den"
+        ],
+        "answer": 2,
+        "option_explanations": [
+          "Falsch: 'die' ist Nominativ/Akkusativ Plural.",
+          "Falsch: 'der' ist Genitiv Plural.",
+          "Richtig: Im Dativ Plural wird 'die' zu 'den' (und das Nomen bekommt -n: den Kindern)."
+        ]
+      }
+    ]
   },
   {
     "id": "g-a2-6",
@@ -68,14 +215,63 @@
       "Das ist teurer als gestern."
     ],
     "exercise": {
-      "q": "Mein Bruder ist ___ als ich. (older)",
+      "q": "Ergänzen Sie: Berlin ist ___ als Bonn (groß).",
       "options": [
-        "älter",
-        "alter",
-        "am ältesten"
+        "großer",
+        "größer",
+        "am größten"
       ],
-      "answer": 0
-    }
+      "answer": 1,
+      "option_explanations": [
+        "Falsch: Kurze Adjektive mit a/o/u bekommen im Komparativ meist einen Umlaut (groß → größer).",
+        "Richtig: Komparativ mit Umlaut + 'als': größer als.",
+        "Falsch: 'am größten' ist der Superlativ, aber 'als' vergleicht zwei Dinge."
+      ]
+    },
+    "exercises": [
+      {
+        "q": "Ergänzen Sie: Berlin ist ___ als Bonn (groß).",
+        "options": [
+          "großer",
+          "größer",
+          "am größten"
+        ],
+        "answer": 1,
+        "option_explanations": [
+          "Falsch: Kurze Adjektive mit a/o/u bekommen im Komparativ meist einen Umlaut (groß → größer).",
+          "Richtig: Komparativ mit Umlaut + 'als': größer als.",
+          "Falsch: 'am größten' ist der Superlativ, aber 'als' vergleicht zwei Dinge."
+        ]
+      },
+      {
+        "q": "Ergänzen Sie: Der Kaffee hier schmeckt genauso gut ___ zu Hause.",
+        "options": [
+          "als",
+          "wie",
+          "denn"
+        ],
+        "answer": 1,
+        "option_explanations": [
+          "Falsch: 'als' steht nur beim Komparativ (besser als).",
+          "Richtig: Bei Gleichheit ('genauso / so + Grundform') benutzt man immer 'wie'.",
+          "Falsch: 'denn' wird für Vergleiche nicht mehr verwendet."
+        ]
+      },
+      {
+        "q": "Ergänzen Sie: Welcher Berg ist ___ (hoch)?",
+        "options": [
+          "am hochsten",
+          "am höchsten",
+          "höher"
+        ],
+        "answer": 1,
+        "option_explanations": [
+          "Falsch: 'hoch' hat im Superlativ Umlaut (ö) und 'ch' bleibt (anders als im Komparativ 'höher').",
+          "Richtig: Der Superlativ von 'hoch' lautet 'am höchsten'.",
+          "Falsch: Hier wird kein Vergleich mit 'als' gemacht, sondern nach dem Maximum gefragt."
+        ]
+      }
+    ]
   },
   {
     "id": "g-b1-5",
@@ -87,14 +283,63 @@
       "Ich bin in der Küche. (wo? – Dativ)"
     ],
     "exercise": {
-      "q": "Das Buch liegt ___ Tisch. (where? on the table)",
+      "q": "Ergänzen Sie: Das Buch liegt auf ___ Tisch (der Tisch – Wo?).",
       "options": [
-        "auf dem",
-        "auf den",
-        "auf das"
+        "den",
+        "dem",
+        "der"
       ],
-      "answer": 0
-    }
+      "answer": 1,
+      "option_explanations": [
+        "Falsch: 'den' ist Akkusativ (Wohin?).",
+        "Richtig: 'liegen' beschreibt eine Position (Wo?) → Dativ ('dem Tisch').",
+        "Falsch: 'der' ist Nominativ."
+      ]
+    },
+    "exercises": [
+      {
+        "q": "Ergänzen Sie: Das Buch liegt auf ___ Tisch (der Tisch – Wo?).",
+        "options": [
+          "den",
+          "dem",
+          "der"
+        ],
+        "answer": 1,
+        "option_explanations": [
+          "Falsch: 'den' ist Akkusativ (Wohin?).",
+          "Richtig: 'liegen' beschreibt eine Position (Wo?) → Dativ ('dem Tisch').",
+          "Falsch: 'der' ist Nominativ."
+        ]
+      },
+      {
+        "q": "Ergänzen Sie: Ich hänge das Bild an ___ Wand (die Wand – Wohin?).",
+        "options": [
+          "der",
+          "die",
+          "den"
+        ],
+        "answer": 1,
+        "option_explanations": [
+          "Falsch: 'der' wäre Dativ (Wo?).",
+          "Richtig: 'hängen' (transitiv, mit Bewegung) → Wohin? → Akkusativ ('die Wand').",
+          "Falsch: 'den' ist maskulin Akkusativ."
+        ]
+      },
+      {
+        "q": "Ergänzen Sie: Die Katze schläft unter ___ Sofa (das Sofa – Wo?).",
+        "options": [
+          "das",
+          "dem",
+          "den"
+        ],
+        "answer": 1,
+        "option_explanations": [
+          "Falsch: 'das' ist Akkusativ.",
+          "Richtig: Wo? → Dativ → neutral 'dem Sofa'.",
+          "Falsch: 'den' ist maskulin Akkusativ."
+        ]
+      }
+    ]
   },
   {
     "id": "g-b1-6",
@@ -106,14 +351,63 @@
       "Die Frau, die ich kenne, ist Ärztin."
     ],
     "exercise": {
-      "q": "Das ist das Auto, ___ mir gehört.",
+      "q": "Ergänzen Sie: Das ist der Mann, ___ ich gestern gesehen habe.",
       "options": [
-        "das",
         "der",
-        "die"
+        "den",
+        "dem"
       ],
-      "answer": 0
-    }
+      "answer": 1,
+      "option_explanations": [
+        "Falsch: 'der' wäre Nominativ.",
+        "Richtig: Im Relativsatz ist 'der Mann' Objekt zu 'gesehen habe' (Akkusativ) → 'den'.",
+        "Falsch: 'sehen' verlangt Akkusativ, keinen Dativ."
+      ]
+    },
+    "exercises": [
+      {
+        "q": "Ergänzen Sie: Das ist der Mann, ___ ich gestern gesehen habe.",
+        "options": [
+          "der",
+          "den",
+          "dem"
+        ],
+        "answer": 1,
+        "option_explanations": [
+          "Falsch: 'der' wäre Nominativ.",
+          "Richtig: Im Relativsatz ist 'der Mann' Objekt zu 'gesehen habe' (Akkusativ) → 'den'.",
+          "Falsch: 'sehen' verlangt Akkusativ, keinen Dativ."
+        ]
+      },
+      {
+        "q": "Ergänzen Sie: Die Frau, ___ dort arbeitet, ist meine Nachbarin.",
+        "options": [
+          "die",
+          "der",
+          "deren"
+        ],
+        "answer": 0,
+        "option_explanations": [
+          "Richtig: 'die Frau' ist Subjekt im Relativsatz (Nominativ feminin) → 'die'.",
+          "Falsch: 'der' wäre Dativ.",
+          "Falsch: 'deren' wäre Genitiv."
+        ]
+      },
+      {
+        "q": "Ergänzen Sie: Die Freunde, mit ___ wir reisen, kommen aus Wien (Plural).",
+        "options": [
+          "die",
+          "den",
+          "denen"
+        ],
+        "answer": 2,
+        "option_explanations": [
+          "Falsch: Nach 'mit' steht immer der Dativ.",
+          "Falsch: Im Relativsatz heißt der Dativ Plural 'denen' (nicht 'den'!).",
+          "Richtig: Relativpronomen Dativ Plural ist immer 'denen'."
+        ]
+      }
+    ]
   },
   {
     "id": "g-b2-5",
@@ -125,14 +419,63 @@
       "Es ist wichtig, pünktlich anzukommen."
     ],
     "exercise": {
-      "q": "Es ist schwierig, die Sprache ___. (learn)",
+      "q": "Ergänzen Sie: Ich habe vergessen, die Tür ___.",
       "options": [
-        "zu lernen",
-        "lernen zu",
-        "zu lerne"
+        "abschließen",
+        "abzuschließen",
+        "zu abschließen"
       ],
-      "answer": 0
-    }
+      "answer": 1,
+      "option_explanations": [
+        "Falsch: Nach 'vergessen' braucht der Infinitiv 'zu'.",
+        "Richtig: Bei trennbaren Verben steht 'zu' zwischen Vorsilbe und Stamm: ab + zu + schließen.",
+        "Falsch: 'zu' steht nie vor der trennbaren Vorsilbe."
+      ]
+    },
+    "exercises": [
+      {
+        "q": "Ergänzen Sie: Ich habe vergessen, die Tür ___.",
+        "options": [
+          "abschließen",
+          "abzuschließen",
+          "zu abschließen"
+        ],
+        "answer": 1,
+        "option_explanations": [
+          "Falsch: Nach 'vergessen' braucht der Infinitiv 'zu'.",
+          "Richtig: Bei trennbaren Verben steht 'zu' zwischen Vorsilbe und Stamm: ab + zu + schließen.",
+          "Falsch: 'zu' steht nie vor der trennbaren Vorsilbe."
+        ]
+      },
+      {
+        "q": "Wann steht KEIN 'zu' vor dem Infinitiv? 'Sie lässt ihr Fahrrad ___.'",
+        "options": [
+          "reparieren",
+          "zu reparieren",
+          "repariert"
+        ],
+        "answer": 0,
+        "option_explanations": [
+          "Richtig: Nach Modalverben sowie 'lassen, sehen, hören, gehen, bleiben' steht der Infinitiv OHNE 'zu'.",
+          "Falsch: 'lassen' gehört zu den Verben ohne 'zu'.",
+          "Falsch: Man braucht den Infinitiv, kein Partizip II."
+        ]
+      },
+      {
+        "q": "Ergänzen Sie: Es ist wichtig, alle Quellen sorgfältig ___.",
+        "options": [
+          "prüfen",
+          "zu prüfen",
+          "geprüft"
+        ],
+        "answer": 1,
+        "option_explanations": [
+          "Falsch: Nach 'Es ist wichtig...' folgt ein 'zu'-Infinitiv.",
+          "Richtig: 'Es ist wichtig, ... zu prüfen.'",
+          "Falsch: Partizip II passt hier grammatikalisch nicht."
+        ]
+      }
+    ]
   },
   {
     "id": "g-b2-6",
@@ -144,14 +487,63 @@
       "Die Verbesserung der Luft ist wichtig."
     ],
     "exercise": {
-      "q": "Die ___ des Projekts dauert zwei Jahre. (planning)",
+      "q": "Nominalisieren Sie 'ankommen': Bei ___ des Zuges regnete es.",
       "options": [
-        "Planung",
-        "planen",
-        "geplant"
+        "Ankunft",
+        "ankommen",
+        "Ankommen"
       ],
-      "answer": 0
-    }
+      "answer": 0,
+      "option_explanations": [
+        "Richtig: Typisches B2-Nomen zu 'ankommen': 'bei Ankunft des Zuges' (oder 'beim Ankommen').",
+        "Falsch: Nach 'Bei' steht ein großgeschriebenes Nomen.",
+        "Falsch: Ohne Artikel ('beim Ankommen') klingt 'Ankunft' hier deutlich idiomatischer."
+      ]
+    },
+    "exercises": [
+      {
+        "q": "Nominalisieren Sie 'ankommen': Bei ___ des Zuges regnete es.",
+        "options": [
+          "Ankunft",
+          "ankommen",
+          "Ankommen"
+        ],
+        "answer": 0,
+        "option_explanations": [
+          "Richtig: Typisches B2-Nomen zu 'ankommen': 'bei Ankunft des Zuges' (oder 'beim Ankommen').",
+          "Falsch: Nach 'Bei' steht ein großgeschriebenes Nomen.",
+          "Falsch: Ohne Artikel ('beim Ankommen') klingt 'Ankunft' hier deutlich idiomatischer."
+        ]
+      },
+      {
+        "q": "Ergänzen Sie die Präposition: ___ der guten Vorbereitung bestand sie die Prüfung ('Weil sie sich gut vorbereitet hatte').",
+        "options": [
+          "Aufgrund",
+          "Obwohl",
+          "Trotz"
+        ],
+        "answer": 0,
+        "option_explanations": [
+          "Richtig: Nominalisierung eines 'weil'-Satzes gelingt mit 'aufgrund / wegen + Genitiv'.",
+          "Falsch: 'Obwohl' leitet einen Nebensatz ein, keine Nominalgruppe.",
+          "Falsch: 'Trotz' drückt das Gegenteil (Gegensatz) aus."
+        ]
+      },
+      {
+        "q": "Nominalisieren Sie 'obwohl es regnet': ___ des Regens gingen wir spazieren.",
+        "options": [
+          "Wegen",
+          "Trotz",
+          "Während"
+        ],
+        "answer": 1,
+        "option_explanations": [
+          "Falsch: 'Wegen' drückt einen Grund aus, keinen Gegensatz.",
+          "Richtig: 'Obwohl' (Nebensatz) entspricht der Genitiv-Präposition 'Trotz' (Nominalgruppe).",
+          "Falsch: 'Während' ist zeitlich."
+        ]
+      }
+    ]
   },
   {
     "id": "g-a1-7",
@@ -170,8 +562,57 @@
         "eine",
         "einen"
       ],
-      "answer": 1
-    }
+      "answer": 1,
+      "option_explanations": [
+        "Falsch: 'ein' gilt für maskulin und neutral im Nominativ.",
+        "Richtig: 'die Tasche' ist feminin → 'eine Tasche'.",
+        "Falsch: 'einen' ist maskulin Akkusativ."
+      ]
+    },
+    "exercises": [
+      {
+        "q": "Ergänzen Sie: Ich brauche ___ Tasche (die Tasche).",
+        "options": [
+          "ein",
+          "eine",
+          "einen"
+        ],
+        "answer": 1,
+        "option_explanations": [
+          "Falsch: 'ein' gilt für maskulin und neutral im Nominativ.",
+          "Richtig: 'die Tasche' ist feminin → 'eine Tasche'.",
+          "Falsch: 'einen' ist maskulin Akkusativ."
+        ]
+      },
+      {
+        "q": "Ergänzen Sie: Das ist ___ Buch (das Buch).",
+        "options": [
+          "ein",
+          "eine",
+          "einen"
+        ],
+        "answer": 0,
+        "option_explanations": [
+          "Richtig: Neutrale Nomen (das) nehmen 'ein'.",
+          "Falsch: 'eine' ist nur feminin.",
+          "Falsch: 'einen' ist nur maskulin Akkusativ."
+        ]
+      },
+      {
+        "q": "Welche Pluralform ist richtig? 'Auf dem Tisch liegen ___.'",
+        "options": [
+          "ein Äpfel",
+          "eine Äpfel",
+          "Äpfel"
+        ],
+        "answer": 2,
+        "option_explanations": [
+          "Falsch: Im Plural gibt es keinen unbestimmten Artikel.",
+          "Falsch: 'eine' existiert im Plural nicht.",
+          "Richtig: Unbestimmter Plural steht ohne Artikel ('Äpfel' oder 'viele Äpfel')."
+        ]
+      }
+    ]
   },
   {
     "id": "g-a1-8",
@@ -190,8 +631,57 @@
         "den",
         "das"
       ],
-      "answer": 1
-    }
+      "answer": 1,
+      "option_explanations": [
+        "Falsch: 'der' ist Nominativ; 'suchen' verlangt Akkusativ.",
+        "Richtig: Maskulin Akkusativ ändert 'der' zu 'den'.",
+        "Falsch: 'das' ist neutral."
+      ]
+    },
+    "exercises": [
+      {
+        "q": "Ergänzen Sie: Ich suche ___ Schlüssel (der Schlüssel).",
+        "options": [
+          "der",
+          "den",
+          "das"
+        ],
+        "answer": 1,
+        "option_explanations": [
+          "Falsch: 'der' ist Nominativ; 'suchen' verlangt Akkusativ.",
+          "Richtig: Maskulin Akkusativ ändert 'der' zu 'den'.",
+          "Falsch: 'das' ist neutral."
+        ]
+      },
+      {
+        "q": "Ergänzen Sie: Er trinkt ___ Kaffee (kein).",
+        "options": [
+          "kein",
+          "keine",
+          "keinen"
+        ],
+        "answer": 2,
+        "option_explanations": [
+          "Falsch: 'kein' ist Nominativ maskulin.",
+          "Falsch: 'keine' ist feminin oder Plural.",
+          "Richtig: 'trinken' + Akkusativ + maskulin ('der Kaffee') → 'keinen Kaffee'."
+        ]
+      },
+      {
+        "q": "Ergänzen Sie: Wir kaufen ___ Brot (das Brot).",
+        "options": [
+          "ein",
+          "einen",
+          "einer"
+        ],
+        "answer": 0,
+        "option_explanations": [
+          "Richtig: Neutral ('das Brot') bleibt im Akkusativ unverändert: 'ein Brot'.",
+          "Falsch: 'einen' gilt nur für maskulin.",
+          "Falsch: 'einer' ist hier keine Akkusativform."
+        ]
+      }
+    ]
   },
   {
     "id": "g-a1-9",
@@ -210,8 +700,57 @@
         "meine",
         "meinen"
       ],
-      "answer": 1
-    }
+      "answer": 1,
+      "option_explanations": [
+        "Falsch: 'mein' steht bei maskulin/neutral im Nominativ.",
+        "Richtig: 'die Schwester' ist feminin → 'meine Schwester'.",
+        "Falsch: 'meinen' ist maskulin Akkusativ."
+      ]
+    },
+    "exercises": [
+      {
+        "q": "Ergänzen Sie: Das ist ___ Schwester (ich).",
+        "options": [
+          "mein",
+          "meine",
+          "meinen"
+        ],
+        "answer": 1,
+        "option_explanations": [
+          "Falsch: 'mein' steht bei maskulin/neutral im Nominativ.",
+          "Richtig: 'die Schwester' ist feminin → 'meine Schwester'.",
+          "Falsch: 'meinen' ist maskulin Akkusativ."
+        ]
+      },
+      {
+        "q": "Ergänzen Sie: Wie ist ___ Adresse, Frau Klein? (Sie)",
+        "options": [
+          "deine",
+          "Ihre",
+          "ihre"
+        ],
+        "answer": 1,
+        "option_explanations": [
+          "Falsch: 'deine' ist informell (du), aber 'Frau Klein' siezt man.",
+          "Richtig: Höfliche Anrede 'Sie' → großgeschriebenes 'Ihre'.",
+          "Falsch: Kleingeschriebenes 'ihre' bedeutet 'her/their'."
+        ]
+      },
+      {
+        "q": "Ergänzen Sie: Ich besuche ___ Bruder (ich).",
+        "options": [
+          "mein",
+          "meine",
+          "meinen"
+        ],
+        "answer": 2,
+        "option_explanations": [
+          "Falsch: 'besuchen' braucht den Akkusativ.",
+          "Falsch: 'der Bruder' ist maskulin, nicht feminin.",
+          "Richtig: Maskulin Akkusativ → 'meinen Bruder'."
+        ]
+      }
+    ]
   },
   {
     "id": "g-a1-10",
@@ -230,8 +769,57 @@
         "musst",
         "müssen"
       ],
-      "answer": 1
-    }
+      "answer": 1,
+      "option_explanations": [
+        "Falsch: 'muss' ist für ich/er/sie/es.",
+        "Richtig: Bei 'du' lautet die Form 'musst' (ohne Umlaut).",
+        "Falsch: 'müssen' ist für wir/sie/Sie."
+      ]
+    },
+    "exercises": [
+      {
+        "q": "Ergänzen Sie: Du ___ heute nicht arbeiten (müssen).",
+        "options": [
+          "muss",
+          "musst",
+          "müssen"
+        ],
+        "answer": 1,
+        "option_explanations": [
+          "Falsch: 'muss' ist für ich/er/sie/es.",
+          "Richtig: Bei 'du' lautet die Form 'musst' (ohne Umlaut).",
+          "Falsch: 'müssen' ist für wir/sie/Sie."
+        ]
+      },
+      {
+        "q": "Ergänzen Sie: Wir wollen am Samstag ins Kino ___.",
+        "options": [
+          "gehen",
+          "geht",
+          "gehe"
+        ],
+        "answer": 0,
+        "option_explanations": [
+          "Richtig: Nach einem Modalverb steht das zweite Verb immer im Infinitiv am Satzende.",
+          "Falsch: Das zweite Verb wird nicht konjugiert.",
+          "Falsch: 'gehe' ist konjugiert für 'ich'."
+        ]
+      },
+      {
+        "q": "Ergänzen Sie: ___ Sie mir bitte helfen? (können)",
+        "options": [
+          "Kann",
+          "Könnt",
+          "Können"
+        ],
+        "answer": 2,
+        "option_explanations": [
+          "Falsch: 'Kann' ist Singular (ich/er/sie/es).",
+          "Falsch: 'Könnt' ist für 'ihr'.",
+          "Richtig: Höfliche Anrede 'Sie' nimmt immer die -en-Form: 'Können Sie...'."
+        ]
+      }
+    ]
   },
   {
     "id": "g-a1-11",
@@ -250,8 +838,57 @@
         "auf",
         "ein"
       ],
-      "answer": 0
-    }
+      "answer": 0,
+      "option_explanations": [
+        "Richtig: Das Verb heißt 'anfangen' → Vorsilbe 'an' steht am Ende.",
+        "Falsch: 'auffangen' bedeutet 'catch', nicht 'begin'.",
+        "Falsch: 'einfangen' bedeutet 'capture'."
+      ]
+    },
+    "exercises": [
+      {
+        "q": "Ergänzen Sie: Der Deutschkurs fängt um 9 Uhr ___.",
+        "options": [
+          "an",
+          "auf",
+          "ein"
+        ],
+        "answer": 0,
+        "option_explanations": [
+          "Richtig: Das Verb heißt 'anfangen' → Vorsilbe 'an' steht am Ende.",
+          "Falsch: 'auffangen' bedeutet 'catch', nicht 'begin'.",
+          "Falsch: 'einfangen' bedeutet 'capture'."
+        ]
+      },
+      {
+        "q": "Ergänzen Sie: Ich ___ am Samstag im Supermarkt ___.",
+        "options": [
+          "kaufe ... ein",
+          "einkaufe ... —",
+          "kaufe ... auf"
+        ],
+        "answer": 0,
+        "option_explanations": [
+          "Richtig: 'einkaufen' trennt sich im Präsens: 'kaufe' (Pos. 2) ... 'ein' (Ende).",
+          "Falsch: Im Hauptsatz wird 'einkaufen' getrennt.",
+          "Falsch: 'aufkaufen' bedeutet etwas anderes (buy up)."
+        ]
+      },
+      {
+        "q": "Wann wird ein trennbares Verb NICHT getrennt? 'Ich muss früh ___.'",
+        "options": [
+          "aufstehen",
+          "stehe auf",
+          "aufstehe"
+        ],
+        "answer": 0,
+        "option_explanations": [
+          "Richtig: Nach Modalverben steht das trennbare Verb im Infinitiv zusammen am Ende ('aufstehen').",
+          "Falsch: Nach 'muss' steht der Infinitiv, keine konjugierte Form.",
+          "Falsch: 'aufstehe' ist konjugiert."
+        ]
+      }
+    ]
   },
   {
     "id": "g-a1-12",
@@ -270,8 +907,57 @@
         "fährt",
         "fahre"
       ],
-      "answer": 1
-    }
+      "answer": 1,
+      "option_explanations": [
+        "Falsch: Bei 'fahren' bekommt 'a' in der 2./3. Person Singular einen Umlaut (ä).",
+        "Richtig: er/sie/es fährt (Vokalwechsel a → ä).",
+        "Falsch: 'fahre' gehört zu 'ich'."
+      ]
+    },
+    "exercises": [
+      {
+        "q": "Ergänzen Sie: Anna ___ (fahren) nach München.",
+        "options": [
+          "fahrt",
+          "fährt",
+          "fahre"
+        ],
+        "answer": 1,
+        "option_explanations": [
+          "Falsch: Bei 'fahren' bekommt 'a' in der 2./3. Person Singular einen Umlaut (ä).",
+          "Richtig: er/sie/es fährt (Vokalwechsel a → ä).",
+          "Falsch: 'fahre' gehört zu 'ich'."
+        ]
+      },
+      {
+        "q": "Ergänzen Sie: ___ (sprechen) du Spanisch?",
+        "options": [
+          "Sprechst",
+          "Sprichst",
+          "Spricht"
+        ],
+        "answer": 1,
+        "option_explanations": [
+          "Falsch: 'sprechen' wechselt von e → i bei du und er/sie/es.",
+          "Richtig: du sprichst.",
+          "Falsch: 'spricht' ist für er/sie/es."
+        ]
+      },
+      {
+        "q": "Ergänzen Sie: Mein Vater ___ (lesen) jeden Morgen die Zeitung.",
+        "options": [
+          "lest",
+          "liest",
+          "lese"
+        ],
+        "answer": 1,
+        "option_explanations": [
+          "Falsch: 'lesen' hat den Vokalwechsel e → ie.",
+          "Richtig: er/sie/es liest.",
+          "Falsch: 'lese' gehört zu 'ich'."
+        ]
+      }
+    ]
   },
   {
     "id": "g-a1-13",
@@ -290,8 +976,57 @@
         "Sprechen Sie Deutsch?",
         "Deutsch sprechen Sie?"
       ],
-      "answer": 1
-    }
+      "answer": 1,
+      "option_explanations": [
+        "Falsch: In einer standardsprachlichen Ja/Nein-Frage steht das Verb auf Position 1.",
+        "Richtig: Ja/Nein-Frage beginnt mit dem Verb: 'Sprechen Sie Deutsch?'.",
+        "Falsch: Das Objekt steht hier am Anfang statt des Verbs."
+      ]
+    },
+    "exercises": [
+      {
+        "q": "Welche Frage ist richtig?",
+        "options": [
+          "Sie sprechen Deutsch?",
+          "Sprechen Sie Deutsch?",
+          "Deutsch sprechen Sie?"
+        ],
+        "answer": 1,
+        "option_explanations": [
+          "Falsch: In einer standardsprachlichen Ja/Nein-Frage steht das Verb auf Position 1.",
+          "Richtig: Ja/Nein-Frage beginnt mit dem Verb: 'Sprechen Sie Deutsch?'.",
+          "Falsch: Das Objekt steht hier am Anfang statt des Verbs."
+        ]
+      },
+      {
+        "q": "Ergänzen Sie: ___ wohnen Sie? – In Frankfurt.",
+        "options": [
+          "Woher",
+          "Wohin",
+          "Wo"
+        ],
+        "answer": 2,
+        "option_explanations": [
+          "Falsch: 'Woher' fragt nach der Herkunft (aus Spanien).",
+          "Falsch: 'Wohin' fragt nach der Richtung (nach Berlin).",
+          "Richtig: 'Wo' fragt nach dem aktuellen Ort (in Frankfurt)."
+        ]
+      },
+      {
+        "q": "Ergänzen Sie: ___ kommen Sie? – Aus Indien.",
+        "options": [
+          "Wo",
+          "Woher",
+          "Wohin"
+        ],
+        "answer": 1,
+        "option_explanations": [
+          "Falsch: 'Wo' fragt nach dem aktuellen Aufenthaltsort.",
+          "Richtig: 'Woher' fragt nach der Herkunft ('aus ...').",
+          "Falsch: 'Wohin' fragt nach dem Ziel."
+        ]
+      }
+    ]
   },
   {
     "id": "g-a1-14",
@@ -310,8 +1045,57 @@
         "Füllt",
         "Fülle"
       ],
-      "answer": 0
-    }
+      "answer": 0,
+      "option_explanations": [
+        "Richtig: Höflicher Imperativ mit 'Sie': Infinitivform + 'Sie' ('Füllen Sie ... aus!').",
+        "Falsch: 'Füllt' ist die Form für 'ihr'.",
+        "Falsch: 'Fülle' ist für 'du'."
+      ]
+    },
+    "exercises": [
+      {
+        "q": "Ergänzen Sie die höfliche Bitte: ___ Sie bitte das Formular aus!",
+        "options": [
+          "Füllen",
+          "Füllt",
+          "Fülle"
+        ],
+        "answer": 0,
+        "option_explanations": [
+          "Richtig: Höflicher Imperativ mit 'Sie': Infinitivform + 'Sie' ('Füllen Sie ... aus!').",
+          "Falsch: 'Füllt' ist die Form für 'ihr'.",
+          "Falsch: 'Fülle' ist für 'du'."
+        ]
+      },
+      {
+        "q": "Wie lautet der Imperativ für 'du'? '___ (kommen) bitte her!'",
+        "options": [
+          "Kommst",
+          "Komm",
+          "Kommen"
+        ],
+        "answer": 1,
+        "option_explanations": [
+          "Falsch: Im 'du'-Imperativ lässt man '-st' (und 'du') weg.",
+          "Richtig: Stamm ohne -st: 'Komm bitte her!'.",
+          "Falsch: 'Kommen' ist für 'Sie'."
+        ]
+      },
+      {
+        "q": "Wie lautet der Imperativ für 'Sie' bei 'sein'? '___ Sie bitte pünktlich!'",
+        "options": [
+          "Sind",
+          "Seien",
+          "Seid"
+        ],
+        "answer": 1,
+        "option_explanations": [
+          "Falsch: 'Sind Sie...' ist eine Frage, kein Imperativ.",
+          "Richtig: Unregelmäßiger Imperativ von 'sein' für 'Sie': 'Seien Sie...'.",
+          "Falsch: 'Seid' gehört zu 'ihr'."
+        ]
+      }
+    ]
   },
   {
     "id": "g-a1-15",
@@ -330,8 +1114,57 @@
         "im",
         "um"
       ],
-      "answer": 2
-    }
+      "answer": 2,
+      "option_explanations": [
+        "Falsch: 'am' benutzt man für Tage und Tageszeiten.",
+        "Falsch: 'im' benutzt man für Monate und Jahreszeiten.",
+        "Richtig: Uhrzeiten stehen immer mit 'um' (um neun Uhr)."
+      ]
+    },
+    "exercises": [
+      {
+        "q": "Ergänzen Sie: Der Kurs beginnt ___ neun Uhr.",
+        "options": [
+          "am",
+          "im",
+          "um"
+        ],
+        "answer": 2,
+        "option_explanations": [
+          "Falsch: 'am' benutzt man für Tage und Tageszeiten.",
+          "Falsch: 'im' benutzt man für Monate und Jahreszeiten.",
+          "Richtig: Uhrzeiten stehen immer mit 'um' (um neun Uhr)."
+        ]
+      },
+      {
+        "q": "Ergänzen Sie: ___ Montag habe ich einen Termin.",
+        "options": [
+          "Am",
+          "Um",
+          "Im"
+        ],
+        "answer": 0,
+        "option_explanations": [
+          "Richtig: Wochentage und Tageszeiten (außer 'in der Nacht') stehen mit 'am'.",
+          "Falsch: 'Um' gilt nur für Uhrzeiten.",
+          "Falsch: 'Im' gilt für Monate/Jahreszeiten."
+        ]
+      },
+      {
+        "q": "Ergänzen Sie: ___ August fahren wir in den Urlaub.",
+        "options": [
+          "Am",
+          "Um",
+          "Im"
+        ],
+        "answer": 2,
+        "option_explanations": [
+          "Falsch: 'Am' gilt für einzelne Tage (am 5. August), nicht für ganze Monate.",
+          "Falsch: 'Um' gilt nur für Uhrzeiten.",
+          "Richtig: Monate und Jahreszeiten stehen mit 'im' (im August, im Sommer)."
+        ]
+      }
+    ]
   },
   {
     "id": "g-a1-16",
@@ -350,8 +1183,57 @@
         "zu",
         "aus"
       ],
-      "answer": 0
-    }
+      "answer": 0,
+      "option_explanations": [
+        "Richtig: Bei Städten und Ländern ohne Artikel als Ziel benutzt man 'nach'.",
+        "Falsch: 'zu' benutzt man für Personen oder Orte in der Stadt (zum Bahnhof).",
+        "Falsch: 'aus' drückt die Herkunft aus."
+      ]
+    },
+    "exercises": [
+      {
+        "q": "Ergänzen Sie: Am Wochenende fahren wir ___ Köln.",
+        "options": [
+          "nach",
+          "zu",
+          "aus"
+        ],
+        "answer": 0,
+        "option_explanations": [
+          "Richtig: Bei Städten und Ländern ohne Artikel als Ziel benutzt man 'nach'.",
+          "Falsch: 'zu' benutzt man für Personen oder Orte in der Stadt (zum Bahnhof).",
+          "Falsch: 'aus' drückt die Herkunft aus."
+        ]
+      },
+      {
+        "q": "Ergänzen Sie: Ich gehe heute ___ Arzt.",
+        "options": [
+          "nach",
+          "zum",
+          "in"
+        ],
+        "answer": 1,
+        "option_explanations": [
+          "Falsch: 'nach' steht nie vor Personen.",
+          "Richtig: Zu Personen oder Gebäuden als Ziel nutzt man 'zu' (+ Dativ → zu dem = zum Arzt).",
+          "Falsch: 'in' bedeutet in das Gebäude hinein ('in die Praxis')."
+        ]
+      },
+      {
+        "q": "Ergänzen Sie: Er kommt ___ der Schweiz (die Schweiz).",
+        "options": [
+          "aus",
+          "von",
+          "nach"
+        ],
+        "answer": 0,
+        "option_explanations": [
+          "Richtig: Herkunft aus Ländern/Städten immer mit 'aus' (+ Dativ → aus der Schweiz).",
+          "Falsch: 'von' steht bei Personen oder Aktivitäten (von der Arbeit).",
+          "Falsch: 'nach' drückt eine Richtung aus."
+        ]
+      }
+    ]
   },
   {
     "id": "g-a1-17",
@@ -370,8 +1252,57 @@
         "oder",
         "aber"
       ],
-      "answer": 2
-    }
+      "answer": 2,
+      "option_explanations": [
+        "Falsch: 'und' verbindet ähnliche Ideen, hier besteht ein Gegensatz.",
+        "Falsch: 'oder' drückt eine Alternative aus.",
+        "Richtig: 'aber' zeigt den Gegensatz (gern kommen ↔ keine Zeit) und steht auf Pos. 0."
+      ]
+    },
+    "exercises": [
+      {
+        "q": "Ergänzen Sie: Ich komme gern, ___ ich habe heute keine Zeit.",
+        "options": [
+          "und",
+          "oder",
+          "aber"
+        ],
+        "answer": 2,
+        "option_explanations": [
+          "Falsch: 'und' verbindet ähnliche Ideen, hier besteht ein Gegensatz.",
+          "Falsch: 'oder' drückt eine Alternative aus.",
+          "Richtig: 'aber' zeigt den Gegensatz (gern kommen ↔ keine Zeit) und steht auf Pos. 0."
+        ]
+      },
+      {
+        "q": "Ergänzen Sie: Möchten Sie Tee ___ Kaffee?",
+        "options": [
+          "und",
+          "oder",
+          "denn"
+        ],
+        "answer": 1,
+        "option_explanations": [
+          "Falsch: 'und' würde bedeuten, beides zusammen.",
+          "Richtig: 'oder' bietet eine Wahl zwischen zwei Optionen.",
+          "Falsch: 'denn' gibt einen Grund an."
+        ]
+      },
+      {
+        "q": "Ergänzen Sie: Ich bleibe zu Hause, ___ ich bin krank.",
+        "options": [
+          "denn",
+          "weil",
+          "aber"
+        ],
+        "answer": 0,
+        "option_explanations": [
+          "Richtig: 'denn' gibt den Grund an und lässt das Verb auf Position 2 ('ich bin').",
+          "Falsch: Nach 'weil' müsste 'bin' am Satzende stehen ('weil ich krank bin').",
+          "Falsch: 'aber' drückt keinen Grund aus."
+        ]
+      }
+    ]
   },
   {
     "id": "g-a1-18",
@@ -390,8 +1321,57 @@
         "waren",
         "hatten"
       ],
-      "answer": 1
-    }
+      "answer": 1,
+      "option_explanations": [
+        "Falsch: 'sind' ist Gegenwart (Präsens), aber 'Gestern' ist Vergangenheit.",
+        "Richtig: Präteritum von 'sein' für 'wir' ist 'waren'.",
+        "Falsch: 'hatten' gehört zu 'haben'."
+      ]
+    },
+    "exercises": [
+      {
+        "q": "Ergänzen Sie: Gestern ___ (sein) wir in Frankfurt.",
+        "options": [
+          "sind",
+          "waren",
+          "hatten"
+        ],
+        "answer": 1,
+        "option_explanations": [
+          "Falsch: 'sind' ist Gegenwart (Präsens), aber 'Gestern' ist Vergangenheit.",
+          "Richtig: Präteritum von 'sein' für 'wir' ist 'waren'.",
+          "Falsch: 'hatten' gehört zu 'haben'."
+        ]
+      },
+      {
+        "q": "Ergänzen Sie: Ich ___ gestern leider keine Zeit (haben).",
+        "options": [
+          "habe",
+          "war",
+          "hatte"
+        ],
+        "answer": 2,
+        "option_explanations": [
+          "Falsch: 'habe' ist Gegenwart.",
+          "Falsch: Mit 'Zeit' benutzt man 'haben', nicht 'sein'.",
+          "Richtig: Präteritum von 'haben' für 'ich' ist 'hatte'."
+        ]
+      },
+      {
+        "q": "Ergänzen Sie im Perfekt: Was hast du am Wochenende ___?",
+        "options": [
+          "machen",
+          "gemacht",
+          "machte"
+        ],
+        "answer": 1,
+        "option_explanations": [
+          "Falsch: Nach 'haben' im Perfekt steht das Partizip II, nicht der Infinitiv.",
+          "Richtig: 'hast ... gemacht' ist das korrekte Perfekt.",
+          "Falsch: 'machte' ist Präteritum und wird nicht mit 'hast' kombiniert."
+        ]
+      }
+    ]
   },
   {
     "id": "g-a2-7",
@@ -410,8 +1390,57 @@
         "seid",
         "sind"
       ],
-      "answer": 1
-    }
+      "answer": 1,
+      "option_explanations": [
+        "Falsch: 'kommen' drückt eine Bewegung zum Ziel aus → Perfekt mit 'sein'.",
+        "Richtig: 2. Person Plural von 'sein' ist 'ihr seid'.",
+        "Falsch: 'sind' gehört zu wir/sie/Sie."
+      ]
+    },
+    "exercises": [
+      {
+        "q": "Ergänzen Sie: Wann ___ ihr gestern nach Hause gekommen?",
+        "options": [
+          "habt",
+          "seid",
+          "sind"
+        ],
+        "answer": 1,
+        "option_explanations": [
+          "Falsch: 'kommen' drückt eine Bewegung zum Ziel aus → Perfekt mit 'sein'.",
+          "Richtig: 2. Person Plural von 'sein' ist 'ihr seid'.",
+          "Falsch: 'sind' gehört zu wir/sie/Sie."
+        ]
+      },
+      {
+        "q": "Ergänzen Sie: Wir ___ zwei Wochen in Wien geblieben.",
+        "options": [
+          "haben",
+          "sind",
+          "waren"
+        ],
+        "answer": 1,
+        "option_explanations": [
+          "Falsch: 'bleiben' gehört zu den Ausnahmen, die das Perfekt immer mit 'sein' bilden.",
+          "Richtig: 'wir sind ... geblieben' ist korrekt.",
+          "Falsch: 'waren geblieben' wäre Plusquamperfekt."
+        ]
+      },
+      {
+        "q": "Ergänzen Sie: Er ___ den ganzen Tag im Büro gearbeitet.",
+        "options": [
+          "ist",
+          "hat",
+          "war"
+        ],
+        "answer": 1,
+        "option_explanations": [
+          "Falsch: 'arbeiten' ist keine Ortsveränderung, also kein 'sein'.",
+          "Richtig: 'er hat ... gearbeitet'.",
+          "Falsch: 'war' bildet kein normales Perfekt mit 'gearbeitet'."
+        ]
+      }
+    ]
   },
   {
     "id": "g-a2-8",
@@ -430,8 +1459,57 @@
         "musste",
         "gemusst"
       ],
-      "answer": 1
-    }
+      "answer": 1,
+      "option_explanations": [
+        "Falsch: 'muss' ist Präsens, passt nicht zu 'war'.",
+        "Richtig: Präteritum von 'müssen' lautet 'musste' (ohne Umlaut!).",
+        "Falsch: 'gemusst' ist Partizip II und braucht ein Hilfsverb."
+      ]
+    },
+    "exercises": [
+      {
+        "q": "Ergänzen Sie: Er war krank und ___ (müssen) im Bett bleiben.",
+        "options": [
+          "muss",
+          "musste",
+          "gemusst"
+        ],
+        "answer": 1,
+        "option_explanations": [
+          "Falsch: 'muss' ist Präsens, passt nicht zu 'war'.",
+          "Richtig: Präteritum von 'müssen' lautet 'musste' (ohne Umlaut!).",
+          "Falsch: 'gemusst' ist Partizip II und braucht ein Hilfsverb."
+        ]
+      },
+      {
+        "q": "Ergänzen Sie: Als Kind ___ ich sehr gut schwimmen (können).",
+        "options": [
+          "konnte",
+          "könnte",
+          "kann"
+        ],
+        "answer": 0,
+        "option_explanations": [
+          "Richtig: Präteritum von 'können' ist 'konnte' (ohne Umlaut).",
+          "Falsch: 'könnte' (mit Umlaut) ist Konjunktiv II, keine Vergangenheit.",
+          "Falsch: 'kann' ist Präsens."
+        ]
+      },
+      {
+        "q": "Ergänzen Sie: Wir ___ gestern nicht ins Kino gehen (wollen).",
+        "options": [
+          "wollten",
+          "wollen",
+          "willten"
+        ],
+        "answer": 0,
+        "option_explanations": [
+          "Richtig: Präteritum von 'wollen' im Plural ist 'wollten'.",
+          "Falsch: 'wollen' ist Präsens, passt nicht zu 'gestern'.",
+          "Falsch: 'willten' existiert nicht; der Stamm im Präteritum hat immer 'o'."
+        ]
+      }
+    ]
   },
   {
     "id": "g-a2-9",
@@ -450,8 +1528,57 @@
         "mich",
         "sich"
       ],
-      "answer": 1
-    }
+      "answer": 1,
+      "option_explanations": [
+        "Falsch: 'sich ausruhen' steht mit Akkusativ ('mich').",
+        "Richtig: Reflexivpronomen für 'ich' im Akkusativ ist 'mich'.",
+        "Falsch: 'sich' benutzt man nur für er/sie/es/sie/Sie."
+      ]
+    },
+    "exercises": [
+      {
+        "q": "Ergänzen Sie: Ich muss ___ heute ausruhen.",
+        "options": [
+          "mir",
+          "mich",
+          "sich"
+        ],
+        "answer": 1,
+        "option_explanations": [
+          "Falsch: 'sich ausruhen' steht mit Akkusativ ('mich').",
+          "Richtig: Reflexivpronomen für 'ich' im Akkusativ ist 'mich'.",
+          "Falsch: 'sich' benutzt man nur für er/sie/es/sie/Sie."
+        ]
+      },
+      {
+        "q": "Ergänzen Sie: Wir freuen ___ auf das Wochenende.",
+        "options": [
+          "uns",
+          "euch",
+          "sich"
+        ],
+        "answer": 0,
+        "option_explanations": [
+          "Richtig: Zu 'wir' gehört immer 'uns'.",
+          "Falsch: 'euch' gehört zu 'ihr'.",
+          "Falsch: 'sich' gehört zu er/sie/es/sie/Sie."
+        ]
+      },
+      {
+        "q": "Ergänzen Sie: Wann trefft ihr ___ vor dem Kino?",
+        "options": [
+          "uns",
+          "euch",
+          "sich"
+        ],
+        "answer": 1,
+        "option_explanations": [
+          "Falsch: 'uns' gehört zu 'wir'.",
+          "Richtig: Zu 'ihr' gehört immer das Reflexivpronomen 'euch'.",
+          "Falsch: 'sich' gehört nicht zu 'ihr'."
+        ]
+      }
+    ]
   },
   {
     "id": "g-a2-10",
@@ -470,8 +1597,57 @@
         "dem",
         "der"
       ],
-      "answer": 1
-    }
+      "answer": 1,
+      "option_explanations": [
+        "Falsch: 'den' wäre Akkusativ (Wohin?), aber 'hängt' beschreibt eine Position (Wo?).",
+        "Richtig: Wo? → Dativ → maskulin 'dem Tisch'.",
+        "Falsch: 'der' ist Nominativ."
+      ]
+    },
+    "exercises": [
+      {
+        "q": "Ergänzen Sie: Die Lampe hängt über ___ Tisch (der Tisch – Wo?).",
+        "options": [
+          "den",
+          "dem",
+          "der"
+        ],
+        "answer": 1,
+        "option_explanations": [
+          "Falsch: 'den' wäre Akkusativ (Wohin?), aber 'hängt' beschreibt eine Position (Wo?).",
+          "Richtig: Wo? → Dativ → maskulin 'dem Tisch'.",
+          "Falsch: 'der' ist Nominativ."
+        ]
+      },
+      {
+        "q": "Ergänzen Sie: Ich stelle die Tasse auf ___ Tisch (der Tisch – Wohin?).",
+        "options": [
+          "dem",
+          "den",
+          "der"
+        ],
+        "answer": 1,
+        "option_explanations": [
+          "Falsch: 'dem' wäre Dativ (Position), aber 'stellen' ist eine Bewegung zum Ziel (Wohin?).",
+          "Richtig: Wohin? → Akkusativ → maskulin 'den Tisch'.",
+          "Falsch: 'der' ist Nominativ."
+        ]
+      },
+      {
+        "q": "Ergänzen Sie: Die Kinder spielen ___ Garten (in + der Garten – Wo?).",
+        "options": [
+          "ins",
+          "im",
+          "in den"
+        ],
+        "answer": 1,
+        "option_explanations": [
+          "Falsch: 'ins' (= in das) gilt für neutrale Nomen im Akkusativ.",
+          "Richtig: Wo? → Dativ → 'in dem' = 'im Garten'.",
+          "Falsch: 'in den' ist Akkusativ (Wohin?)."
+        ]
+      }
+    ]
   },
   {
     "id": "g-a2-11",
@@ -490,8 +1666,57 @@
         "einen",
         "einem"
       ],
-      "answer": 2
-    }
+      "answer": 2,
+      "option_explanations": [
+        "Falsch: 'ein' ist Nominativ/Akkusativ, aber 'seit' verlangt immer Dativ.",
+        "Falsch: 'einen' ist maskulin Akkusativ.",
+        "Richtig: 'seit + Dativ' → neutral unbestimmt im Dativ ist 'einem'."
+      ]
+    },
+    "exercises": [
+      {
+        "q": "Ergänzen Sie: Ich wohne seit ___ Jahr in Hamburg (das Jahr).",
+        "options": [
+          "ein",
+          "einen",
+          "einem"
+        ],
+        "answer": 2,
+        "option_explanations": [
+          "Falsch: 'ein' ist Nominativ/Akkusativ, aber 'seit' verlangt immer Dativ.",
+          "Falsch: 'einen' ist maskulin Akkusativ.",
+          "Richtig: 'seit + Dativ' → neutral unbestimmt im Dativ ist 'einem'."
+        ]
+      },
+      {
+        "q": "Ergänzen Sie: Das Geschenk ist für ___ Vater (mein).",
+        "options": [
+          "mein",
+          "meinem",
+          "meinen"
+        ],
+        "answer": 2,
+        "option_explanations": [
+          "Falsch: 'mein' ist Nominativ.",
+          "Falsch: 'meinem' ist Dativ, aber 'für' verlangt immer Akkusativ.",
+          "Richtig: 'für + Akkusativ' → maskulin 'meinen Vater'."
+        ]
+      },
+      {
+        "q": "Ergänzen Sie: Sie geht ohne ___ Regenschirm aus dem Haus (ein).",
+        "options": [
+          "ein",
+          "einen",
+          "einem"
+        ],
+        "answer": 1,
+        "option_explanations": [
+          "Falsch: 'ein' ist Nominativ.",
+          "Richtig: 'ohne' verlangt immer Akkusativ; 'der Regenschirm' → 'einen Regenschirm'.",
+          "Falsch: 'einem' ist Dativ."
+        ]
+      }
+    ]
   },
   {
     "id": "g-a2-12",
@@ -510,8 +1735,57 @@
         "Als",
         "Wann"
       ],
-      "answer": 1
-    }
+      "answer": 1,
+      "option_explanations": [
+        "Falsch: 'wenn' benutzt man in der Vergangenheit nur für wiederholte Ereignisse.",
+        "Richtig: 'als' steht bei einem einmaligen Ereignis in der Vergangenheit.",
+        "Falsch: 'wann' ist ein Fragewort (Wann kommst du?)."
+      ]
+    },
+    "exercises": [
+      {
+        "q": "Ergänzen Sie: ___ ich nach Deutschland kam, sprach ich kein Deutsch.",
+        "options": [
+          "Wenn",
+          "Als",
+          "Wann"
+        ],
+        "answer": 1,
+        "option_explanations": [
+          "Falsch: 'wenn' benutzt man in der Vergangenheit nur für wiederholte Ereignisse.",
+          "Richtig: 'als' steht bei einem einmaligen Ereignis in der Vergangenheit.",
+          "Falsch: 'wann' ist ein Fragewort (Wann kommst du?)."
+        ]
+      },
+      {
+        "q": "Ergänzen Sie: ___ ich Zeit habe, gehe ich joggen.",
+        "options": [
+          "Als",
+          "Wenn",
+          "Wann"
+        ],
+        "answer": 1,
+        "option_explanations": [
+          "Falsch: 'als' gilt nie für Gegenwart oder Zukunft.",
+          "Richtig: Für Gegenwart/Zukunft und Bedingungen steht immer 'wenn'.",
+          "Falsch: 'wann' benutzt man nur in Fragen."
+        ]
+      },
+      {
+        "q": "Ergänzen Sie: Immer ___ wir im Urlaub waren, schien die Sonne.",
+        "options": [
+          "als",
+          "wenn",
+          "ob"
+        ],
+        "answer": 1,
+        "option_explanations": [
+          "Falsch: Bei wiederholten Ereignissen ('immer') benutzt man auch in der Vergangenheit 'wenn'.",
+          "Richtig: 'immer wenn' drückt Wiederholung aus.",
+          "Falsch: 'ob' leitet indirekte Ja/Nein-Fragen ein."
+        ]
+      }
+    ]
   },
   {
     "id": "g-a2-13",
@@ -529,8 +1803,57 @@
         "Obwohl er müde ist, arbeitet er.",
         "Obwohl müde er ist, arbeitet er."
       ],
-      "answer": 1
-    }
+      "answer": 1,
+      "option_explanations": [
+        "Falsch: 'obwohl' ist eine Nebensatzkonjunktion → 'ist' muss ans Ende.",
+        "Richtig: Subjekt 'er' nach 'obwohl', Verb 'ist' am Ende des Nebensatzes.",
+        "Falsch: Das Subjekt 'er' steht direkt nach 'obwohl'."
+      ]
+    },
+    "exercises": [
+      {
+        "q": "Welche Wortstellung ist richtig?",
+        "options": [
+          "Obwohl er ist müde, arbeitet er.",
+          "Obwohl er müde ist, arbeitet er.",
+          "Obwohl müde er ist, arbeitet er."
+        ],
+        "answer": 1,
+        "option_explanations": [
+          "Falsch: 'obwohl' ist eine Nebensatzkonjunktion → 'ist' muss ans Ende.",
+          "Richtig: Subjekt 'er' nach 'obwohl', Verb 'ist' am Ende des Nebensatzes.",
+          "Falsch: Das Subjekt 'er' steht direkt nach 'obwohl'."
+        ]
+      },
+      {
+        "q": "Ergänzen Sie: ___ es stark regnet, fahren wir mit dem Fahrrad.",
+        "options": [
+          "Weil",
+          "Obwohl",
+          "Deshalb"
+        ],
+        "answer": 1,
+        "option_explanations": [
+          "Falsch: Regen ist kein Grund fürs Radfahren, sondern ein Gegensatz.",
+          "Richtig: 'Obwohl' drückt den Gegensatz aus ('although it rains heavily').",
+          "Falsch: 'Deshalb' drückt eine Folge aus und lässt das Verb auf Pos. 2."
+        ]
+      },
+      {
+        "q": "Welcher Satz hat dieselbe Bedeutung wie 'Es ist teuer, aber ich kaufe es'?",
+        "options": [
+          "Obwohl es teuer ist, kaufe ich es.",
+          "Weil es teuer ist, kaufe ich es.",
+          "Deshalb kaufe ich es."
+        ],
+        "answer": 0,
+        "option_explanations": [
+          "Richtig: 'obwohl' drückt genau denselben Gegensatz aus wie 'aber'.",
+          "Falsch: 'weil' verdreht den Sinn ins Gegenteil.",
+          "Falsch: 'deshalb' drückt eine Folge aus, keinen Gegensatz."
+        ]
+      }
+    ]
   },
   {
     "id": "g-a2-14",
@@ -548,8 +1871,57 @@
         "dass",
         "weil"
       ],
-      "answer": 0
-    }
+      "answer": 0,
+      "option_explanations": [
+        "Richtig: Direkte Ja/Nein-Frage ('Hält der Bus hier?') → indirekte Frage mit 'ob'.",
+        "Falsch: 'dass' benutzt man für sichere Aussagen, nicht für offene Fragen.",
+        "Falsch: 'weil' gibt einen Grund an."
+      ]
+    },
+    "exercises": [
+      {
+        "q": "Ergänzen Sie: Wissen Sie, ___ der Bus hier hält?",
+        "options": [
+          "ob",
+          "dass",
+          "weil"
+        ],
+        "answer": 0,
+        "option_explanations": [
+          "Richtig: Direkte Ja/Nein-Frage ('Hält der Bus hier?') → indirekte Frage mit 'ob'.",
+          "Falsch: 'dass' benutzt man für sichere Aussagen, nicht für offene Fragen.",
+          "Falsch: 'weil' gibt einen Grund an."
+        ]
+      },
+      {
+        "q": "Welcher Satz ist richtig?",
+        "options": [
+          "Können Sie mir sagen, wie spät es ist?",
+          "Können Sie mir sagen, wie spät ist es?",
+          "Können Sie mir sagen, ob wie spät es ist?"
+        ],
+        "answer": 0,
+        "option_explanations": [
+          "Richtig: Indirekte W-Frage mit Fragewort 'wie spät' und Verb 'ist' am Satzende.",
+          "Falsch: Das Verb 'ist' steht hier wie in einer direkten Frage auf Pos. 2.",
+          "Falsch: Man kombiniert nie 'ob' mit einem W-Fragewort."
+        ]
+      },
+      {
+        "q": "Ergänzen Sie: Ich weiß leider nicht, wann der Zug ___.",
+        "options": [
+          "abfahren",
+          "fährt ab",
+          "abfährt"
+        ],
+        "answer": 2,
+        "option_explanations": [
+          "Falsch: Im Nebensatz wird das Verb konjugiert (nicht im Infinitiv gelassen).",
+          "Falsch: Im Nebensatz wird ein trennbares Verb wieder zusammengeschrieben.",
+          "Richtig: Konjugiert, zusammengeschrieben und am Ende: 'abfährt'."
+        ]
+      }
+    ]
   },
   {
     "id": "g-a2-15",
@@ -568,8 +1940,57 @@
         "neuer",
         "neuen"
       ],
-      "answer": 0
-    }
+      "answer": 0,
+      "option_explanations": [
+        "Richtig: Nach 'das' (neutral Nominativ/Akkusativ) endet das Adjektiv auf -e: das neue Sofa.",
+        "Falsch: '-er' wäre nur nach 'ein' im maskulinen Nominativ.",
+        "Falsch: '-en' gilt im Singular nur für Dativ, Genitiv und maskulin Akkusativ."
+      ]
+    },
+    "exercises": [
+      {
+        "q": "Ergänzen Sie: Wir kaufen das ___ Sofa (neu).",
+        "options": [
+          "neue",
+          "neuer",
+          "neuen"
+        ],
+        "answer": 0,
+        "option_explanations": [
+          "Richtig: Nach 'das' (neutral Nominativ/Akkusativ) endet das Adjektiv auf -e: das neue Sofa.",
+          "Falsch: '-er' wäre nur nach 'ein' im maskulinen Nominativ.",
+          "Falsch: '-en' gilt im Singular nur für Dativ, Genitiv und maskulin Akkusativ."
+        ]
+      },
+      {
+        "q": "Ergänzen Sie: Ich spreche mit dem ___ Kollegen (neu).",
+        "options": [
+          "neue",
+          "neuer",
+          "neuen"
+        ],
+        "answer": 2,
+        "option_explanations": [
+          "Falsch: Im Dativ steht nach bestimmtem Artikel immer -en.",
+          "Falsch: '-er' gibt es nach 'dem' nicht.",
+          "Richtig: Nach 'dem' (Dativ) endet das Adjektiv immer auf -en."
+        ]
+      },
+      {
+        "q": "Ergänzen Sie: Die ___ Schuhe sind bequem (schwarz, Plural).",
+        "options": [
+          "schwarze",
+          "schwarzer",
+          "schwarzen"
+        ],
+        "answer": 2,
+        "option_explanations": [
+          "Falsch: Im Plural nach 'die' enden Adjektive immer auf -en.",
+          "Falsch: '-er' ist kein Plural nach 'die'.",
+          "Richtig: Plural mit bestimmtem Artikel ('die') verlangt immer -en: die schwarzen Schuhe."
+        ]
+      }
+    ]
   },
   {
     "id": "g-a2-16",
@@ -588,8 +2009,57 @@
         "große",
         "großes"
       ],
-      "answer": 1
-    }
+      "answer": 1,
+      "option_explanations": [
+        "Falsch: '-er' zeigt maskulin an.",
+        "Richtig: Nach 'eine' (feminin) endet das Adjektiv auf -e: eine große Wohnung.",
+        "Falsch: '-es' zeigt neutral an."
+      ]
+    },
+    "exercises": [
+      {
+        "q": "Ergänzen Sie: Ich suche eine ___ Wohnung (groß).",
+        "options": [
+          "großer",
+          "große",
+          "großes"
+        ],
+        "answer": 1,
+        "option_explanations": [
+          "Falsch: '-er' zeigt maskulin an.",
+          "Richtig: Nach 'eine' (feminin) endet das Adjektiv auf -e: eine große Wohnung.",
+          "Falsch: '-es' zeigt neutral an."
+        ]
+      },
+      {
+        "q": "Ergänzen Sie: Das ist ein ___ Film (spannend, der Film).",
+        "options": [
+          "spannender",
+          "spannende",
+          "spannendes"
+        ],
+        "answer": 0,
+        "option_explanations": [
+          "Richtig: Nach 'ein' im maskulinen Nominativ übernimmt das Adjektiv das -er von 'der': ein spannender Film.",
+          "Falsch: '-e' gilt für feminin.",
+          "Falsch: '-es' gilt für neutral."
+        ]
+      },
+      {
+        "q": "Ergänzen Sie: Er hat einen ___ Hund (klein, der Hund).",
+        "options": [
+          "kleiner",
+          "kleine",
+          "kleinen"
+        ],
+        "answer": 2,
+        "option_explanations": [
+          "Falsch: 'kleiner' ist Nominativ, aber 'hat' verlangt Akkusativ.",
+          "Falsch: '-e' ist feminin.",
+          "Richtig: Maskulin Akkusativ nach 'einen' endet auf -en: einen kleinen Hund."
+        ]
+      }
+    ]
   },
   {
     "id": "g-a2-17",
@@ -608,8 +2078,57 @@
         "Helfen Sie mir!",
         "Sie müssen mir helfen."
       ],
-      "answer": 0
-    }
+      "answer": 0,
+      "option_explanations": [
+        "Richtig: 'Könnten Sie bitte...?' (Konjunktiv II) ist die höflichste Form.",
+        "Falsch: Der Imperativ klingt ohne Kontext zu direkt.",
+        "Falsch: 'Sie müssen...' klingt unhöflich."
+      ]
+    },
+    "exercises": [
+      {
+        "q": "Welche Bitte ist besonders höflich?",
+        "options": [
+          "Könnten Sie mir bitte helfen?",
+          "Helfen Sie mir!",
+          "Sie müssen mir helfen."
+        ],
+        "answer": 0,
+        "option_explanations": [
+          "Richtig: 'Könnten Sie bitte...?' (Konjunktiv II) ist die höflichste Form.",
+          "Falsch: Der Imperativ klingt ohne Kontext zu direkt.",
+          "Falsch: 'Sie müssen...' klingt unhöflich."
+        ]
+      },
+      {
+        "q": "Ergänzen Sie: Ich ___ gern ein Glas Wasser (haben, Konjunktiv II).",
+        "options": [
+          "habe",
+          "hätte",
+          "hatte"
+        ],
+        "answer": 1,
+        "option_explanations": [
+          "Falsch: 'habe' ist Indikativ.",
+          "Richtig: 'Ich hätte gern...' ist der höfliche Standardausdruck beim Bestellen.",
+          "Falsch: 'hatte' ist Vergangenheit."
+        ]
+      },
+      {
+        "q": "Ergänzen Sie: ___ du mir vielleicht kurz dein Handy leihen? (können)",
+        "options": [
+          "Kannst",
+          "Könntest",
+          "Konntest"
+        ],
+        "answer": 1,
+        "option_explanations": [
+          "Falsch: 'Kannst' ist normaler Indikativ (auch okay, aber weniger höflich).",
+          "Richtig: 'Könntest' ist Konjunktiv II für besonders höfliche Bitten.",
+          "Falsch: 'Konntest' ist Vergangenheit."
+        ]
+      }
+    ]
   },
   {
     "id": "g-a2-18",
@@ -627,8 +2146,57 @@
         "kam ich",
         "gekommen ich"
       ],
-      "answer": 1
-    }
+      "answer": 1,
+      "option_explanations": [
+        "Falsch: Nach 'deshalb' (Pos. 1) muss direkt das Verb auf Pos. 2 stehen.",
+        "Richtig: 'deshalb' (Pos. 1) → Verb 'kam' (Pos. 2) → Subjekt 'ich'.",
+        "Falsch: Hier fehlt das Hilfsverb für Perfekt."
+      ]
+    },
+    "exercises": [
+      {
+        "q": "Ergänzen Sie: Der Zug hatte Verspätung, deshalb ___ ich zu spät.",
+        "options": [
+          "ich kam",
+          "kam ich",
+          "gekommen ich"
+        ],
+        "answer": 1,
+        "option_explanations": [
+          "Falsch: Nach 'deshalb' (Pos. 1) muss direkt das Verb auf Pos. 2 stehen.",
+          "Richtig: 'deshalb' (Pos. 1) → Verb 'kam' (Pos. 2) → Subjekt 'ich'.",
+          "Falsch: Hier fehlt das Hilfsverb für Perfekt."
+        ]
+      },
+      {
+        "q": "Ergänzen Sie: Es regnet stark, ___ gehen wir spazieren.",
+        "options": [
+          "deshalb",
+          "trotzdem",
+          "weil"
+        ],
+        "answer": 1,
+        "option_explanations": [
+          "Falsch: 'deshalb' wäre unlogisch (Regen → Folge: spazieren gehen?).",
+          "Richtig: 'trotzdem' drückt den Gegensatz aus und zieht das Verb 'gehen' auf Pos. 2.",
+          "Falsch: 'weil' verlangt das Verb am Satzende."
+        ]
+      },
+      {
+        "q": "Was ist der Unterschied zwischen 'deshalb' und 'weil'?",
+        "options": [
+          "Nach 'deshalb' steht das Verb auf Pos. 2, nach 'weil' am Ende.",
+          "Beide schicken das Verb ans Ende.",
+          "Es gibt keinen Unterschied."
+        ],
+        "answer": 0,
+        "option_explanations": [
+          "Richtig: 'deshalb' ist ein Adverb im Hauptsatz (Pos. 1 + Verb); 'weil' ist eine Nebensatzkonjunktion (Verb am Ende).",
+          "Falsch: Nur 'weil' schickt das Verb ans Ende.",
+          "Falsch: Sie haben unterschiedliche Bedeutungen (Folge vs. Grund) und Wortstellungen."
+        ]
+      }
+    ]
   },
   {
     "id": "g-b1-7",
@@ -647,8 +2215,57 @@
         "damit",
         "ohne"
       ],
-      "answer": 0
-    }
+      "answer": 0,
+      "option_explanations": [
+        "Richtig: Gleiches Subjekt ('wir') + Ziel → 'um ... zu' + Infinitiv.",
+        "Falsch: Nach 'damit' folgt ein vollständiger Nebensatz mit Subjekt und konjugiertem Verb, kein 'zu'-Infinitiv.",
+        "Falsch: 'ohne ... zu' passt logisch nicht."
+      ]
+    },
+    "exercises": [
+      {
+        "q": "Ergänzen Sie: Wir sparen Geld, ___ eine Weltreise zu machen.",
+        "options": [
+          "um",
+          "damit",
+          "ohne"
+        ],
+        "answer": 0,
+        "option_explanations": [
+          "Richtig: Gleiches Subjekt ('wir') + Ziel → 'um ... zu' + Infinitiv.",
+          "Falsch: Nach 'damit' folgt ein vollständiger Nebensatz mit Subjekt und konjugiertem Verb, kein 'zu'-Infinitiv.",
+          "Falsch: 'ohne ... zu' passt logisch nicht."
+        ]
+      },
+      {
+        "q": "Ergänzen Sie: Er ging weg, ___ ein Wort zu sagen.",
+        "options": [
+          "um",
+          "statt",
+          "ohne"
+        ],
+        "answer": 2,
+        "option_explanations": [
+          "Falsch: 'um ... zu' drückt ein Ziel aus.",
+          "Falsch: 'statt ... zu' bedeutet 'instead of'.",
+          "Richtig: 'ohne ... zu' bedeutet 'without saying a word'."
+        ]
+      },
+      {
+        "q": "Wo steht 'zu' bei trennbaren Verben? 'Ich stehe früh auf, um pünktlich ___.'",
+        "options": [
+          "zu ankommen",
+          "anzukommen",
+          "ankommen zu"
+        ],
+        "answer": 1,
+        "option_explanations": [
+          "Falsch: Bei trennbaren Verben steht 'zu' zwischen Vorsilbe und Stamm.",
+          "Richtig: an + zu + kommen → 'anzukommen'.",
+          "Falsch: 'zu' steht nie hinter dem Infinitiv."
+        ]
+      }
+    ]
   },
   {
     "id": "g-b1-8",
@@ -667,8 +2284,57 @@
         "sprachen",
         "gesprochen"
       ],
-      "answer": 1
-    }
+      "answer": 1,
+      "option_explanations": [
+        "Falsch: 'sprecht' ist Präsens (ihr).",
+        "Richtig: Präteritum von 'sprechen' (wir): 'sprachen'.",
+        "Falsch: 'gesprochen' ist Partizip II und braucht 'haben'."
+      ]
+    },
+    "exercises": [
+      {
+        "q": "Ergänzen Sie im Präteritum: Gestern ___ (sprechen) wir über das Projekt.",
+        "options": [
+          "sprecht",
+          "sprachen",
+          "gesprochen"
+        ],
+        "answer": 1,
+        "option_explanations": [
+          "Falsch: 'sprecht' ist Präsens (ihr).",
+          "Richtig: Präteritum von 'sprechen' (wir): 'sprachen'.",
+          "Falsch: 'gesprochen' ist Partizip II und braucht 'haben'."
+        ]
+      },
+      {
+        "q": "Ergänzen Sie im Präteritum: Die Firma ___ (machen) im letzten Jahr großen Gewinn.",
+        "options": [
+          "machte",
+          "macht",
+          "gemacht"
+        ],
+        "answer": 0,
+        "option_explanations": [
+          "Richtig: Regelmäßiges Verb im Präteritum: Stamm + -te → 'machte'.",
+          "Falsch: 'macht' ist Präsens.",
+          "Falsch: 'gemacht' ist Partizip II."
+        ]
+      },
+      {
+        "q": "Ergänzen Sie im Präteritum: Plötzlich ___ (beginnen) es zu regnen.",
+        "options": [
+          "beginnt",
+          "begann",
+          "begonnen"
+        ],
+        "answer": 1,
+        "option_explanations": [
+          "Falsch: 'beginnt' ist Präsens.",
+          "Richtig: Präteritum von 'beginnen' lautet 'begann'.",
+          "Falsch: 'begonnen' ist Partizip II."
+        ]
+      }
+    ]
   },
   {
     "id": "g-b1-9",
@@ -686,8 +2352,57 @@
         "hatten",
         "waren"
       ],
-      "answer": 1
-    }
+      "answer": 1,
+      "option_explanations": [
+        "Falsch: Wenn der Hauptsatz in der Vergangenheit ('gingen') steht, braucht 'nachdem' das Plusquamperfekt.",
+        "Richtig: Plusquamperfekt von 'essen' → 'hatten gegessen'.",
+        "Falsch: 'essen' bildet die Vergangenheit mit 'haben', nicht 'sein'."
+      ]
+    },
+    "exercises": [
+      {
+        "q": "Ergänzen Sie: Nachdem wir gegessen ___, gingen wir spazieren.",
+        "options": [
+          "haben",
+          "hatten",
+          "waren"
+        ],
+        "answer": 1,
+        "option_explanations": [
+          "Falsch: Wenn der Hauptsatz in der Vergangenheit ('gingen') steht, braucht 'nachdem' das Plusquamperfekt.",
+          "Richtig: Plusquamperfekt von 'essen' → 'hatten gegessen'.",
+          "Falsch: 'essen' bildet die Vergangenheit mit 'haben', nicht 'sein'."
+        ]
+      },
+      {
+        "q": "Ergänzen Sie: Nachdem der Zug abgefahren ___, kam er am Gleis an.",
+        "options": [
+          "ist",
+          "hatte",
+          "war"
+        ],
+        "answer": 2,
+        "option_explanations": [
+          "Falsch: 'ist' ist Präsensperfekt, passt nicht zu 'kam' (Vergangenheit).",
+          "Falsch: 'abfahren' bildet die Vergangenheit mit 'sein'.",
+          "Richtig: Plusquamperfekt mit 'sein' → 'abgefahren war'."
+        ]
+      },
+      {
+        "q": "Welche Zeitfolge ist richtig? 'Nachdem ich geduscht hatte, ___ ich Frühstück.'",
+        "options": [
+          "machte",
+          "hatte gemacht",
+          "werde machen"
+        ],
+        "answer": 0,
+        "option_explanations": [
+          "Richtig: Vorzeitigkeit im 'nachdem'-Satz (Plusquamperfekt) → Haupthandlung im Präteritum/Perfekt ('machte').",
+          "Falsch: Beide Sätze im Plusquamperfekt drücken keine Abfolge aus.",
+          "Falsch: Futur passt nicht zur Vergangenheit."
+        ]
+      }
+    ]
   },
   {
     "id": "g-b1-10",
@@ -706,8 +2421,57 @@
         "Bevor",
         "Während"
       ],
-      "answer": 1
-    }
+      "answer": 1,
+      "option_explanations": [
+        "Falsch: 'Seitdem' beschreibt etwas, das in der Vergangenheit begann und bis heute dauert.",
+        "Richtig: 'Bevor' (= vorher) beschreibt, was zeitlich vor der Prüfung passiert.",
+        "Falsch: 'Während' bedeutet gleichzeitig."
+      ]
+    },
+    "exercises": [
+      {
+        "q": "Ergänzen Sie: ___ du die Prüfung machst, solltest du gut schlafen.",
+        "options": [
+          "Seitdem",
+          "Bevor",
+          "Während"
+        ],
+        "answer": 1,
+        "option_explanations": [
+          "Falsch: 'Seitdem' beschreibt etwas, das in der Vergangenheit begann und bis heute dauert.",
+          "Richtig: 'Bevor' (= vorher) beschreibt, was zeitlich vor der Prüfung passiert.",
+          "Falsch: 'Während' bedeutet gleichzeitig."
+        ]
+      },
+      {
+        "q": "Ergänzen Sie: ___ ich in Berlin wohne, fahre ich nur Fahrrad.",
+        "options": [
+          "Seitdem",
+          "Bevor",
+          "Bis"
+        ],
+        "answer": 0,
+        "option_explanations": [
+          "Richtig: 'Seitdem' drückt einen Zustand aus, der ab einem Zeitpunkt in der Vergangenheit bis jetzt gilt.",
+          "Falsch: 'Bevor' passt nicht zur Gegenwart/Dauer.",
+          "Falsch: 'Bis' markiert einen Endpunkt."
+        ]
+      },
+      {
+        "q": "Ergänzen Sie: Warte hier, ___ ich zurückkomme!",
+        "options": [
+          "seitdem",
+          "bis",
+          "während"
+        ],
+        "answer": 1,
+        "option_explanations": [
+          "Falsch: 'seitdem' passt nicht zu einer Aufforderung für die Zukunft.",
+          "Richtig: 'bis' markiert den Endpunkt des Wartens.",
+          "Falsch: 'während' bedeutet 'solange etwas anderes läuft', nicht bis zum Endpunkt."
+        ]
+      }
+    ]
   },
   {
     "id": "g-b1-11",
@@ -726,8 +2490,57 @@
         "als auch",
         "sondern"
       ],
-      "answer": 2
-    }
+      "answer": 2,
+      "option_explanations": [
+        "Falsch: 'oder' gehört zu 'entweder ... oder'.",
+        "Falsch: 'als auch' gehört zu 'sowohl ... als auch'.",
+        "Richtig: Das feste Paar lautet 'nicht nur ... sondern auch'."
+      ]
+    },
+    "exercises": [
+      {
+        "q": "Ergänzen Sie: Das Hotel war nicht nur sauber, ___ auch sehr zentral.",
+        "options": [
+          "oder",
+          "als auch",
+          "sondern"
+        ],
+        "answer": 2,
+        "option_explanations": [
+          "Falsch: 'oder' gehört zu 'entweder ... oder'.",
+          "Falsch: 'als auch' gehört zu 'sowohl ... als auch'.",
+          "Richtig: Das feste Paar lautet 'nicht nur ... sondern auch'."
+        ]
+      },
+      {
+        "q": "Ergänzen Sie: Wir fahren ___ nach Wien oder nach Prag.",
+        "options": [
+          "weder",
+          "entweder",
+          "sowohl"
+        ],
+        "answer": 1,
+        "option_explanations": [
+          "Falsch: 'weder' paart sich mit 'noch' (weder ... noch).",
+          "Richtig: Das feste Paar für eine Alternative ist 'entweder ... oder'.",
+          "Falsch: 'sowohl' paart sich mit 'als auch'."
+        ]
+      },
+      {
+        "q": "Ergänzen Sie: Er hat weder Zeit ___ Lust.",
+        "options": [
+          "oder",
+          "noch",
+          "sondern"
+        ],
+        "answer": 1,
+        "option_explanations": [
+          "Falsch: 'oder' folgt auf 'entweder'.",
+          "Richtig: Doppelte Verneinung lautet immer 'weder ... noch'.",
+          "Falsch: 'sondern' folgt auf 'nicht nur'."
+        ]
+      }
+    ]
   },
   {
     "id": "g-b1-12",
@@ -745,8 +2558,57 @@
         "werden",
         "werdet"
       ],
-      "answer": 1
-    }
+      "answer": 1,
+      "option_explanations": [
+        "Falsch: 'wird' ist er/sie/es.",
+        "Richtig: 1. Person Plural: 'wir werden ... lösen'.",
+        "Falsch: 'werdet' gehört zu 'ihr'."
+      ]
+    },
+    "exercises": [
+      {
+        "q": "Ergänzen Sie: Wir ___ (werden) das Problem sicher lösen.",
+        "options": [
+          "wird",
+          "werden",
+          "werdet"
+        ],
+        "answer": 1,
+        "option_explanations": [
+          "Falsch: 'wird' ist er/sie/es.",
+          "Richtig: 1. Person Plural: 'wir werden ... lösen'.",
+          "Falsch: 'werdet' gehört zu 'ihr'."
+        ]
+      },
+      {
+        "q": "Welcher Satz ist korrektes Futur I?",
+        "options": [
+          "Nächstes Jahr ich werde nach Bonn ziehen.",
+          "Nächstes Jahr werde ich nach Bonn ziehen.",
+          "Nächstes Jahr werde ich ziehen nach Bonn."
+        ],
+        "answer": 1,
+        "option_explanations": [
+          "Falsch: 'werde' muss auf Pos. 2 stehen.",
+          "Richtig: 'werde' auf Pos. 2 und Infinitiv 'ziehen' ganz am Ende.",
+          "Falsch: Der Infinitiv darf nicht vor 'nach Bonn' stehen."
+        ]
+      },
+      {
+        "q": "Wofür nutzt man Futur I noch? 'Er ist nicht da – er ___ wohl krank sein.'",
+        "options": [
+          "wird",
+          "würde",
+          "wurde"
+        ],
+        "answer": 0,
+        "option_explanations": [
+          "Richtig: Futur I ('wird ... sein') drückt oft eine Vermutung über die Gegenwart aus.",
+          "Falsch: 'würde' ist Konjunktiv II.",
+          "Falsch: 'wurde' ist Präteritum Passiv."
+        ]
+      }
+    ]
   },
   {
     "id": "g-b1-13",
@@ -765,8 +2627,57 @@
         "Nachbarn",
         "Nachbars"
       ],
-      "answer": 1
-    }
+      "answer": 1,
+      "option_explanations": [
+        "Falsch: 'der Nachbar' gehört zur n-Deklination und bekommt im Akkusativ -n.",
+        "Richtig: Maskulin Akkusativ der n-Deklination: 'den neuen Nachbarn'.",
+        "Falsch: '-s' gibt es bei der n-Deklination nicht (Ausnahme: des Namens/Herzens)."
+      ]
+    },
+    "exercises": [
+      {
+        "q": "Ergänzen Sie: Kennst du den neuen ___ (der Nachbar)?",
+        "options": [
+          "Nachbar",
+          "Nachbarn",
+          "Nachbars"
+        ],
+        "answer": 1,
+        "option_explanations": [
+          "Falsch: 'der Nachbar' gehört zur n-Deklination und bekommt im Akkusativ -n.",
+          "Richtig: Maskulin Akkusativ der n-Deklination: 'den neuen Nachbarn'.",
+          "Falsch: '-s' gibt es bei der n-Deklination nicht (Ausnahme: des Namens/Herzens)."
+        ]
+      },
+      {
+        "q": "Ergänzen Sie: Wir helfen dem ___ (der Student).",
+        "options": [
+          "Student",
+          "Studenten",
+          "Students"
+        ],
+        "answer": 1,
+        "option_explanations": [
+          "Falsch: Ohne -en ist es nur Nominativ Singular.",
+          "Richtig: Im Dativ bekommt 'der Student' die Endung -en: 'dem Studenten'.",
+          "Falsch: 'Student' hat kein -s im Genitiv/Dativ."
+        ]
+      },
+      {
+        "q": "Ergänzen Sie: Das Büro des ___ (der Herr) ist im 2. Stock.",
+        "options": [
+          "Herr",
+          "Herrn",
+          "Herren"
+        ],
+        "answer": 1,
+        "option_explanations": [
+          "Falsch: Im Genitiv braucht 'Herr' die Endung -n.",
+          "Richtig: Singular Genitiv/Dativ/Akkusativ von 'der Herr' lautet 'Herrn' (Plural: Herren).",
+          "Falsch: 'Herren' ist der Plural."
+        ]
+      }
+    ]
   },
   {
     "id": "g-b1-14",
@@ -784,8 +2695,57 @@
         "auf ihn",
         "worauf"
       ],
-      "answer": 0
-    }
+      "answer": 0,
+      "option_explanations": [
+        "Richtig: Für Sachen ('den Bus') benutzt man da(r)- + Präposition → 'darauf'.",
+        "Falsch: 'auf ihn' benutzt man normalerweise für Personen, bei Dingen bevorzugt man 'darauf'.",
+        "Falsch: 'worauf' ist ein Fragewort."
+      ]
+    },
+    "exercises": [
+      {
+        "q": "Ergänzen Sie: Ich warte auf den Bus. Ich warte ___ schon zehn Minuten.",
+        "options": [
+          "darauf",
+          "auf ihn",
+          "worauf"
+        ],
+        "answer": 0,
+        "option_explanations": [
+          "Richtig: Für Sachen ('den Bus') benutzt man da(r)- + Präposition → 'darauf'.",
+          "Falsch: 'auf ihn' benutzt man normalerweise für Personen, bei Dingen bevorzugt man 'darauf'.",
+          "Falsch: 'worauf' ist ein Fragewort."
+        ]
+      },
+      {
+        "q": "Ergänzen Sie die Frage: ___ interessierst du dich? – Für Musik.",
+        "options": [
+          "Dafür",
+          "Wofür",
+          "Für was"
+        ],
+        "answer": 1,
+        "option_explanations": [
+          "Falsch: 'Dafür' ist die Antwort, keine Frage.",
+          "Richtig: In Fragen nach Sachen verbindet man wo(r)- + Präposition → 'Wofür?'.",
+          "Falsch: Umgangssprachlich hört man 'Für was?', in der Prüfung ist 'Wofür?' der Standard."
+        ]
+      },
+      {
+        "q": "Wann benutzt man 'da(r)-' NICHT? 'Ich denke an meine Mutter. Ich denke oft ___.'",
+        "options": [
+          "daran",
+          "an sie",
+          "woran"
+        ],
+        "answer": 1,
+        "option_explanations": [
+          "Falsch: 'daran' darf man NICHT für Personen verwenden!",
+          "Richtig: Bei Personen ('meine Mutter') nutzt man Präposition + Personalpronomen: 'an sie'.",
+          "Falsch: 'woran' ist ein Fragewort."
+        ]
+      }
+    ]
   },
   {
     "id": "g-b2-7",
@@ -804,8 +2764,57 @@
         "Die Mieten müssen bald steigen.",
         "Die Mieten können bald steigen."
       ],
-      "answer": 0
-    }
+      "answer": 0,
+      "option_explanations": [
+        "Richtig: Subjektives 'sollen' bedeutet 'man sagt / es wird berichtet, dass...'.",
+        "Falsch: 'müssen' drückt eine hohe Sicherheit/Vermutung aus.",
+        "Falsch: 'können' drückt eine Möglichkeit aus."
+      ]
+    },
+    "exercises": [
+      {
+        "q": "Welcher Satz drückt ein Gerücht / Hörensagen aus?",
+        "options": [
+          "Die Mieten sollen bald steigen.",
+          "Die Mieten müssen bald steigen.",
+          "Die Mieten können bald steigen."
+        ],
+        "answer": 0,
+        "option_explanations": [
+          "Richtig: Subjektives 'sollen' bedeutet 'man sagt / es wird berichtet, dass...'.",
+          "Falsch: 'müssen' drückt eine hohe Sicherheit/Vermutung aus.",
+          "Falsch: 'können' drückt eine Möglichkeit aus."
+        ]
+      },
+      {
+        "q": "Ergänzen Sie (hohe Wahrscheinlichkeit): Er ist nicht im Büro; er ___ schon nach Hause gegangen sein.",
+        "options": [
+          "soll",
+          "dürfte",
+          "will"
+        ],
+        "answer": 1,
+        "option_explanations": [
+          "Falsch: 'soll' gibt ein Gerücht wieder.",
+          "Richtig: 'dürfte' (Konjunktiv II) drückt eine sehr wahrscheinliche Vermutung aus ('probably').",
+          "Falsch: 'will' bedeutet, dass jemand etwas über sich selbst behauptet."
+        ]
+      },
+      {
+        "q": "Was bedeutet: 'Er will das Problem allein gelöst haben'?",
+        "options": [
+          "Er möchte es lösen.",
+          "Er behauptet (zweifelhaft), es allein gelöst zu haben.",
+          "Er musste es lösen."
+        ],
+        "answer": 1,
+        "option_explanations": [
+          "Falsch: Mit Infinitiv Perfekt drückt 'will' keine Absicht aus.",
+          "Richtig: Subjektives 'wollen' bedeutet, jemand behauptet etwas über sich selbst, woran der Sprecher zweifelt.",
+          "Falsch: Pflicht wäre 'musste'."
+        ]
+      }
+    ]
   },
   {
     "id": "g-b2-8",
@@ -824,8 +2833,57 @@
         "Das Fenster ist schon geputzt.",
         "Das Fenster wurde geputzt."
       ],
-      "answer": 1
-    }
+      "answer": 1,
+      "option_explanations": [
+        "Falsch: 'wird geputzt' ist Vorgangspassiv (jemand putzt es gerade).",
+        "Richtig: 'sein + Partizip II' ('ist geputzt') beschreibt das fertige Ergebnis (Zustandspassiv).",
+        "Falsch: 'wurde geputzt' ist Präteritum Vorgangspassiv."
+      ]
+    },
+    "exercises": [
+      {
+        "q": "Welcher Satz beschreibt einen Zustand?",
+        "options": [
+          "Das Fenster wird geputzt.",
+          "Das Fenster ist schon geputzt.",
+          "Das Fenster wurde geputzt."
+        ],
+        "answer": 1,
+        "option_explanations": [
+          "Falsch: 'wird geputzt' ist Vorgangspassiv (jemand putzt es gerade).",
+          "Richtig: 'sein + Partizip II' ('ist geputzt') beschreibt das fertige Ergebnis (Zustandspassiv).",
+          "Falsch: 'wurde geputzt' ist Präteritum Vorgangspassiv."
+        ]
+      },
+      {
+        "q": "Ergänzen Sie das Zustandspassiv: Seit 18 Uhr ___ das Geschäft geschlossen.",
+        "options": [
+          "wird",
+          "ist",
+          "wurde"
+        ],
+        "answer": 1,
+        "option_explanations": [
+          "Falsch: 'wird geschlossen' wäre der Moment des Abschließens.",
+          "Richtig: 'Seit 18 Uhr' beschreibt den Zustand danach → 'ist geschlossen'.",
+          "Falsch: 'wurde' beschreibt den Vorgang in der Vergangenheit."
+        ]
+      },
+      {
+        "q": "Ergänzen Sie: Der Vertrag wurde gestern unterschrieben, also ___ er jetzt gültig.",
+        "options": [
+          "ist",
+          "wird",
+          "worden"
+        ],
+        "answer": 0,
+        "option_explanations": [
+          "Richtig: Ergebnis des Vorgangs → Zustand mit 'ist'.",
+          "Falsch: 'wird gültig' wäre eine Veränderung.",
+          "Falsch: 'worden' gehört zum Perfekt Vorgangspassiv."
+        ]
+      }
+    ]
   },
   {
     "id": "g-b2-9",
@@ -843,8 +2901,57 @@
         "wachsenden",
         "wachsende"
       ],
-      "answer": 1
-    }
+      "answer": 1,
+      "option_explanations": [
+        "Falsch: 'gewachsenen' (Partizip II) wäre abgeschlossen, aber hier wachsen die Kosten aktuell.",
+        "Richtig: Partizip I (wachsend-) für gleichzeitige aktive Vorgänge + -en nach 'Die'.",
+        "Falsch: Nach 'Die' im Plural braucht das Adjektiv/Partizip -en."
+      ]
+    },
+    "exercises": [
+      {
+        "q": "Ergänzen Sie: Die ___ (wachsen) Kosten belasten viele Betriebe.",
+        "options": [
+          "gewachsenen",
+          "wachsenden",
+          "wachsende"
+        ],
+        "answer": 1,
+        "option_explanations": [
+          "Falsch: 'gewachsenen' (Partizip II) wäre abgeschlossen, aber hier wachsen die Kosten aktuell.",
+          "Richtig: Partizip I (wachsend-) für gleichzeitige aktive Vorgänge + -en nach 'Die'.",
+          "Falsch: Nach 'Die' im Plural braucht das Adjektiv/Partizip -en."
+        ]
+      },
+      {
+        "q": "Ergänzen Sie: Der ___ (unterschreiben) Vertrag liegt auf dem Tisch.",
+        "options": [
+          "unterschreibende",
+          "unterschriebene",
+          "unterschrieben"
+        ],
+        "answer": 1,
+        "option_explanations": [
+          "Falsch: Ein Vertrag unterschreibt nicht aktiv sich selbst.",
+          "Richtig: Partizip II ('unterschrieben') als Adjektiv drückt etwas Abgeschlossenes/Passives aus + -e nach 'Der'.",
+          "Falsch: Als Attribut vor dem Nomen braucht das Partizip eine Adjektivendung (-e)."
+        ]
+      },
+      {
+        "q": "Wie wandelt man um? 'Die Studierenden, die laut diskutieren' → 'Die laut ___ Studierenden'",
+        "options": [
+          "diskutierenden",
+          "diskutierten",
+          "diskutierende"
+        ],
+        "answer": 0,
+        "option_explanations": [
+          "Richtig: Aktiver Vorgang → Partizip I ('diskutierend') + Pluralendung -en nach 'Die'.",
+          "Falsch: 'diskutierten' wäre Partizip II (passiv).",
+          "Falsch: Nach 'Die' im Plural steht -en."
+        ]
+      }
+    ]
   },
   {
     "id": "g-b2-10",
@@ -863,8 +2970,57 @@
         "wären",
         "würden"
       ],
-      "answer": 1
-    }
+      "answer": 1,
+      "option_explanations": [
+        "Falsch: 'losfahren' bildet die Vergangenheit mit 'sein'.",
+        "Richtig: Irreale Vergangenheit von 'losfahren' → 'wären ... losgefahren'.",
+        "Falsch: 'würden' bildet kein Plusquamperfekt/Vergangenheit Konjunktiv II."
+      ]
+    },
+    "exercises": [
+      {
+        "q": "Ergänzen Sie: Wenn wir früher losgefahren ___, hätten wir den Zug erreicht.",
+        "options": [
+          "hätten",
+          "wären",
+          "würden"
+        ],
+        "answer": 1,
+        "option_explanations": [
+          "Falsch: 'losfahren' bildet die Vergangenheit mit 'sein'.",
+          "Richtig: Irreale Vergangenheit von 'losfahren' → 'wären ... losgefahren'.",
+          "Falsch: 'würden' bildet kein Plusquamperfekt/Vergangenheit Konjunktiv II."
+        ]
+      },
+      {
+        "q": "Ergänzen Sie: Ohne deine Hilfe ___ ich das nicht geschafft.",
+        "options": [
+          "wäre",
+          "hätte",
+          "würde"
+        ],
+        "answer": 1,
+        "option_explanations": [
+          "Falsch: 'schaffen' nimmt das Hilfsverb 'haben'.",
+          "Richtig: 'hätte ... geschafft' (Konjunktiv II Vergangenheit).",
+          "Falsch: 'würde' steht nur mit Infinitiv in der Gegenwart/Zukunft."
+        ]
+      },
+      {
+        "q": "Wie drückt man Kritik in der Vergangenheit mit Modalverb aus? 'Du ___ mir das früher sagen können!'",
+        "options": [
+          "hättest",
+          "wärst",
+          "konntest"
+        ],
+        "answer": 0,
+        "option_explanations": [
+          "Richtig: Konjunktiv II Vergangenheit mit Modalverb nimmt IMMER 'hätte' + Doppelinfinitiv ('hättest ... sagen können').",
+          "Falsch: Bei Modalverben steht nie 'wäre'.",
+          "Falsch: 'konntest' ist Indikativ, kein Konjunktiv II."
+        ]
+      }
+    ]
   },
   {
     "id": "g-b2-11",
@@ -882,8 +3038,57 @@
         "als",
         "wie"
       ],
-      "answer": 0
-    }
+      "answer": 0,
+      "option_explanations": [
+        "Richtig: Die feste Struktur lautet 'je + Komparativ ..., desto/umso + Komparativ ...'.",
+        "Falsch: 'als' folgt auf einzelne Komparative.",
+        "Falsch: 'wie' drückt Gleichheit aus."
+      ]
+    },
+    "exercises": [
+      {
+        "q": "Ergänzen Sie: Je länger wir warten, ___ schwieriger wird die Lösung.",
+        "options": [
+          "desto",
+          "als",
+          "wie"
+        ],
+        "answer": 0,
+        "option_explanations": [
+          "Richtig: Die feste Struktur lautet 'je + Komparativ ..., desto/umso + Komparativ ...'.",
+          "Falsch: 'als' folgt auf einzelne Komparative.",
+          "Falsch: 'wie' drückt Gleichheit aus."
+        ]
+      },
+      {
+        "q": "Ergänzen Sie: Man spart Energie, ___ man das Licht ausschaltet.",
+        "options": [
+          "je",
+          "indem",
+          "sofern"
+        ],
+        "answer": 1,
+        "option_explanations": [
+          "Falsch: 'je' braucht 'desto'.",
+          "Richtig: 'indem' erklärt die Methode/das Mittel ('by turning off the light').",
+          "Falsch: 'sofern' bedeutet 'vorausgesetzt, dass' (Bedingung)."
+        ]
+      },
+      {
+        "q": "Ergänzen Sie: Das Projekt gelingt, ___ alle Abteilungen kooperieren.",
+        "options": [
+          "indem",
+          "sofern",
+          "desto"
+        ],
+        "answer": 1,
+        "option_explanations": [
+          "Falsch: 'indem' gibt das Mittel an, hier ist aber eine Bedingung gemeint.",
+          "Richtig: 'sofern' (= falls / unter der Bedingung, dass) drückt die Bedingung aus.",
+          "Falsch: 'desto' braucht 'je'."
+        ]
+      }
+    ]
   },
   {
     "id": "g-b2-12",
@@ -901,8 +3106,57 @@
         "des Sommers",
         "den Sommer"
       ],
-      "answer": 1
-    }
+      "answer": 1,
+      "option_explanations": [
+        "Falsch: 'dem' ist Dativ, in B2-Prüfungen verlangt 'während' den Genitiv.",
+        "Richtig: 'während + Genitiv' → 'des Sommers' (-s am Nomen).",
+        "Falsch: 'den' ist Akkusativ."
+      ]
+    },
+    "exercises": [
+      {
+        "q": "Ergänzen Sie: Während ___ (der Sommer) arbeiten viele Studierende.",
+        "options": [
+          "dem Sommer",
+          "des Sommers",
+          "den Sommer"
+        ],
+        "answer": 1,
+        "option_explanations": [
+          "Falsch: 'dem' ist Dativ, in B2-Prüfungen verlangt 'während' den Genitiv.",
+          "Richtig: 'während + Genitiv' → 'des Sommers' (-s am Nomen).",
+          "Falsch: 'den' ist Akkusativ."
+        ]
+      },
+      {
+        "q": "Ergänzen Sie: ___ der hohen Preise kaufen viele Kunden weniger ein.",
+        "options": [
+          "Trotz",
+          "Aufgrund",
+          "Innerhalb"
+        ],
+        "answer": 1,
+        "option_explanations": [
+          "Falsch: 'Trotz' wäre ein Gegensatz (hohe Preise ↔ weniger kaufen ist aber logisch eine Folge!).",
+          "Richtig: 'Aufgrund' (+ Genitiv) nennt den Grund ('due to the high prices').",
+          "Falsch: 'Innerhalb' ist zeitlich oder räumlich."
+        ]
+      },
+      {
+        "q": "Ergänzen Sie: ___ des schlechten Wetters fand das Konzert statt.",
+        "options": [
+          "Wegen",
+          "Trotz",
+          "Statt"
+        ],
+        "answer": 1,
+        "option_explanations": [
+          "Falsch: 'Wegen' wäre unlogisch (schlechtes Wetter → Konzert findet statt).",
+          "Richtig: 'Trotz' (+ Genitiv) drückt den Gegensatz aus.",
+          "Falsch: 'Statt' bedeutet 'anstelle von'."
+        ]
+      }
+    ]
   },
   {
     "id": "g-b2-13",
@@ -920,8 +3174,57 @@
         "vergessen hat",
         "vergisst haben"
       ],
-      "answer": 0
-    }
+      "answer": 0,
+      "option_explanations": [
+        "Richtig: Futur II = 'wird' + Partizip II ('vergessen') + Infinitiv ('haben'/'sein') am Ende.",
+        "Falsch: 'hat' ist konjugiert, im Futur II steht der Infinitiv 'haben'.",
+        "Falsch: Man braucht das Partizip II, nicht Präsens 'vergisst'."
+      ]
+    },
+    "exercises": [
+      {
+        "q": "Ergänzen Sie: Sie antwortet nicht – sie wird ihr Handy zu Hause ___.",
+        "options": [
+          "vergessen haben",
+          "vergessen hat",
+          "vergisst haben"
+        ],
+        "answer": 0,
+        "option_explanations": [
+          "Richtig: Futur II = 'wird' + Partizip II ('vergessen') + Infinitiv ('haben'/'sein') am Ende.",
+          "Falsch: 'hat' ist konjugiert, im Futur II steht der Infinitiv 'haben'.",
+          "Falsch: Man braucht das Partizip II, nicht Präsens 'vergisst'."
+        ]
+      },
+      {
+        "q": "Ergänzen Sie (Bewegungsverb): Er ist noch nicht hier; er ___ den Zug verpasst haben oder später abgefahren sein.",
+        "options": [
+          "wird",
+          "hat",
+          "ist"
+        ],
+        "answer": 0,
+        "option_explanations": [
+          "Richtig: Futur II als Vermutung über die Vergangenheit braucht das Hilfsverb 'werden' ('wird').",
+          "Falsch: 'hat ... abgefahren sein' ist grammatikalisch falsch.",
+          "Falsch: 'ist' passt nicht zu 'verpasst haben'."
+        ]
+      },
+      {
+        "q": "Wann benutzt man Futur II am häufigsten im Deutschen?",
+        "options": [
+          "Für Vermutungen über abgeschlossene Ereignisse in der Vergangenheit.",
+          "Für tägliche Routinen.",
+          "Für höfliche Bitten."
+        ],
+        "answer": 0,
+        "option_explanations": [
+          "Richtig: Im Alltag nutzt man Futur II fast immer für Annahmen über die Vergangenheit ('Er wird es wohl vergessen haben').",
+          "Falsch: Routinen stehen im Präsens.",
+          "Falsch: Höfliche Bitten stehen im Konjunktiv II."
+        ]
+      }
+    ]
   },
   {
     "id": "g-b2-14",
@@ -939,8 +3242,57 @@
         "damit",
         "daran"
       ],
-      "answer": 0
-    }
+      "answer": 0,
+      "option_explanations": [
+        "Richtig: 'sich freuen auf' (Zukunft) → Platzhalter 'darauf' vor dem 'zu'-Infinitiv.",
+        "Falsch: 'damit' gehört zu Verben mit 'mit' (z. B. anfangen mit).",
+        "Falsch: 'daran' gehört zu Verben mit 'an' (z. B. denken an)."
+      ]
+    },
+    "exercises": [
+      {
+        "q": "Ergänzen Sie: Ich freue mich ___, bald wieder von Ihnen zu hören.",
+        "options": [
+          "darauf",
+          "damit",
+          "daran"
+        ],
+        "answer": 0,
+        "option_explanations": [
+          "Richtig: 'sich freuen auf' (Zukunft) → Platzhalter 'darauf' vor dem 'zu'-Infinitiv.",
+          "Falsch: 'damit' gehört zu Verben mit 'mit' (z. B. anfangen mit).",
+          "Falsch: 'daran' gehört zu Verben mit 'an' (z. B. denken an)."
+        ]
+      },
+      {
+        "q": "Ergänzen Sie: Es geht ___, eine nachhaltige Lösung zu finden.",
+        "options": [
+          "darauf",
+          "darum",
+          "dafür"
+        ],
+        "answer": 1,
+        "option_explanations": [
+          "Falsch: 'darauf' passt zu 'achten auf / warten auf'.",
+          "Richtig: Die feste Verbindung lautet 'es geht um' → Platzhalter 'darum'.",
+          "Falsch: 'dafür' passt zu 'sorgen für / danken für'."
+        ]
+      },
+      {
+        "q": "Ergänzen Sie: Wir achten ___, dass alle Daten geschützt sind.",
+        "options": [
+          "darauf",
+          "daran",
+          "darüber"
+        ],
+        "answer": 0,
+        "option_explanations": [
+          "Richtig: 'achten auf' → Platzhalter 'darauf' vor dem 'dass'-Satz.",
+          "Falsch: 'daran' gehört zu 'denken an / teilnehmen an'.",
+          "Falsch: 'darüber' gehört zu 'sprechen über / sich ärgern über'."
+        ]
+      }
+    ]
   },
   {
     "id": "g-b1-15",
@@ -959,8 +3311,57 @@
         "an",
         "über"
       ],
-      "answer": 1
-    }
+      "answer": 1,
+      "option_explanations": [
+        "Falsch: 'warten auf', aber nicht 'denken auf'.",
+        "Richtig: Das feste Verb-Präposition-Paar lautet 'denken an + Akkusativ'.",
+        "Falsch: 'nachdenken über', aber 'denken an'."
+      ]
+    },
+    "exercises": [
+      {
+        "q": "Ergänzen Sie: Denkst du bitte ___ den Termin morgen?",
+        "options": [
+          "auf",
+          "an",
+          "über"
+        ],
+        "answer": 1,
+        "option_explanations": [
+          "Falsch: 'warten auf', aber nicht 'denken auf'.",
+          "Richtig: Das feste Verb-Präposition-Paar lautet 'denken an + Akkusativ'.",
+          "Falsch: 'nachdenken über', aber 'denken an'."
+        ]
+      },
+      {
+        "q": "Ergänzen Sie: Wir freuen uns ___ das Geschenk (Vergangenheit/Gegenwart: schon erhalten).",
+        "options": [
+          "auf",
+          "über",
+          "für"
+        ],
+        "answer": 1,
+        "option_explanations": [
+          "Falsch: 'sich freuen auf' gilt für etwas in der Zukunft.",
+          "Richtig: 'sich freuen über' gilt für etwas Gegenwärtiges oder Vergangenes.",
+          "Falsch: 'sich freuen für' bedeutet, sich für jemand anderen zu freuen."
+        ]
+      },
+      {
+        "q": "Ergänzen Sie: Er träumt ___ einer Weltreise.",
+        "options": [
+          "über",
+          "von",
+          "an"
+        ],
+        "answer": 1,
+        "option_explanations": [
+          "Falsch: Man träumt nicht 'über', sondern 'von'.",
+          "Richtig: 'träumen von + Dativ' → von einer Weltreise.",
+          "Falsch: 'an' gehört zu 'denken an'."
+        ]
+      }
+    ]
   },
   {
     "id": "g-b1-16",
@@ -978,8 +3379,57 @@
         "würde",
         "wollte"
       ],
-      "answer": 1
-    }
+      "answer": 1,
+      "option_explanations": [
+        "Falsch: 'werde' ist Futur I (Realität).",
+        "Richtig: Für Ratschläge nutzt man Konjunktiv II: 'An deiner Stelle würde ich ... lesen'.",
+        "Falsch: 'wollte' ist Vergangenheit."
+      ]
+    },
+    "exercises": [
+      {
+        "q": "Ergänzen Sie: An deiner Stelle ___ ich den Vertrag genau lesen.",
+        "options": [
+          "werde",
+          "würde",
+          "wollte"
+        ],
+        "answer": 1,
+        "option_explanations": [
+          "Falsch: 'werde' ist Futur I (Realität).",
+          "Richtig: Für Ratschläge nutzt man Konjunktiv II: 'An deiner Stelle würde ich ... lesen'.",
+          "Falsch: 'wollte' ist Vergangenheit."
+        ]
+      },
+      {
+        "q": "Ergänzen Sie den Ratschlag: Du ___ vor der Prüfung früh schlafen gehen.",
+        "options": [
+          "solltest",
+          "musstest",
+          "willst"
+        ],
+        "answer": 0,
+        "option_explanations": [
+          "Richtig: 'du solltest' (Konjunktiv II) ist die freundliche Form für Empfehlungen.",
+          "Falsch: 'musstest' ist Vergangenheit.",
+          "Falsch: 'willst' drückt deinen eigenen Willen aus, keinen Rat."
+        ]
+      },
+      {
+        "q": "Ergänzen Sie: Was ___ (machen) du an meiner Stelle?",
+        "options": [
+          "machst",
+          "würdest ... machen",
+          "hast gemacht"
+        ],
+        "answer": 1,
+        "option_explanations": [
+          "Falsch: Hypothetische Fragen brauchen Konjunktiv II.",
+          "Richtig: 'Was würdest du an meiner Stelle machen?'",
+          "Falsch: Perfekt beschreibt eine abgeschlossene Handlung."
+        ]
+      }
+    ]
   },
   {
     "id": "g-b2-15",
@@ -997,8 +3447,57 @@
         "wäre",
         "wird"
       ],
-      "answer": 1
-    }
+      "answer": 1,
+      "option_explanations": [
+        "Falsch: 'als ob' beschreibt einen irrealen Vergleich und verlangt Konjunktiv II.",
+        "Richtig: Konjunktiv II von 'sein' am Ende des 'als ob'-Satzes: 'wäre'.",
+        "Falsch: 'wird' ist Indikativ Futur/Präsens."
+      ]
+    },
+    "exercises": [
+      {
+        "q": "Ergänzen Sie: Sie spricht Deutsch, als ob sie hier aufgewachsen ___.",
+        "options": [
+          "ist",
+          "wäre",
+          "wird"
+        ],
+        "answer": 1,
+        "option_explanations": [
+          "Falsch: 'als ob' beschreibt einen irrealen Vergleich und verlangt Konjunktiv II.",
+          "Richtig: Konjunktiv II von 'sein' am Ende des 'als ob'-Satzes: 'wäre'.",
+          "Falsch: 'wird' ist Indikativ Futur/Präsens."
+        ]
+      },
+      {
+        "q": "Ergänzen Sie: Der Vortrag war ___ spannend, ___ niemand auf die Uhr schaute.",
+        "options": [
+          "so ... dass",
+          "je ... desto",
+          "entweder ... oder"
+        ],
+        "answer": 0,
+        "option_explanations": [
+          "Richtig: Konsekutiv (Folge): 'so + Adjektiv ..., dass ...'.",
+          "Falsch: 'je ... desto' drückt eine proportionale Steigerung aus.",
+          "Falsch: 'entweder ... oder' ist eine Alternative."
+        ]
+      },
+      {
+        "q": "Ergänzen Sie: Er verließ das Treffen, ___ sich jemand verabschiedet hatte.",
+        "options": [
+          "ohne dass",
+          "ohne zu",
+          "damit"
+        ],
+        "answer": 0,
+        "option_explanations": [
+          "Richtig: Bei verschiedenen Subjekten ('Er' vs. 'jemand') nutzt man 'ohne dass' + Nebensatz.",
+          "Falsch: 'ohne ... zu' geht nur bei identischem Subjekt.",
+          "Falsch: 'damit' drückt ein Ziel aus."
+        ]
+      }
+    ]
   },
   {
     "id": "g-b2-16",
@@ -1016,7 +3515,56 @@
         "Das Gerät ist zu bedienen.",
         "Das Gerät wird bedient."
       ],
-      "answer": 0
-    }
+      "answer": 0,
+      "option_explanations": [
+        "Richtig: 'sich lassen + Infinitiv' ersetzt 'können + Passiv' (Möglichkeit).",
+        "Falsch: 'sein + zu + Infinitiv' bedeutet meist 'müssen + Passiv' (Notwendigkeit).",
+        "Falsch: 'wird bedient' ist einfaches Passiv ohne Modalbedeutung."
+      ]
+    },
+    "exercises": [
+      {
+        "q": "Welcher Satz bedeutet 'Das Gerät kann leicht bedient werden'?",
+        "options": [
+          "Das Gerät lässt sich leicht bedienen.",
+          "Das Gerät ist zu bedienen.",
+          "Das Gerät wird bedient."
+        ],
+        "answer": 0,
+        "option_explanations": [
+          "Richtig: 'sich lassen + Infinitiv' ersetzt 'können + Passiv' (Möglichkeit).",
+          "Falsch: 'sein + zu + Infinitiv' bedeutet meist 'müssen + Passiv' (Notwendigkeit).",
+          "Falsch: 'wird bedient' ist einfaches Passiv ohne Modalbedeutung."
+        ]
+      },
+      {
+        "q": "Welcher Satz drückt eine Pflicht aus ('muss bezahlt werden')?",
+        "options": [
+          "Die Rechnung ist bis Freitag zu bezahlen.",
+          "Die Rechnung lässt sich bezahlen.",
+          "Die Rechnung ist bezahlbar."
+        ],
+        "answer": 0,
+        "option_explanations": [
+          "Richtig: 'sein + zu + Infinitiv' drückt oft eine Pflicht/Anweisung aus ('muss bezahlt werden').",
+          "Falsch: 'lässt sich' drückt Möglichkeit aus ('kann').",
+          "Falsch: '-bar' ('bezahlbar') drückt Möglichkeit/Erschwinglichkeit aus."
+        ]
+      },
+      {
+        "q": "Was bedeutet 'Dieser Fehler ist vermeidbar'?",
+        "options": [
+          "Dieser Fehler kann vermieden werden.",
+          "Dieser Fehler muss vermieden werden.",
+          "Dieser Fehler wurde vermieden."
+        ],
+        "answer": 0,
+        "option_explanations": [
+          "Richtig: Adjektive auf '-bar' (vermeidbar, machbar, lösbar) entsprechen 'können + Passiv'.",
+          "Falsch: Pflicht wäre 'ist zu vermeiden'.",
+          "Falsch: Vergangenheit wäre 'wurde vermieden'."
+        ]
+      }
+    ]
   }
 ]

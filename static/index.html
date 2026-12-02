@@ -368,19 +368,40 @@ async function speaking(app) {
   draw();
 }
 
-/* ---------- Grammar: explanation, examples, one check question ---------- */
+/* ---------- Grammar: explanation, examples, multi-exercise practice with per-answer explanations ---------- */
 async function grammar(app) {
   const items = (await data("grammar")).filter(i => i.level === state.level);
   if (!items.length) { app.innerHTML = `<div class="panel">No grammar topics for this level yet.</div>`; return; }
-  app.innerHTML = items.map((g, n) => `
-    <div class="panel">
-      <h3>${esc(g.title)}</h3>
-      <p>${esc(g.explanation)}</p>
-      <ul>${g.examples.map(x => `<li>${esc(x)}</li>`).join("")}</ul>
-      <p><b>Check:</b> ${esc(g.exercise.q)}</p>
-      ${g.exercise.options.map((o, oi) => `<button class="opt" data-q="g-${n}" data-o="${oi}" data-a="${g.exercise.answer}">${esc(o)}</button>`).join("")}
-    </div>`).join("");
+  app.innerHTML = items.map((g, n) => {
+    const exs = g.exercises && g.exercises.length ? g.exercises : [g.exercise];
+    return `
+      <div class="panel">
+        <h3>${esc(g.title)}</h3>
+        <p>${esc(g.explanation)}</p>
+        <ul>${g.examples.map(x => `<li>${esc(x)}</li>`).join("")}</ul>
+        ${exs.map((ex, ei) => `
+          <div style="margin-top:12px">
+            <p><b>Exercise ${ei + 1}/${exs.length}:</b> ${esc(ex.q)}</p>
+            ${ex.options.map((o, oi) => `<button class="opt" data-q="g-${n}-${ei}" data-gi="${n}" data-ei="${ei}" data-o="${oi}" data-a="${ex.answer}">${esc(o)}</button>`).join("")}
+            <div class="small" id="gexp-${n}-${ei}" style="margin-top:6px;display:none"></div>
+          </div>`).join("")}
+      </div>`;
+  }).join("");
   wireQuiz(app);
+  app.querySelectorAll(".opt").forEach(b => b.addEventListener("click", () => {
+    const g = items[+b.dataset.gi];
+    const exs = g.exercises && g.exercises.length ? g.exercises : [g.exercise];
+    const ex = exs[+b.dataset.ei];
+    const box = app.querySelector(`#gexp-${b.dataset.gi}-${b.dataset.ei}`);
+    if (!box || box.style.display === "block") return;
+    const picked = +b.dataset.o;
+    const exps = ex.option_explanations || [];
+    let html = exps[picked] ? `<p class="${picked === ex.answer ? "ok" : "bad"}" style="margin:4px 0">${esc(exps[picked])}</p>` : "";
+    if (picked !== ex.answer && exps[ex.answer]) {
+      html += `<p class="ok" style="margin:4px 0">${esc(exps[ex.answer])}</p>`;
+    }
+    if (html) { box.innerHTML = html; box.style.display = "block"; }
+  }));
 }
 
 /* ---------- Exams info ---------- */

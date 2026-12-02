@@ -1,21 +1,1099 @@
 [
-  {"id":"g-a1-1","level":"A1","title":"Present tense and verb endings","explanation":"Regular verbs take endings based on the subject: ich -e, du -st, er/sie/es -t, wir -en, ihr -t, sie/Sie -en. The stem is what remains after removing -en from the infinitive (machen → mach-).","examples":["Ich mache Frühstück.","Du arbeitest viel.","Sie wohnt in Berlin."],"exercise":{"q":"Ergänzen Sie: Wir ___ (lernen) Deutsch.","options":["lernen","lernt","lernst"],"answer":0}},
-  {"id":"g-a1-2","level":"A1","title":"Articles der, die, das","explanation":"German nouns have a gender: der (masculine), die (feminine), das (neuter). Always learn the article together with the noun. The plural form is die.","examples":["der Mann, die Frau, das Kind","die Kinder (plural)"],"exercise":{"q":"Welcher Artikel passt zu 'Tisch'?","options":["der","die","das"],"answer":0}},
-  {"id":"g-a1-3","level":"A1","title":"Verb in second position","explanation":"In a main clause the conjugated verb is always the second element. The subject can come first, or another element (time, place) can come first, but the verb stays second.","examples":["Ich lerne heute Deutsch.","Heute lerne ich Deutsch.","Jeden Tag trinke ich Kaffee."],"exercise":{"q":"Wähle den richtigen Satz.","options":["Heute ich lerne Deutsch.","Heute lerne ich Deutsch.","Heute Deutsch ich lerne."],"answer":1}},
-  {"id":"g-a1-4","level":"A1","title":"Negation with nicht and kein","explanation":"Use 'kein' with a noun that has no article or with 'ein' nouns to say 'not a / no'. Use 'nicht' for verbs, adjectives and nouns with a definite article.","examples":["Ich habe keinen Hund.","Ich komme nicht.","Das ist nicht der Bus."],"exercise":{"q":"Ich habe ___ Auto. (no car)","options":["kein","nicht","keine"],"answer":0}},
-
-  {"id":"g-a2-1","level":"A2","title":"Perfekt tense","explanation":"Form the past (spoken) with haben or sein plus the past participle. Most verbs use haben. Verbs of movement or change of state (gehen, fahren, werden) and sein/bleiben use sein. Regular participles use ge-...-t, irregular ones often ge-...-en.","examples":["Ich habe Pizza gegessen.","Wir sind nach Hause gegangen.","Er hat gearbeitet."],"exercise":{"q":"Ich ___ gestern ins Kino ___. (gehen)","options":["bin gegangen","habe gegangen","bin gehen"],"answer":0}},
-  {"id":"g-a2-2","level":"A2","title":"Accusative case","explanation":"The accusative marks the direct object (the thing that receives the action). Only the masculine article changes: der → den, ein → einen. Feminine, neuter and plural stay the same.","examples":["Ich kaufe einen Apfel.","Sie sieht den Film.","Wir haben ein Auto."],"exercise":{"q":"Ich sehe ___ Mann. (der)","options":["den","der","dem"],"answer":0}},
-  {"id":"g-a2-3","level":"A2","title":"Modal verbs","explanation":"Modal verbs (können, müssen, wollen, sollen, dürfen, möchten) take the second position in the sentence, and the main verb goes to the end in its infinitive form.","examples":["Ich kann gut schwimmen.","Du musst früh aufstehen.","Wir möchten Kaffee trinken."],"exercise":{"q":"Ich ___ morgen arbeiten. (must)","options":["muss","musst","müssen"],"answer":0}},
-  {"id":"g-a2-4","level":"A2","title":"weil and dass clauses","explanation":"In subordinate clauses the conjugated verb moves to the end. After 'weil' (because) and 'dass' (that), the verb goes last.","examples":["Ich bleibe zu Hause, weil ich krank bin.","Ich glaube, dass er kommt."],"exercise":{"q":"Ich bleibe zu Hause, weil ich ___ (krank sein).","options":["krank bin","bin krank","krank sein"],"answer":0}},
-
-  {"id":"g-b1-1","level":"B1","title":"Subordinate clauses with obwohl and damit","explanation":"'Obwohl' (although) and 'damit' (so that) both send the verb to the end. 'Obwohl' contrasts two facts, 'damit' expresses a purpose.","examples":["Obwohl es regnet, gehe ich spazieren.","Ich spare Geld, damit ich reisen kann."],"exercise":{"q":"Ich lerne jeden Tag, ___ ich die Prüfung bestehe.","options":["damit","obwohl","und"],"answer":0}},
-  {"id":"g-b1-2","level":"B1","title":"Genitive case (basics)","explanation":"The genitive shows possession. der/das → des (+ -s or -es on the noun), die → der. Common after 'wegen' and 'trotz' in formal German.","examples":["Das Auto des Lehrers ist neu.","Wegen des Regens bleiben wir hier.","Trotz der Kälte gehen wir schwimmen."],"exercise":{"q":"Das ist das Haus ___ Freundin. (my friend, feminine)","options":["meiner","meinen","meine"],"answer":0}},
-  {"id":"g-b1-3","level":"B1","title":"Passive present (Vorgangspassiv)","explanation":"Form the passive with werden + past participle. Use it when the action matters more than the doer.","examples":["Das Brot wird jeden Morgen gebacken.","Die Briefe werden heute geschrieben."],"exercise":{"q":"Die Tür ___ geöffnet. (is opened)","options":["wird","ist","wurde"],"answer":0}},
-  {"id":"g-b1-4","level":"B1","title":"Konjunktiv II for wishes and polite requests","explanation":"Use 'würde + infinitive' for most verbs. Use the special forms for haben, sein, können, wissen (hätte, wäre, könnte, wüsste) for polite requests and wishes.","examples":["Ich hätte gern einen Kaffee.","Könnten Sie mir helfen?","Wenn ich Zeit hätte, würde ich reisen."],"exercise":{"q":"Ich ___ gern mehr Urlaub. (have)","options":["hätte","habe","hatte"],"answer":0}},
-
-  {"id":"g-b2-1","level":"B2","title":"Konjunktiv I in reported speech","explanation":"Konjunktiv I is used in formal reported speech (indirect quotes). Build it from the stem plus the ending: er sei, sie habe, sie kommen. Use Konjunktiv II when Konjunktiv I looks identical to the indicative.","examples":["Er sagt, er sei müde.","Sie erklärt, dass sie nicht kommen könne."],"exercise":{"q":"Der Minister sagt, die Reform ___ notwendig. (is)","options":["sei","ist","wäre"],"answer":0}},
-  {"id":"g-b2-2","level":"B2","title":"Relative clauses","explanation":"Relative pronouns agree with the noun in gender and number, but take their case from their role in the relative clause. Common forms: der, die, das, denen, dessen.","examples":["Der Mann, der dort steht, ist mein Chef.","Das Buch, das ich lese, ist spannend.","Die Leute, denen ich helfe, sind sehr dankbar."],"exercise":{"q":"Das ist die Frau, ___ ich gestern begegnet bin. (dative)","options":["der","die","den"],"answer":0}},
-  {"id":"g-b2-3","level":"B2","title":"Passive with modal verbs","explanation":"Combine a modal verb with the passive: modal + past participle + werden. The modal stays in second position, werden stays at the end.","examples":["Das Problem muss gelöst werden.","Die Regeln können geändert werden."],"exercise":{"q":"Der Antrag ___ bis Freitag eingereicht ___. (must be submitted)","options":["muss / werden","wird / müssen","muss / wird"],"answer":0}},
-  {"id":"g-b2-4","level":"B2","title":"Connectors for argumentation","explanation":"Use connectors to structure arguments: einerseits … andererseits (on one hand … on the other), trotzdem (nevertheless), infolgedessen (as a result), zusammenfassend (in summary).","examples":["Einerseits ist das teuer, andererseits spart es Zeit.","Trotzdem entscheide ich mich dafür."],"exercise":{"q":"Es ist teuer, ___ sehr praktisch.","options":["andererseits","trotzdem","damit"],"answer":0}}
+  {
+    "id": "g-a1-1",
+    "level": "A1",
+    "title": "Present tense and verb endings",
+    "explanation": "Regular verbs take endings based on the subject: ich -e, du -st, er/sie/es -t, wir -en, ihr -t, sie/Sie -en. The stem is what remains after removing -en from the infinitive (machen → mach-).",
+    "examples": [
+      "Ich mache Frühstück.",
+      "Du arbeitest viel.",
+      "Sie wohnt in Berlin."
+    ],
+    "exercise": {
+      "q": "Ergänzen Sie: Wir ___ (lernen) Deutsch.",
+      "options": [
+        "lernen",
+        "lernt",
+        "lernst"
+      ],
+      "answer": 0,
+      "option_explanations": [
+        "Richtig: Mit 'wir' endet das Verb immer auf -en (wir lernen).",
+        "Falsch: '-t' passt zu er/sie/es oder ihr (er lernt, ihr lernt).",
+        "Falsch: '-st' passt nur zu 'du' (du lernst)."
+      ]
+    },
+    "exercises": [
+      {
+        "q": "Ergänzen Sie: Wir ___ (lernen) Deutsch.",
+        "options": [
+          "lernen",
+          "lernt",
+          "lernst"
+        ],
+        "answer": 0,
+        "option_explanations": [
+          "Richtig: Mit 'wir' endet das Verb immer auf -en (wir lernen).",
+          "Falsch: '-t' passt zu er/sie/es oder ihr (er lernt, ihr lernt).",
+          "Falsch: '-st' passt nur zu 'du' (du lernst)."
+        ]
+      },
+      {
+        "q": "Ergänzen Sie: ___ (arbeiten) du am Samstag?",
+        "options": [
+          "Arbeite",
+          "Arbeitest",
+          "Arbeitet"
+        ],
+        "answer": 1,
+        "option_explanations": [
+          "Falsch: '-e' gehört zu 'ich' (ich arbeite).",
+          "Richtig: Bei Stämmen auf -t/-d (arbeit-) fügt man bei 'du' ein -e- vor -st ein: du arbeitest.",
+          "Falsch: '-et' gehört zu er/sie/es oder ihr (er arbeitet)."
+        ]
+      },
+      {
+        "q": "Ergänzen Sie: Frau Klein ___ (wohnen) in Hamburg.",
+        "options": [
+          "wohne",
+          "wohnst",
+          "wohnt"
+        ],
+        "answer": 2,
+        "option_explanations": [
+          "Falsch: '-e' passt nur zu 'ich'.",
+          "Falsch: '-st' passt nur zu 'du'.",
+          "Richtig: 'Frau Klein' ist 3. Person Singular (sie), also Endung -t: sie wohnt."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "g-a1-2",
+    "level": "A1",
+    "title": "Articles der, die, das",
+    "explanation": "German nouns have a gender: der (masculine), die (feminine), das (neuter). Always learn the article together with the noun. The plural form is die.",
+    "examples": [
+      "der Mann, die Frau, das Kind",
+      "die Kinder (plural)"
+    ],
+    "exercise": {
+      "q": "Welcher Artikel gehört zu 'Tisch'?",
+      "options": [
+        "der",
+        "die",
+        "das"
+      ],
+      "answer": 0,
+      "option_explanations": [
+        "Richtig: 'Tisch' ist maskulin → der Tisch.",
+        "Falsch: 'die' ist feminin oder Plural.",
+        "Falsch: 'das' ist neutral."
+      ]
+    },
+    "exercises": [
+      {
+        "q": "Welcher Artikel gehört zu 'Tisch'?",
+        "options": [
+          "der",
+          "die",
+          "das"
+        ],
+        "answer": 0,
+        "option_explanations": [
+          "Richtig: 'Tisch' ist maskulin → der Tisch.",
+          "Falsch: 'die' ist feminin oder Plural.",
+          "Falsch: 'das' ist neutral."
+        ]
+      },
+      {
+        "q": "Welcher Artikel gehört zu 'Zeitung'?",
+        "options": [
+          "der",
+          "die",
+          "das"
+        ],
+        "answer": 1,
+        "option_explanations": [
+          "Falsch: Nomen auf '-ung' sind nie maskulin.",
+          "Richtig: Alle Nomen mit der Endung '-ung' (Zeitung, Wohnung, Übung) sind feminin → die Zeitung.",
+          "Falsch: '-ung'-Nomen sind immer feminin, nicht neutral."
+        ]
+      },
+      {
+        "q": "Welcher Artikel gehört im Plural zu 'Bücher'?",
+        "options": [
+          "der",
+          "die",
+          "das"
+        ],
+        "answer": 1,
+        "option_explanations": [
+          "Falsch: Im Nominativ Plural gibt es kein 'der'.",
+          "Richtig: Im Plural haben ALLE Nomen den Artikel 'die' (die Bücher, die Tische, die Lampen).",
+          "Falsch: 'das' ist nur Singular neutral (das Buch → Plural: die Bücher)."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "g-a1-3",
+    "level": "A1",
+    "title": "Verb in second position",
+    "explanation": "In a main clause the conjugated verb is always the second element. The subject can come first, or another element (time, place) can come first, but the verb stays second.",
+    "examples": [
+      "Ich lerne heute Deutsch.",
+      "Heute lerne ich Deutsch.",
+      "Jeden Tag trinke ich Kaffee."
+    ],
+    "exercise": {
+      "q": "Welcher Satz ist richtig?",
+      "options": [
+        "Heute ich gehe einkaufen.",
+        "Heute gehe ich einkaufen.",
+        "Ich heute gehe einkaufen."
+      ],
+      "answer": 1,
+      "option_explanations": [
+        "Falsch: Hier steht das Verb 'gehe' auf Position 3 statt Position 2.",
+        "Richtig: Wenn 'Heute' auf Position 1 steht, muss das konjugierte Verb 'gehe' direkt auf Position 2 folgen (Inversion).",
+        "Falsch: Das Verb 'gehe' steht hier auf Position 3."
+      ]
+    },
+    "exercises": [
+      {
+        "q": "Welcher Satz ist richtig?",
+        "options": [
+          "Heute ich gehe einkaufen.",
+          "Heute gehe ich einkaufen.",
+          "Ich heute gehe einkaufen."
+        ],
+        "answer": 1,
+        "option_explanations": [
+          "Falsch: Hier steht das Verb 'gehe' auf Position 3 statt Position 2.",
+          "Richtig: Wenn 'Heute' auf Position 1 steht, muss das konjugierte Verb 'gehe' direkt auf Position 2 folgen (Inversion).",
+          "Falsch: Das Verb 'gehe' steht hier auf Position 3."
+        ]
+      },
+      {
+        "q": "Ordnen Sie richtig: 'am Montag / wir / Deutsch / lernen'",
+        "options": [
+          "Am Montag lernen wir Deutsch.",
+          "Am Montag wir lernen Deutsch.",
+          "Lernen am Montag wir Deutsch."
+        ],
+        "answer": 0,
+        "option_explanations": [
+          "Richtig: Position 1 = 'Am Montag', Position 2 = Verb 'lernen', Position 3 = Subjekt 'wir'.",
+          "Falsch: Nach 'Am Montag' muss sofort das Verb kommen, nicht das Subjekt.",
+          "Falsch: Verb auf Position 1 bildet eine Ja/Nein-Frage, keinen Aussagesatz."
+        ]
+      },
+      {
+        "q": "Welcher Satz ist richtig?",
+        "options": [
+          "Um acht Uhr fährt der Zug ab.",
+          "Um acht Uhr der Zug fährt ab.",
+          "Der Zug um acht Uhr fährt ab."
+        ],
+        "answer": 0,
+        "option_explanations": [
+          "Richtig: 'Um acht Uhr' (Pos. 1) + konjugiertes Verb 'fährt' (Pos. 2) + Subjekt + Vorsilbe 'ab' am Ende.",
+          "Falsch: Das Verb 'fährt' steht erst auf Position 3.",
+          "Falsch: Auch hier steht 'fährt' auf Position 3 statt Position 2."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "g-a1-4",
+    "level": "A1",
+    "title": "Negation with nicht and kein",
+    "explanation": "Use 'kein' with a noun that has no article or with 'ein' nouns to say 'not a / no'. Use 'nicht' for verbs, adjectives and nouns with a definite article.",
+    "examples": [
+      "Ich habe keinen Hund.",
+      "Ich komme nicht.",
+      "Das ist nicht der Bus."
+    ],
+    "exercise": {
+      "q": "Ergänzen Sie: Ich habe ___ Zeit.",
+      "options": [
+        "nicht",
+        "keine",
+        "kein"
+      ],
+      "answer": 1,
+      "option_explanations": [
+        "Falsch: Nomen ohne bestimmten Artikel verneint man mit 'kein-', nicht mit 'nicht'.",
+        "Richtig: 'die Zeit' ist feminin, also braucht man 'keine Zeit'.",
+        "Falsch: 'kein' passt nur zu maskulinen (der) oder neutralen (das) Nomen im Nominativ."
+      ]
+    },
+    "exercises": [
+      {
+        "q": "Ergänzen Sie: Ich habe ___ Zeit.",
+        "options": [
+          "nicht",
+          "keine",
+          "kein"
+        ],
+        "answer": 1,
+        "option_explanations": [
+          "Falsch: Nomen ohne bestimmten Artikel verneint man mit 'kein-', nicht mit 'nicht'.",
+          "Richtig: 'die Zeit' ist feminin, also braucht man 'keine Zeit'.",
+          "Falsch: 'kein' passt nur zu maskulinen (der) oder neutralen (das) Nomen im Nominativ."
+        ]
+      },
+      {
+        "q": "Ergänzen Sie: Er kommt heute ___.",
+        "options": [
+          "kein",
+          "keine",
+          "nicht"
+        ],
+        "answer": 2,
+        "option_explanations": [
+          "Falsch: 'kein' verneint nur Nomen.",
+          "Falsch: 'keine' verneint nur Nomen.",
+          "Richtig: Hier wird das Verb/der ganze Satz verneint → 'nicht' steht am Satzende."
+        ]
+      },
+      {
+        "q": "Ergänzen Sie: Das ist ___ Kaffee, sondern Tee (der Kaffee).",
+        "options": [
+          "nicht",
+          "kein",
+          "keinen"
+        ],
+        "answer": 1,
+        "option_explanations": [
+          "Falsch: Bei unbestimmten Nomen nach 'sein' benutzt man 'kein-'.",
+          "Richtig: Nach 'Das ist...' steht der Nominativ; 'der Kaffee' ist maskulin → 'kein Kaffee'.",
+          "Falsch: 'keinen' ist Akkusativ, aber nach 'sein' steht immer der Nominativ."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "g-a2-1",
+    "level": "A2",
+    "title": "Perfekt tense",
+    "explanation": "Form the past (spoken) with haben or sein plus the past participle. Most verbs use haben. Verbs of movement or change of state (gehen, fahren, werden) and sein/bleiben use sein. Regular participles use ge-...-t, irregular ones often ge-...-en.",
+    "examples": [
+      "Ich habe Pizza gegessen.",
+      "Wir sind nach Hause gegangen.",
+      "Er hat gearbeitet."
+    ],
+    "exercise": {
+      "q": "Ergänzen Sie: Gestern ___ ich Pizza gegessen.",
+      "options": [
+        "bin",
+        "habe",
+        "hatte"
+      ],
+      "answer": 1,
+      "option_explanations": [
+        "Falsch: 'essen' drückt keine Ortsbewegung aus, deshalb nimmt es nicht 'sein'.",
+        "Richtig: Perfekt von 'essen' bildet man mit 'haben' + Partizip II ('gegessen').",
+        "Falsch: 'hatte' wäre Plusquamperfekt (Vorvergangenheit), hier reicht normales Perfekt."
+      ]
+    },
+    "exercises": [
+      {
+        "q": "Ergänzen Sie: Gestern ___ ich Pizza gegessen.",
+        "options": [
+          "bin",
+          "habe",
+          "hatte"
+        ],
+        "answer": 1,
+        "option_explanations": [
+          "Falsch: 'essen' drückt keine Ortsbewegung aus, deshalb nimmt es nicht 'sein'.",
+          "Richtig: Perfekt von 'essen' bildet man mit 'haben' + Partizip II ('gegessen').",
+          "Falsch: 'hatte' wäre Plusquamperfekt (Vorvergangenheit), hier reicht normales Perfekt."
+        ]
+      },
+      {
+        "q": "Ergänzen Sie: Am Sonntag ___ wir nach Köln gefahren.",
+        "options": [
+          "haben",
+          "sind",
+          "waren"
+        ],
+        "answer": 1,
+        "option_explanations": [
+          "Falsch: Verben der Bewegung von A nach B (fahren, gehen, fliegen) bilden das Perfekt mit 'sein'.",
+          "Richtig: 'wir sind ... gefahren' ist das korrekte Perfekt für Bewegung.",
+          "Falsch: 'waren ... gefahren' wäre Plusquamperfekt."
+        ]
+      },
+      {
+        "q": "Wie heißt das Partizip II von 'kaufen'?",
+        "options": [
+          "gekauft",
+          "gekaufen",
+          "kauft"
+        ],
+        "answer": 0,
+        "option_explanations": [
+          "Richtig: Regelmäßige Verben bilden das Partizip II mit ge- + Stamm + -t: gekauft.",
+          "Falsch: '-en' ist die Endung starker (unregelmäßiger) Verben, 'kaufen' ist regelmäßig.",
+          "Falsch: Bei einfachen Verben ohne untrennbare Vorsilbe fehlt hier 'ge-'."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "g-a2-2",
+    "level": "A2",
+    "title": "Accusative case",
+    "explanation": "The accusative marks the direct object (the thing that receives the action). Only the masculine article changes: der → den, ein → einen. Feminine, neuter and plural stay the same.",
+    "examples": [
+      "Ich kaufe einen Apfel.",
+      "Sie sieht den Film.",
+      "Wir haben ein Auto."
+    ],
+    "exercise": {
+      "q": "Ergänzen Sie: Ich kaufe ___ Apfel (der Apfel).",
+      "options": [
+        "der",
+        "den",
+        "dem"
+      ],
+      "answer": 1,
+      "option_explanations": [
+        "Falsch: 'der' ist Nominativ, aber 'kaufen' braucht ein Akkusativobjekt.",
+        "Richtig: Im Akkusativ wird maskulin 'der' zu 'den' (Ich kaufe den Apfel).",
+        "Falsch: 'dem' ist Dativ, nicht Akkusativ."
+      ]
+    },
+    "exercises": [
+      {
+        "q": "Ergänzen Sie: Ich kaufe ___ Apfel (der Apfel).",
+        "options": [
+          "der",
+          "den",
+          "dem"
+        ],
+        "answer": 1,
+        "option_explanations": [
+          "Falsch: 'der' ist Nominativ, aber 'kaufen' braucht ein Akkusativobjekt.",
+          "Richtig: Im Akkusativ wird maskulin 'der' zu 'den' (Ich kaufe den Apfel).",
+          "Falsch: 'dem' ist Dativ, nicht Akkusativ."
+        ]
+      },
+      {
+        "q": "Ergänzen Sie: Sie sucht ___ neuen Schlüssel (ein).",
+        "options": [
+          "ein",
+          "eine",
+          "einen"
+        ],
+        "answer": 2,
+        "option_explanations": [
+          "Falsch: 'ein' ist maskulin Nominativ.",
+          "Falsch: 'eine' ist feminin, aber 'der Schlüssel' ist maskulin.",
+          "Richtig: 'suchen' verlangt den Akkusativ; maskulin unbestimmt im Akkusativ ist 'einen'."
+        ]
+      },
+      {
+        "q": "Ergänzen Sie: Wir besuchen ___ Oma (die Oma).",
+        "options": [
+          "die",
+          "der",
+          "den"
+        ],
+        "answer": 0,
+        "option_explanations": [
+          "Richtig: Feminine Nomen (die) ändern sich im Akkusativ nicht → die Oma.",
+          "Falsch: 'der' bei femininen Nomen ist Dativ oder Genitiv.",
+          "Falsch: 'den' ist nur maskulin Akkusativ (oder Dativ Plural)."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "g-a2-3",
+    "level": "A2",
+    "title": "Modal verbs",
+    "explanation": "Modal verbs (können, müssen, wollen, sollen, dürfen, möchten) take the second position in the sentence, and the main verb goes to the end in its infinitive form.",
+    "examples": [
+      "Ich kann gut schwimmen.",
+      "Du musst früh aufstehen.",
+      "Wir möchten Kaffee trinken."
+    ],
+    "exercise": {
+      "q": "Ergänzen Sie: Wir ___ heute früh aufstehen (müssen).",
+      "options": [
+        "muss",
+        "müsst",
+        "müssen"
+      ],
+      "answer": 2,
+      "option_explanations": [
+        "Falsch: 'muss' gehört zu ich/er/sie/es.",
+        "Falsch: 'müsst' gehört zu 'ihr'.",
+        "Richtig: Mit 'wir' bleibt die Pluralform 'müssen' (und 'aufstehen' steht im Infinitiv am Ende)."
+      ]
+    },
+    "exercises": [
+      {
+        "q": "Ergänzen Sie: Wir ___ heute früh aufstehen (müssen).",
+        "options": [
+          "muss",
+          "müsst",
+          "müssen"
+        ],
+        "answer": 2,
+        "option_explanations": [
+          "Falsch: 'muss' gehört zu ich/er/sie/es.",
+          "Falsch: 'müsst' gehört zu 'ihr'.",
+          "Richtig: Mit 'wir' bleibt die Pluralform 'müssen' (und 'aufstehen' steht im Infinitiv am Ende)."
+        ]
+      },
+      {
+        "q": "Welche Bedeutung passt? Hier ist Parkverbot. Man ___ hier nicht parken.",
+        "options": [
+          "darf",
+          "muss",
+          "will"
+        ],
+        "answer": 0,
+        "option_explanations": [
+          "Richtig: 'nicht dürfen' drückt ein Verbot aus (Es ist verboten).",
+          "Falsch: 'nicht müssen' bedeutet 'es ist nicht nötig', nicht 'es ist verboten'!",
+          "Falsch: 'wollen' drückt einen Wunsch aus, keine Regel."
+        ]
+      },
+      {
+        "q": "Welcher Satz hat die richtige Wortstellung?",
+        "options": [
+          "Ich kann sehr gut schwimmen.",
+          "Ich kann schwimmen sehr gut.",
+          "Kann ich sehr gut schwimmen."
+        ],
+        "answer": 0,
+        "option_explanations": [
+          "Richtig: Modalverb 'kann' auf Pos. 2, Infinitiv 'schwimmen' ganz am Satzende (Satzklammer).",
+          "Falsch: Der Infinitiv muss am Ende stehen, nicht vor 'sehr gut'.",
+          "Falsch: Mit Verb auf Pos. 1 wäre das eine Frage, kein Aussagesatz."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "g-a2-4",
+    "level": "A2",
+    "title": "weil and dass clauses",
+    "explanation": "In subordinate clauses the conjugated verb moves to the end. After 'weil' (because) and 'dass' (that), the verb goes last.",
+    "examples": [
+      "Ich bleibe zu Hause, weil ich krank bin.",
+      "Ich glaube, dass er kommt."
+    ],
+    "exercise": {
+      "q": "Welcher Satz ist richtig?",
+      "options": [
+        "Ich bleibe zu Hause, weil ich bin krank.",
+        "Ich bleibe zu Hause, weil ich krank bin.",
+        "Ich bleibe zu Hause, weil krank ich bin."
+      ],
+      "answer": 1,
+      "option_explanations": [
+        "Falsch: 'weil' leitet einen Nebensatz ein – das Verb 'bin' darf nicht auf Pos. 2 bleiben.",
+        "Richtig: Im 'weil'-Nebensatz steht das konjugierte Verb 'bin' ganz am Ende.",
+        "Falsch: Das Subjekt 'ich' steht im Nebensatz direkt nach 'weil'."
+      ]
+    },
+    "exercises": [
+      {
+        "q": "Welcher Satz ist richtig?",
+        "options": [
+          "Ich bleibe zu Hause, weil ich bin krank.",
+          "Ich bleibe zu Hause, weil ich krank bin.",
+          "Ich bleibe zu Hause, weil krank ich bin."
+        ],
+        "answer": 1,
+        "option_explanations": [
+          "Falsch: 'weil' leitet einen Nebensatz ein – das Verb 'bin' darf nicht auf Pos. 2 bleiben.",
+          "Richtig: Im 'weil'-Nebensatz steht das konjugierte Verb 'bin' ganz am Ende.",
+          "Falsch: Das Subjekt 'ich' steht im Nebensatz direkt nach 'weil'."
+        ]
+      },
+      {
+        "q": "Ergänzen Sie: Ich hoffe, ___ du bald gesund wirst.",
+        "options": [
+          "weil",
+          "dass",
+          "denn"
+        ],
+        "answer": 1,
+        "option_explanations": [
+          "Falsch: 'weil' gibt einen Grund an, keinen Wunsch/Inhalt nach 'hoffen'.",
+          "Richtig: Nach Verben wie 'hoffen, glauben, wissen, denken' steht ein 'dass'-Satz mit Verb am Ende.",
+          "Falsch: 'denn' bedeutet 'because' und lässt das Verb auf Pos. 2."
+        ]
+      },
+      {
+        "q": "Welcher Satz mit Nebensatz am Anfang ist richtig?",
+        "options": [
+          "Weil es regnet, ich nehme den Bus.",
+          "Weil es regnet, nehme ich den Bus.",
+          "Weil regnet es, nehme ich den Bus."
+        ],
+        "answer": 1,
+        "option_explanations": [
+          "Falsch: Der Nebensatz zählt als Position 1, danach muss sofort das Verb des Hauptsatzes folgen.",
+          "Richtig: Nebensatz (Pos. 1) → Verb 'nehme' (Pos. 2) → Subjekt 'ich' (Verb-an-Verb-Regel!).",
+          "Falsch: Im 'weil'-Satz steht 'regnet' am Ende, nicht nach 'weil'."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "g-b1-1",
+    "level": "B1",
+    "title": "Subordinate clauses with obwohl and damit",
+    "explanation": "'Obwohl' (although) and 'damit' (so that) both send the verb to the end. 'Obwohl' contrasts two facts, 'damit' expresses a purpose.",
+    "examples": [
+      "Obwohl es regnet, gehe ich spazieren.",
+      "Ich spare Geld, damit ich reisen kann."
+    ],
+    "exercise": {
+      "q": "Ergänzen Sie: Ich lerne jeden Tag, ___ ich die Prüfung bestehe.",
+      "options": [
+        "obwohl",
+        "damit",
+        "weil"
+      ],
+      "answer": 1,
+      "option_explanations": [
+        "Falsch: 'obwohl' drückt einen Gegensatz aus ('although').",
+        "Richtig: 'damit' drückt ein Ziel/einen Zweck aus ('so that').",
+        "Falsch: 'weil' nennt einen Grund ('because'), hier geht es aber um das Ziel."
+      ]
+    },
+    "exercises": [
+      {
+        "q": "Ergänzen Sie: Ich lerne jeden Tag, ___ ich die Prüfung bestehe.",
+        "options": [
+          "obwohl",
+          "damit",
+          "weil"
+        ],
+        "answer": 1,
+        "option_explanations": [
+          "Falsch: 'obwohl' drückt einen Gegensatz aus ('although').",
+          "Richtig: 'damit' drückt ein Ziel/einen Zweck aus ('so that').",
+          "Falsch: 'weil' nennt einen Grund ('because'), hier geht es aber um das Ziel."
+        ]
+      },
+      {
+        "q": "Ergänzen Sie: ___ er wenig Zeit hatte, half er mir beim Umzug.",
+        "options": [
+          "Obwohl",
+          "Damit",
+          "Deshalb"
+        ],
+        "answer": 0,
+        "option_explanations": [
+          "Richtig: 'Obwohl' drückt einen Gegensatz aus (wenig Zeit ↔ trotzdem geholfen) und schickt 'hatte' ans Ende.",
+          "Falsch: 'Damit' drückt ein Ziel aus, das passt logisch nicht.",
+          "Falsch: 'Deshalb' ist eine Folge und steht im Hauptsatz (Pos. 1 + Verb)."
+        ]
+      },
+      {
+        "q": "Wann benutzt man 'damit' statt 'um … zu'?",
+        "options": [
+          "Wenn beide Sätze verschiedene Subjekte haben.",
+          "Wenn beide Sätze dasselbe Subjekt haben.",
+          "Nur in der Vergangenheit."
+        ],
+        "answer": 0,
+        "option_explanations": [
+          "Richtig: Bei zwei verschiedenen Subjekten ('Ich lerne, damit meine Kinder stolz sind') braucht man 'damit'.",
+          "Falsch: Bei gleichem Subjekt bevorzugt man 'um … zu'.",
+          "Falsch: 'damit' funktioniert in jeder Zeitform."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "g-b1-2",
+    "level": "B1",
+    "title": "Genitive case (basics)",
+    "explanation": "The genitive shows possession. der/das → des (+ -s or -es on the noun), die → der. Common after 'wegen' and 'trotz' in formal German.",
+    "examples": [
+      "Das Auto des Lehrers ist neu.",
+      "Wegen des Regens bleiben wir hier.",
+      "Trotz der Kälte gehen wir schwimmen."
+    ],
+    "exercise": {
+      "q": "Ergänzen Sie: Die Farbe ___ Autos gefällt mir (das Auto).",
+      "options": [
+        "des",
+        "dem",
+        "das"
+      ],
+      "answer": 0,
+      "option_explanations": [
+        "Richtig: Im Genitiv werden 'der/das' zu 'des', und das Nomen bekommt -s/-es (des Autos).",
+        "Falsch: 'dem' ist Dativ.",
+        "Falsch: 'das' ist Nominativ oder Akkusativ."
+      ]
+    },
+    "exercises": [
+      {
+        "q": "Ergänzen Sie: Die Farbe ___ Autos gefällt mir (das Auto).",
+        "options": [
+          "des",
+          "dem",
+          "das"
+        ],
+        "answer": 0,
+        "option_explanations": [
+          "Richtig: Im Genitiv werden 'der/das' zu 'des', und das Nomen bekommt -s/-es (des Autos).",
+          "Falsch: 'dem' ist Dativ.",
+          "Falsch: 'das' ist Nominativ oder Akkusativ."
+        ]
+      },
+      {
+        "q": "Ergänzen Sie: Die Tasche ___ Lehrerin liegt auf dem Tisch (die Lehrerin).",
+        "options": [
+          "die",
+          "der",
+          "des"
+        ],
+        "answer": 1,
+        "option_explanations": [
+          "Falsch: 'die' ist Nominativ/Akkusativ.",
+          "Richtig: Feminine Nomen (die) bekommen im Genitiv den Artikel 'der' (ohne -s am Nomen).",
+          "Falsch: 'des' gehört nur zu maskulin und neutral."
+        ]
+      },
+      {
+        "q": "Ergänzen Sie: Wegen ___ schlechten Wetters bleiben wir hier (das Wetter).",
+        "options": [
+          "dem",
+          "das",
+          "des"
+        ],
+        "answer": 2,
+        "option_explanations": [
+          "Falsch: In der Standardsprache verlangt 'wegen' den Genitiv (in der Prüfung immer Genitiv wählen!).",
+          "Falsch: 'das' ist Nominativ/Akkusativ.",
+          "Richtig: 'wegen + Genitiv' → wegen des schlechten Wetters."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "g-b1-3",
+    "level": "B1",
+    "title": "Passive present (Vorgangspassiv)",
+    "explanation": "Form the passive with werden + past participle. Use it when the action matters more than the doer.",
+    "examples": [
+      "Das Brot wird jeden Morgen gebacken.",
+      "Die Briefe werden heute geschrieben."
+    ],
+    "exercise": {
+      "q": "Ergänzen Sie: Der Brief ___ heute verschickt.",
+      "options": [
+        "wird",
+        "werden",
+        "wurden"
+      ],
+      "answer": 0,
+      "option_explanations": [
+        "Richtig: Präsens Passiv im Singular: 'Der Brief' (3. Person Sg.) + 'wird' + Partizip II ('verschickt').",
+        "Falsch: 'werden' passt nur zum Plural (die Briefe werden).",
+        "Falsch: 'wurden' ist Plural Präteritum."
+      ]
+    },
+    "exercises": [
+      {
+        "q": "Ergänzen Sie: Der Brief ___ heute verschickt.",
+        "options": [
+          "wird",
+          "werden",
+          "wurden"
+        ],
+        "answer": 0,
+        "option_explanations": [
+          "Richtig: Präsens Passiv im Singular: 'Der Brief' (3. Person Sg.) + 'wird' + Partizip II ('verschickt').",
+          "Falsch: 'werden' passt nur zum Plural (die Briefe werden).",
+          "Falsch: 'wurden' ist Plural Präteritum."
+        ]
+      },
+      {
+        "q": "Wie lautet der Satz im Präteritum Passiv? 'Das Haus ___ 1990 gebaut.'",
+        "options": [
+          "wird",
+          "wurde",
+          "ist"
+        ],
+        "answer": 1,
+        "option_explanations": [
+          "Falsch: 'wird' ist Präsens (heute).",
+          "Richtig: Für Vorgänge in der Vergangenheit (1990) verwendet man Präteritum Passiv: 'wurde ... gebaut'.",
+          "Falsch: 'ist ... gebaut' wäre Zustandspassiv in der Gegenwart."
+        ]
+      },
+      {
+        "q": "Welche Präposition nennt im Passiv die handelnde Person? 'Der Text wird ___ der Lehrerin korrigiert.'",
+        "options": [
+          "von",
+          "durch",
+          "mit"
+        ],
+        "answer": 0,
+        "option_explanations": [
+          "Richtig: Personen und Institutionen stehen im Passiv immer mit 'von' (+ Dativ).",
+          "Falsch: 'durch' benutzt man für Mittel, Ursachen oder Vermittler (durch einen Sturm).",
+          "Falsch: 'mit' bezeichnet ein Werkzeug (mit einem Stift)."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "g-b1-4",
+    "level": "B1",
+    "title": "Konjunktiv II for wishes and polite requests",
+    "explanation": "Use 'würde + infinitive' for most verbs. Use the special forms for haben, sein, können, wissen (hätte, wäre, könnte, wüsste) for polite requests and wishes.",
+    "examples": [
+      "Ich hätte gern einen Kaffee.",
+      "Könnten Sie mir helfen?",
+      "Wenn ich Zeit hätte, würde ich reisen."
+    ],
+    "exercise": {
+      "q": "Ergänzen Sie: Ich ___ gern mehr Freizeit.",
+      "options": [
+        "habe",
+        "hätte",
+        "hatte"
+      ],
+      "answer": 1,
+      "option_explanations": [
+        "Falsch: 'habe' beschreibt die Realität (Indikativ).",
+        "Richtig: 'hätte' ist Konjunktiv II von 'haben' und drückt einen Wunsch aus.",
+        "Falsch: 'hatte' ist Präteritum (Vergangenheit), kein Wunsch."
+      ]
+    },
+    "exercises": [
+      {
+        "q": "Ergänzen Sie: Ich ___ gern mehr Freizeit.",
+        "options": [
+          "habe",
+          "hätte",
+          "hatte"
+        ],
+        "answer": 1,
+        "option_explanations": [
+          "Falsch: 'habe' beschreibt die Realität (Indikativ).",
+          "Richtig: 'hätte' ist Konjunktiv II von 'haben' und drückt einen Wunsch aus.",
+          "Falsch: 'hatte' ist Präteritum (Vergangenheit), kein Wunsch."
+        ]
+      },
+      {
+        "q": "Ergänzen Sie: Wenn ich reich ___, würde ich eine Weltreise machen.",
+        "options": [
+          "bin",
+          "war",
+          "wäre"
+        ],
+        "answer": 2,
+        "option_explanations": [
+          "Falsch: Im irrealen Bedingungssatz braucht man Konjunktiv II, nicht Indikativ.",
+          "Falsch: 'war' drückt reale Vergangenheit aus.",
+          "Richtig: 'wäre' ist der Konjunktiv II von 'sein' für irreale Bedingungen."
+        ]
+      },
+      {
+        "q": "Welche Bitte ist im B1-Gespräch am höflichsten?",
+        "options": [
+          "Geben Sie mir das Buch!",
+          "Könnten Sie mir bitte das Buch geben?",
+          "Sie müssen mir das Buch geben."
+        ],
+        "answer": 1,
+        "option_explanations": [
+          "Falsch: Der Imperativ klingt ohne Kontext zu direkt/streng.",
+          "Richtig: Konjunktiv II ('Könnten Sie bitte...?') ist die höfliche Standardform.",
+          "Falsch: 'Sie müssen...' klingt unhöflich und fordernd."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "g-b2-1",
+    "level": "B2",
+    "title": "Konjunktiv I in reported speech",
+    "explanation": "Konjunktiv I is used in formal reported speech (indirect quotes). Build it from the stem plus the ending: er sei, sie habe, sie kommen. Use Konjunktiv II when Konjunktiv I looks identical to the indicative.",
+    "examples": [
+      "Er sagt, er sei müde.",
+      "Sie erklärt, dass sie nicht kommen könne."
+    ],
+    "exercise": {
+      "q": "Wählen Sie die korrekte indirekte Rede (Konjunktiv I): Er sagt, er ___ keine Zeit.",
+      "options": [
+        "hat",
+        "habe",
+        "hatte"
+      ],
+      "answer": 1,
+      "option_explanations": [
+        "Falsch: 'hat' ist Indikativ (direkte Aussage, nicht formelle indirekte Rede).",
+        "Richtig: Konjunktiv I von 'haben' (3. Person Sg.) lautet 'habe' (Stamm hab- + -e).",
+        "Falsch: 'hatte' ist Indikativ Präteritum."
+      ]
+    },
+    "exercises": [
+      {
+        "q": "Wählen Sie die korrekte indirekte Rede (Konjunktiv I): Er sagt, er ___ keine Zeit.",
+        "options": [
+          "hat",
+          "habe",
+          "hatte"
+        ],
+        "answer": 1,
+        "option_explanations": [
+          "Falsch: 'hat' ist Indikativ (direkte Aussage, nicht formelle indirekte Rede).",
+          "Richtig: Konjunktiv I von 'haben' (3. Person Sg.) lautet 'habe' (Stamm hab- + -e).",
+          "Falsch: 'hatte' ist Indikativ Präteritum."
+        ]
+      },
+      {
+        "q": "Ergänzen Sie im Konjunktiv I: Die Ministerin betonte, das Gesetz ___ notwendig.",
+        "options": [
+          "ist",
+          "sei",
+          "wäre"
+        ],
+        "answer": 1,
+        "option_explanations": [
+          "Falsch: 'ist' ist Indikativ.",
+          "Richtig: Konjunktiv I von 'sein' (3. Person Sg.) ist 'sei'.",
+          "Falsch: 'wäre' (Konjunktiv II) nutzt man nur als Ersatz, wenn Konjunktiv I und Indikativ gleich wären."
+        ]
+      },
+      {
+        "q": "Wann weicht man in der indirekten Rede auf Konjunktiv II aus? 'Sie sagten, sie ___ später.' (kommen)",
+        "options": [
+          "kommen",
+          "kämen",
+          "kamen"
+        ],
+        "answer": 1,
+        "option_explanations": [
+          "Falsch: 'sie kommen' ist im Konjunktiv I identisch mit dem Indikativ – deshalb weicht man aus.",
+          "Richtig: Wenn Konjunktiv I = Indikativ (3. Person Pl.), nutzt man Konjunktiv II ('kämen') oder 'würden kommen'.",
+          "Falsch: 'kamen' ist Indikativ Präteritum."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "g-b2-2",
+    "level": "B2",
+    "title": "Relative clauses",
+    "explanation": "Relative pronouns agree with the noun in gender and number, but take their case from their role in the relative clause. Common forms: der, die, das, denen, dessen.",
+    "examples": [
+      "Der Mann, der dort steht, ist mein Chef.",
+      "Das Buch, das ich lese, ist spannend.",
+      "Die Leute, denen ich helfe, sind sehr dankbar."
+    ],
+    "exercise": {
+      "q": "Ergänzen Sie: Der Kollege, ___ ich geholfen habe, dankt mir (der Kollege).",
+      "options": [
+        "den",
+        "dem",
+        "dessen"
+      ],
+      "answer": 1,
+      "option_explanations": [
+        "Falsch: 'helfen' verlangt den Dativ, nicht den Akkusativ ('den').",
+        "Richtig: Bezugswort 'der Kollege' (maskulin) + Verb 'helfen' (Dativ) → Relativpronomen 'dem'.",
+        "Falsch: 'dessen' wäre Genitiv (Besitz)."
+      ]
+    },
+    "exercises": [
+      {
+        "q": "Ergänzen Sie: Der Kollege, ___ ich geholfen habe, dankt mir (der Kollege).",
+        "options": [
+          "den",
+          "dem",
+          "dessen"
+        ],
+        "answer": 1,
+        "option_explanations": [
+          "Falsch: 'helfen' verlangt den Dativ, nicht den Akkusativ ('den').",
+          "Richtig: Bezugswort 'der Kollege' (maskulin) + Verb 'helfen' (Dativ) → Relativpronomen 'dem'.",
+          "Falsch: 'dessen' wäre Genitiv (Besitz)."
+        ]
+      },
+      {
+        "q": "Ergänzen Sie: Die Stadt, in ___ ich geboren wurde, liegt im Süden (die Stadt).",
+        "options": [
+          "die",
+          "der",
+          "denen"
+        ],
+        "answer": 1,
+        "option_explanations": [
+          "Falsch: 'Wo?' (geboren werden = Ort) verlangt nach 'in' den Dativ.",
+          "Richtig: Feminin Dativ ('in + der Stadt') → Relativpronomen 'der'.",
+          "Falsch: 'denen' ist Dativ Plural."
+        ]
+      },
+      {
+        "q": "Ergänzen Sie: Das Unternehmen, ___ Produkte weltweit verkauft werden, expandiert.",
+        "options": [
+          "dessen",
+          "deren",
+          "dem"
+        ],
+        "answer": 0,
+        "option_explanations": [
+          "Richtig: Genitiv-Relativpronomen für neutral ('das Unternehmen') und maskulin lautet 'dessen'.",
+          "Falsch: 'deren' benutzt man nur für feminin Singular und für den Plural.",
+          "Falsch: 'dem' ist Dativ, zeigt aber keinen Besitz an."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "g-b2-3",
+    "level": "B2",
+    "title": "Passive with modal verbs",
+    "explanation": "Combine a modal verb with the passive: modal + past participle + werden. The modal stays in second position, werden stays at the end.",
+    "examples": [
+      "Das Problem muss gelöst werden.",
+      "Die Regeln können geändert werden."
+    ],
+    "exercise": {
+      "q": "Ergänzen Sie: Die Regeln ___ beachtet werden.",
+      "options": [
+        "muss",
+        "müssen",
+        "müsste"
+      ],
+      "answer": 1,
+      "option_explanations": [
+        "Falsch: 'Die Regeln' ist Plural, 'muss' ist Singular.",
+        "Richtig: Subjekt 'Die Regeln' (Plural) → 'müssen' + Partizip II ('beachtet') + 'werden'.",
+        "Falsch: 'müsste' ist Singular Konjunktiv II."
+      ]
+    },
+    "exercises": [
+      {
+        "q": "Ergänzen Sie: Die Regeln ___ beachtet werden.",
+        "options": [
+          "muss",
+          "müssen",
+          "müsste"
+        ],
+        "answer": 1,
+        "option_explanations": [
+          "Falsch: 'Die Regeln' ist Plural, 'muss' ist Singular.",
+          "Richtig: Subjekt 'Die Regeln' (Plural) → 'müssen' + Partizip II ('beachtet') + 'werden'.",
+          "Falsch: 'müsste' ist Singular Konjunktiv II."
+        ]
+      },
+      {
+        "q": "Wie lautet der Satz in der Vergangenheit? 'Das Formular ___ rechtzeitig abgegeben werden.'",
+        "options": [
+          "musste",
+          "muss",
+          "wurde müssen"
+        ],
+        "answer": 0,
+        "option_explanations": [
+          "Richtig: Präteritum Passiv mit Modalverb: konjugiertes Modalverb im Präteritum ('musste') + Partizip II + 'werden'.",
+          "Falsch: 'muss' ist Gegenwart.",
+          "Falsch: 'werden' bleibt im Infinitiv am Ende, man bildet nicht 'wurde müssen'."
+        ]
+      },
+      {
+        "q": "Welche Bedeutung hat: 'Der Antrag kann online eingereicht werden'?",
+        "options": [
+          "Es ist möglich, den Antrag online einzureichen.",
+          "Der Antrag wurde schon eingereicht.",
+          "Es ist verboten, ihn online einzureichen."
+        ],
+        "answer": 0,
+        "option_explanations": [
+          "Richtig: 'können + Passiv' drückt eine Möglichkeit aus.",
+          "Falsch: Das wäre Perfekt Passiv ('ist eingereicht worden').",
+          "Falsch: Ein Verbot wäre 'darf nicht eingereicht werden'."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "g-b2-4",
+    "level": "B2",
+    "title": "Connectors for argumentation",
+    "explanation": "Use connectors to structure arguments: einerseits … andererseits (on one hand … on the other), trotzdem (nevertheless), infolgedessen (as a result), zusammenfassend (in summary).",
+    "examples": [
+      "Einerseits ist das teuer, andererseits spart es Zeit.",
+      "Trotzdem entscheide ich mich dafür."
+    ],
+    "exercise": {
+      "q": "Ergänzen Sie: Die Kosten sind hoch; ___ lohnt sich die Investition.",
+      "options": [
+        "deshalb",
+        "trotzdem",
+        "weil"
+      ],
+      "answer": 1,
+      "option_explanations": [
+        "Falsch: 'deshalb' drückt eine logische Folge aus – hohe Kosten führen aber normalerweise nicht zu 'lohnt sich'.",
+        "Richtig: 'trotzdem' drückt einen Gegensatz aus (hohe Kosten ↔ lohnt sich trotzdem).",
+        "Falsch: 'weil' ist eine Nebensatzkonjunktion und verlangt das Verb am Ende."
+      ]
+    },
+    "exercises": [
+      {
+        "q": "Ergänzen Sie: Die Kosten sind hoch; ___ lohnt sich die Investition.",
+        "options": [
+          "deshalb",
+          "trotzdem",
+          "weil"
+        ],
+        "answer": 1,
+        "option_explanations": [
+          "Falsch: 'deshalb' drückt eine logische Folge aus – hohe Kosten führen aber normalerweise nicht zu 'lohnt sich'.",
+          "Richtig: 'trotzdem' drückt einen Gegensatz aus (hohe Kosten ↔ lohnt sich trotzdem).",
+          "Falsch: 'weil' ist eine Nebensatzkonjunktion und verlangt das Verb am Ende."
+        ]
+      },
+      {
+        "q": "Ergänzen Sie: Die Mieten steigen stark. ___ ziehen viele Familien ins Umland.",
+        "options": [
+          "Infolgedessen",
+          "Allerdings",
+          "Einerseits"
+        ],
+        "answer": 0,
+        "option_explanations": [
+          "Richtig: 'Infolgedessen' (= als Folge davon) verbindet Ursache und Wirkung.",
+          "Falsch: 'Allerdings' schränkt eine Aussage ein ('however').",
+          "Falsch: 'Einerseits' braucht ein zweites Argument mit 'andererseits'."
+        ]
+      },
+      {
+        "q": "Welche Position hat das Verb nach 'allerdings' am Satzanfang? 'Allerdings ___ man die Risiken bedenken.'",
+        "options": [
+          "muss",
+          "man muss",
+          "müssen"
+        ],
+        "answer": 0,
+        "option_explanations": [
+          "Richtig: Konjunktionaladverbien wie 'allerdings, infolgedessen, dennoch' stehen auf Pos. 1 → Verb 'muss' direkt auf Pos. 2.",
+          "Falsch: 'man' muss hinter das Verb (Inversion).",
+          "Falsch: 'man' ist 3. Person Singular, nicht Plural."
+        ]
+      }
+    ]
+  }
 ]
