@@ -33,7 +33,12 @@ def load(section):
 
 
 def load_with_extra(section):
-    items = load_with_extra(section)
+    items = load(section)
+    # Optional "<section>_extra.json" files are appended automatically.
+    extra = os.path.join(DATA_DIR, f"{section}_extra.json")
+    if os.path.exists(extra):
+        with open(extra, encoding="utf-8") as f:
+            items = items + json.load(f)
     return items
 
 
