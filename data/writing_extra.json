@@ -389,5 +389,57 @@
       "Vorstellungsgespräch"
     ],
     "model_answer": "Sehr geehrte Frau Klein, mit großem Interesse habe ich Ihre Stellenausschreibung für die Position der Projektkoordinatorin gelesen und bewerbe mich hiermit herzlich darauf. In meiner bisherigen Tätigkeit bei einem Bildungsunternehmen habe ich internationale Teams geleitet, Budgets überwacht und Veranstaltungen erfolgreich organisiert. Neben Deutsch auf B2-Niveau spreche ich fließend Englisch und Spanisch, was die Kommunikation mit internationalen Partnern erheblich erleichtert. Besonders reizt mich an Ihrer Organisation die Verbindung von Nachhaltigkeit und gesellschaftlichem Engagement. Über eine Einladung zu einem persönlichen Vorstellungsgespräch freue ich mich sehr. Mit freundlichen Grüßen, Sofia Rossi."
+  },
+  {
+    "id": "w-b1-9",
+    "level": "B1",
+    "formal": true,
+    "min_words": 65,
+    "prompt": "Sie haben in einer Zeitschrift eine Anzeige für eine Ferienwohnung gesehen. Schreiben Sie an den Vermieter: Wann möchten Sie reisen? Wie viele Personen sind Sie? Fragen Sie nach WLAN und Parkplatz.",
+    "must_include": [
+      "Ferienwohnung",
+      "Personen",
+      "Parkplatz"
+    ],
+    "model_answer": "Sehr geehrter Herr Weber, ich interessiere mich für Ihre Ferienwohnung vom 12. bis 19. August. Wir sind zwei Erwachsene und ein Kind (drei Personen). Könnten Sie mir bitte mitteilen, ob die Wohnung noch frei ist und ob es WLAN sowie einen kostenlosen Parkplatz gibt? Vielen Dank! Mit freundlichen Grüßen, Anna Schmidt."
+  },
+  {
+    "id": "w-b1-10",
+    "level": "B1",
+    "formal": false,
+    "min_words": 70,
+    "prompt": "Ihr Freund Lukas möchte wissen, wie Ihr erster Monat im neuen Job war. Schreiben Sie ihm eine E-Mail: Beschreiben Sie Ihre Aufgaben, Ihre Kollegen und was Sie in der Mittagspause machen.",
+    "must_include": [
+      "Job",
+      "Kollegen",
+      "Mittagspause"
+    ],
+    "model_answer": "Hallo Lukas, danke für deine Nachricht! Mein erster Monat im neuen Job war wirklich spannend. Ich arbeite im Marketing-Team und plane Social-Media-Beiträge. Meine Kollegen sind super nett und helfen mir bei jeder Frage. In der Mittagspause gehen wir oft zusammen in einen kleinen Park oder essen in der Kantine. Wann treffen wir uns mal wieder? Grüße, Max."
+  },
+  {
+    "id": "w-b2-9",
+    "level": "B2",
+    "formal": true,
+    "min_words": 130,
+    "prompt": "Forumsbeitrag: 'Verpflichtendes soziales Jahr nach der Schule – sinnvoll oder Eingriff in die Freiheit?' Wägen Sie Argumente ab und formulieren Sie ein Fazit.",
+    "must_include": [
+      "soziale",
+      "Vorteil",
+      "Freiheit"
+    ],
+    "model_answer": "Die Debatte über ein verpflichtendes soziales Jahr nach dem Schulabschluss wird seit Langem kontrovers geführt. Befürworter betonen den großen gesellschaftlichen Vorteil: Junge Menschen lernen soziale Berufe kennen, übernehmen Verantwortung und stärken den Zusammenhalt zwischen den Generationen. Zudem würde der akute Personalmangel in Pflege und Katastrophenschutz zumindest teilweise abgefedert. Gegner hingegen kritisieren den Eingriff in die persönliche Freiheit und verweisen darauf, dass sich der Berufseinstieg oder das Studium um ein Jahr verzögert. Meiner Ansicht nach wäre ein attraktiv vergüteter, freiwilliger Dienst mit Anrechnung auf Studienplätze überzeugender als eine Pflicht."
+  },
+  {
+    "id": "w-b2-10",
+    "level": "B2",
+    "formal": true,
+    "min_words": 120,
+    "prompt": "Formelle E-Mail: Sie möchten an Ihrer Universität ein interkulturelles Begegnungscafé gründen. Schreiben Sie an das Akademische Auslandsamt: Stellen Sie die Idee vor, nennen Sie den Nutzen und bitten Sie um einen Raum.",
+    "must_include": [
+      "Idee",
+      "Studierende",
+      "Raum"
+    ],
+    "model_answer": "Sehr geehrte Damen und Herren, ich wende mich mit einer Projektidee an Sie: Gemeinsam mit weiteren Kommilitoninnen möchte ich ein wöchentliches interkulturelles Begegnungscafé für internationale und deutsche Studierende gründen. Ziel ist es, den sprachlichen Austausch zu fördern und Neuankömmlingen das Einleben zu erleichtern. Da wir eine zentrale, barrierefreie Anlaufstelle benötigen, möchten wir höflich anfragen, ob uns donnerstags von 17 bis 19 Uhr ein Seminarraum zur Verfügung gestellt werden könnte. Über ein persönliches Gespräch zur weiteren Planung würden wir uns sehr freuen. Mit freundlichen Grüßen, Daniel Weber."
   }
 ]

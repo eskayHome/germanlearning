@@ -126,19 +126,29 @@ async function render() {
 }
 
 /* ---------- Memory cards: picture + word, flip to reveal ---------- */
-let deck = [], idx = 0;
+let allCards = [], deck = [], idx = 0, cardTopic = "ALL";
 async function cards(app) {
   const all = await data("vocab");
-  deck = all.filter(v => v.level === state.level);
+  allCards = all.filter(v => v.level === state.level);
+  cardTopic = "ALL";
+  deck = [...allCards];
   idx = 0;
   drawCard(app);
 }
 function drawCard(app) {
-  if (!deck.length) { app.innerHTML = `<div class="panel">No cards for this level yet.</div>`; return; }
+  if (!allCards.length) { app.innerHTML = `<div class="panel">No cards for this level yet.</div>`; return; }
+  const topics = [...new Set(allCards.map(c => c.topic))].sort();
+  if (!deck.length) deck = [...allCards];
   const c = deck[idx];
   app.innerHTML = `
     <div class="panel">
-      <div class="small">${esc(c.topic)} · card ${idx + 1} / ${deck.length}</div>
+      <div class="row" style="justify-content:space-between;align-items:center;margin-bottom:8px">
+        <div class="small">${esc(c.topic)} · card ${idx + 1} / ${deck.length}</div>
+        <select id="card-topic" class="btn alt" style="padding:4px 8px">
+          <option value="ALL">All topics (${allCards.length})</option>
+          ${topics.map(t => `<option value="${esc(t)}"${cardTopic === t ? " selected" : ""}>${esc(t)}</option>`).join("")}
+        </select>
+      </div>
       <div class="flip" id="flip">
         <div class="flip-inner">
           <div class="face front"><div class="emoji">${esc(c.emoji)}</div><div class="hint">Tap to reveal</div></div>
@@ -153,6 +163,11 @@ function drawCard(app) {
       </div>
       <p class="small">Tip: say the word aloud while you look at the picture. The picture links the German word to a memory.</p>
     </div>`;
+  $("#card-topic").onchange = (e) => {
+    cardTopic = e.target.value;
+    deck = cardTopic === "ALL" ? [...allCards] : allCards.filter(v => v.topic === cardTopic);
+    idx = 0; drawCard(app);
+  };
   $("#flip").onclick = () => $("#flip").classList.toggle("show");
   $("#hear").onclick = () => speak(`${c.de}. ${c.example}`);
   $("#prev").onclick = () => { idx = (idx - 1 + deck.length) % deck.length; drawCard(app); };
@@ -277,25 +292,37 @@ function wireQuiz(app) {
 async function writing(app) {
   const items = (await data("writing")).filter(i => i.level === state.level);
   if (!items.length) { app.innerHTML = `<div class="panel">No writing tasks for this level yet.</div>`; return; }
-  const t = items[0];
-  app.innerHTML = `
-    <div class="panel">
-      <h3>Schreiben (${esc(state.level)})</h3>
-      <p>${esc(t.prompt)}</p>
-      <p class="small">Minimum ${t.min_words} words. ${t.formal ? "Formal (Sie)." : "Informal (du)."}</p>
-      <textarea id="wtext" placeholder="Schreiben Sie hier…"></textarea>
-      <div class="row"><button class="btn" id="check">Check my text</button><button class="btn alt" id="model">Show model answer</button></div>
-      <div id="wres"></div>
-    </div>`;
-  $("#check").onclick = async () => {
-    const r = await fetch("/api/check-writing", { method: "POST", headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ id: t.id, text: $("#wtext").value }) });
-    const d = await r.json();
-    $("#wres").innerHTML = `<p>Words: ${d.word_count} / ${d.min_words}</p>
-      <p class="${d.passed ? "ok" : "bad"}">${d.passed ? "Looks complete ✔" : "Needs work"}</p>
-      ${d.tips.map(x => `<p class="tip">• ${esc(x)}</p>`).join("")}`;
+  let wi = 0;
+  const draw = () => {
+    const t = items[wi];
+    app.innerHTML = `
+      <div class="panel">
+        <div class="row" style="justify-content:space-between;align-items:center">
+          <h3 style="margin:0">Schreiben (${esc(state.level)}) · ${wi + 1} / ${items.length}</h3>
+          <div class="row">
+            <button class="btn alt" id="wprev">◀ Prev</button>
+            <button class="btn alt" id="wnext">Next ▶</button>
+          </div>
+        </div>
+        <p>${esc(t.prompt)}</p>
+        <p class="small">Minimum ${t.min_words} words. ${t.formal ? "Formal (Sie)." : "Informal (du)."}</p>
+        <textarea id="wtext" placeholder="Schreiben Sie hier…"></textarea>
+        <div class="row"><button class="btn" id="check">Check my text</button><button class="btn alt" id="model">Show model answer</button></div>
+        <div id="wres"></div>
+      </div>`;
+    $("#wprev").onclick = () => { wi = (wi - 1 + items.length) % items.length; draw(); };
+    $("#wnext").onclick = () => { wi = (wi + 1) % items.length; draw(); };
+    $("#check").onclick = async () => {
+      const r = await fetch("/api/check-writing", { method: "POST", headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ id: t.id, text: $("#wtext").value }) });
+      const d = await r.json();
+      $("#wres").innerHTML = `<p>Words: ${d.word_count} / ${d.min_words}</p>
+        <p class="${d.passed ? "ok" : "bad"}">${d.passed ? "Looks complete ✔" : "Needs work"}</p>
+        ${d.tips.map(x => `<p class="tip">• ${esc(x)}</p>`).join("")}`;
+    };
+    $("#model").onclick = () => { $("#wres").innerHTML = `<p><b>Model answer:</b> ${esc(t.model_answer)}</p>`; };
   };
-  $("#model").onclick = () => { $("#wres").innerHTML = `<p><b>Model answer:</b> ${esc(t.model_answer)}</p>`; };
+  draw();
 }
 
 /* ---------- Speaking: practice prompts, optional browser speech recognition ---------- */

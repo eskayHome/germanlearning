@@ -830,5 +830,109 @@
         "answer": 1
       }
     ]
+  },
+  {
+    "id": "r-b1-9",
+    "level": "B1",
+    "title": "Stellenanzeige: Kundenbetreuung gesucht",
+    "text": "Unser internationales Team sucht ab dem 1. Juni eine Mitarbeiterin oder einen Mitarbeiter für die Kundenbetreuung (30 Stunden/Woche). Sie beantworten telefonische und schriftliche Anfragen auf Deutsch und Englisch. Wir bieten flexible Arbeitszeiten, 28 Urlaubstage und ein Jobticket für den Nahverkehr.",
+    "questions": [
+      {
+        "q": "Wie viele Stunden pro Woche umfasst die Stelle?",
+        "options": [
+          "20 Stunden",
+          "30 Stunden",
+          "40 Stunden"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Was bietet die Firma zusätzlich zum Gehalt?",
+        "options": [
+          "Einen Firmenwagen",
+          "Ein Jobticket und 28 Urlaubstage",
+          "Kostenlose Mahlzeiten"
+        ],
+        "answer": 1
+      }
+    ]
+  },
+  {
+    "id": "r-b1-10",
+    "level": "B1",
+    "title": "Tipps gegen Prüfungsangst",
+    "text": "Viele Menschen werden vor einer wichtigen Prüfung nervös. Um ruhig zu bleiben, hilft eine realistische Zeitplanung: Teilen Sie den Lernstoff in kleine Portionen ein und machen Sie am Abend vor der Prüfung nichts Neues mehr. Ein Spaziergang und ausreichend Schlaf sorgen dafür, dass das Wissen am nächsten Tag abrufbar bleibt.",
+    "questions": [
+      {
+        "q": "Was sollte man am Abend vor der Prüfung tun?",
+        "options": [
+          "Die ganze Nacht lernen",
+          "Nichts Neues mehr lernen",
+          "Drei Kaffees trinken"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Wie teilt man den Lernstoff am besten ein?",
+        "options": [
+          "In kleine Portionen",
+          "Alles am letzten Tag",
+          "Nur die leichten Themen"
+        ],
+        "answer": 0
+      }
+    ]
+  },
+  {
+    "id": "r-b2-9",
+    "level": "B2",
+    "title": "Kulturpolitik: Freier Eintritt in Museen?",
+    "text": "In einigen europäischen Metropolen ist der Eintritt in staatliche Museen kostenlos, während in Deutschland meist ein regulärer Ticketpreis erhoben wird. Befürworter eines freien Eintritts argumentieren, dass Kultur allen Bevölkerungsschichten offenstehen müsse. Museumsleitungen weisen jedoch darauf hin, dass Eintrittsgelder wichtige Einnahmen für Sonderausstellungen und Restaurierungen sichern.",
+    "questions": [
+      {
+        "q": "Was ist das Hauptargument für freien Museumseintritt?",
+        "options": [
+          "Museen werden leerer",
+          "Kultur soll für alle Schichten zugänglich sein",
+          "Personal wird eingespart"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Wofür nutzen Museen laut Text die Eintrittsgelder?",
+        "options": [
+          "Für Werbung im Ausland",
+          "Für Sonderausstellungen und Restaurierungen",
+          "Für neue Parkplätze"
+        ],
+        "answer": 1
+      }
+    ]
+  },
+  {
+    "id": "r-b2-10",
+    "level": "B2",
+    "title": "Arbeitswelt: Generationenübergreifende Teams",
+    "text": "Wenn jüngere und ältere Beschäftigte gemeinsam an Projekten arbeiten, profitieren beide Seiten: Berufseinsteiger bringen häufig frische digitale Kenntnisse ein, während erfahrene Kolleginnen und Kollegen über wertvolles Krisenwissen und ein breites Netzwerk verfügen. Voraussetzung für den Erfolg ist allerdings eine offene Kommunikationskultur ohne gegenseitige Vorurteile.",
+    "questions": [
+      {
+        "q": "Was bringen erfahrene Beschäftigte laut Text besonders ein?",
+        "options": [
+          "Programmierkenntnisse",
+          "Krisenwissen und ein breites Netzwerk",
+          "Mehr Überstunden"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Welche Voraussetzung wird für erfolgreiche Teams genannt?",
+        "options": [
+          "Gleiches Alter",
+          "Offene Kommunikation ohne Vorurteile",
+          "Getrennte Büros"
+        ],
+        "answer": 1
+      }
+    ]
   }
 ]

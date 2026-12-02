@@ -250,5 +250,33 @@
     "prompt": "Teil 1 (Vortrag): Thema 'Tourismus – Wirtschaftsmotor oder Belastung für beliebte Reiseziele?'",
     "model_answer": "Der Massentourismus stellt viele Regionen vor ein Dilemma. Einerseits schafft er tausende Arbeitsplätze und sichert das Einkommen ganzer Städte. Andererseits steigen durch Ferienwohnungen die Mieten für Einheimische, und empfindliche Naturgebiete werden stark belastet. Nachhaltige Konzepte wie Besucherbegrenzungen in der Hauptsaison könnten helfen, beide Interessen ins Gleichgewicht zu bringen.",
     "tip": "Present the dilemma clearly and end with a balanced solution."
+  },
+  {
+    "id": "s-b1-10",
+    "level": "B1",
+    "prompt": "Teil 2 (Präsentation): Thema 'Beruf und Familie – Wie kann man beides gut verbinden?'",
+    "model_answer": "In meiner Präsentation geht es um die Vereinbarkeit von Beruf und Familie. In vielen Familien arbeiten heute beide Eltern, weshalb flexible Arbeitszeiten und gute Kinderbetreuung sehr wichtig sind. Ein Vorteil von Teilzeit ist mehr Zeit für die Kinder; ein Nachteil ist das geringere Einkommen. Meiner Meinung nach sollten Firmen häufiger Homeoffice ermöglichen.",
+    "tip": "Mention both parents/workplace flexibility and give one pro and one con."
+  },
+  {
+    "id": "s-b1-11",
+    "level": "B1",
+    "prompt": "Teil 3 (Rückmeldung): Ihr Partner hat über 'Urlaub am Meer oder in den Bergen' gesprochen. Reagieren Sie und erzählen Sie kurz von Ihrer Vorliebe.",
+    "model_answer": "Danke für deinen schönen Vortrag! Mir hat besonders gefallen, wie du die Ruhe in den Bergen beschrieben hast. Ich persönlich fahre im Sommer allerdings lieber ans Meer, weil ich sehr gern schwimme. Gehst du im Urlaub lieber wandern oder schwimmen?",
+    "tip": "React to a detail your partner mentioned, share your preference, and ask a question."
+  },
+  {
+    "id": "s-b2-10",
+    "level": "B2",
+    "prompt": "Teil 1 (Vortrag): Thema 'Ernährung der Zukunft – Fleischkonsum reduzieren oder persönliche Freiheit wahren?'",
+    "model_answer": "Die Frage nach unserer zukünftigen Ernährung berührt sowohl Umwelt- als auch Gesundheitsaspekte. Einerseits verursacht intensive Tierhaltung erhebliche Emissionen, weshalb pflanzliche Alternativen zunehmend gefördert werden. Andererseits reagieren viele Verbraucher skeptisch auf staatliche Vorgaben bei Essgewohnheiten. Überzeugender als Verbote erscheinen mir daher bessere Informationen und attraktive Preise für nachhaltige Produkte.",
+    "tip": "Balance ecological arguments with consumer autonomy."
+  },
+  {
+    "id": "s-b2-11",
+    "level": "B2",
+    "prompt": "Teil 2 (Diskussion): 'Sollten öffentliche Bibliotheken rund um die Uhr geöffnet bleiben (ohne Personal in der Nacht)?'",
+    "model_answer": "Ich halte das Konzept einer 24-Stunden-Bibliothek mit automatischer Ausleihe für sehr zeitgemäß, insbesondere für Berufstätige und Studierende, die abends lernen. Zwar gibt es Bedenken hinsichtlich der Sicherheit und möglicher Schäden, doch lassen sich diese durch Zugangskarten und klare Nutzungsregeln gut begrenzen.",
+    "tip": "Propose practical safeguards when addressing counter-arguments."
   }
 ]

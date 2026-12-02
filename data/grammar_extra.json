@@ -941,5 +941,82 @@
       ],
       "answer": 0
     }
+  },
+  {
+    "id": "g-b1-15",
+    "level": "B1",
+    "title": "Verbs with fixed prepositions (warten auf, denken an)",
+    "explanation": "Many German verbs require a specific preposition and case: warten auf (+Akk), sich freuen auf/über (+Akk), denken an (+Akk), sich erinnern an (+Akk), träumen von (+Dat), sprechen über (+Akk).",
+    "examples": [
+      "Ich warte auf die Antwort der Firma.",
+      "Wir erinnern uns gern an den Urlaub.",
+      "Sie spricht oft über ihre Pläne."
+    ],
+    "exercise": {
+      "q": "Ergänzen Sie: Denkst du bitte ___ den Termin morgen?",
+      "options": [
+        "auf",
+        "an",
+        "über"
+      ],
+      "answer": 1
+    }
+  },
+  {
+    "id": "g-b1-16",
+    "level": "B1",
+    "title": "Konjunktiv II for advice (sollte, könnte, würde)",
+    "explanation": "Use 'sollte' for polite advice ('Du solltest mehr schlafen') and 'würde + Infinitiv' for hypothetical situations ('An deiner Stelle würde ich das Angebot annehmen').",
+    "examples": [
+      "Du solltest vor der Prüfung eine Pause machen.",
+      "An Ihrer Stelle würde ich direkt nachfragen."
+    ],
+    "exercise": {
+      "q": "Ergänzen Sie: An deiner Stelle ___ ich den Vertrag genau lesen.",
+      "options": [
+        "werde",
+        "würde",
+        "wollte"
+      ],
+      "answer": 1
+    }
+  },
+  {
+    "id": "g-b2-15",
+    "level": "B2",
+    "title": "Consecutive & comparative clauses (so … dass, als ob)",
+    "explanation": "'so + Adj …, dass …' expresses a result. 'als ob' (as if) expresses an unreal comparison and typically takes Konjunktiv II with the verb at the end.",
+    "examples": [
+      "Der Vortrag war so spannend, dass niemand auf die Uhr schaute.",
+      "Er tut so, als ob er alles wüsste."
+    ],
+    "exercise": {
+      "q": "Ergänzen Sie: Sie spricht Deutsch, als ob sie hier aufgewachsen ___.",
+      "options": [
+        "ist",
+        "wäre",
+        "wird"
+      ],
+      "answer": 1
+    }
+  },
+  {
+    "id": "g-b2-16",
+    "level": "B2",
+    "title": "Passive alternatives (sich lassen + Inf., sein + zu + Inf.)",
+    "explanation": "Formal B2 texts often replace 'können + Passiv' with 'sich lassen + Infinitiv' or 'sein + zu + Infinitiv' (or adjectives ending in -bar: machbar, lösbar).",
+    "examples": [
+      "Das Problem lässt sich leicht lösen (= kann gelöst werden).",
+      "Die Frist ist unbedingt einzuhalten (= muss eingehalten werden)."
+    ],
+    "exercise": {
+      "q": "Welcher Satz bedeutet 'Das Gerät kann leicht bedient werden'?",
+      "options": [
+        "Das Gerät lässt sich leicht bedienen.",
+        "Das Gerät ist zu bedienen.",
+        "Das Gerät wird bedient."
+      ],
+      "answer": 0
+    }
   }
 ]

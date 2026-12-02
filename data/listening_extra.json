@@ -778,5 +778,109 @@
         "answer": 1
       }
     ]
+  },
+  {
+    "id": "l-b1-9",
+    "level": "B1",
+    "title": "Gespräch über Nachbarschaftshilfe",
+    "transcript": "Hallo Frau Sommer, könnten Sie nächste Woche vielleicht meine Blumen gießen? Ich fahre für fünf Tage zu meiner Schwester nach München. – Na klar, gern! Geben Sie mir einfach Ihren Zweitschlüssel. Soll ich auch die Post aus dem Briefkasten holen? – Das wäre super nett, danke!",
+    "questions": [
+      {
+        "q": "Wie lange ist der Nachbar weg?",
+        "options": [
+          "Drei Tage",
+          "Fünf Tage",
+          "Zwei Wochen"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Was bietet Frau Sommer zusätzlich an?",
+        "options": [
+          "Den Hund auszuführen",
+          "Die Post aus dem Briefkasten zu holen",
+          "Das Auto zu waschen"
+        ],
+        "answer": 1
+      }
+    ]
+  },
+  {
+    "id": "l-b1-10",
+    "level": "B1",
+    "title": "Radio-Tipp: Fahrradverleih in der Stadt",
+    "transcript": "Für alle, die am Wochenende flexibel durch die Stadt fahren möchten, gibt es jetzt 500 neue Leihräder an allen wichtigen Bahnhöfen. Die ersten dreißig Minuten pro Fahrt sind mit dem Monatsticket kostenlos; danach zahlt man einen Euro pro Stunde.",
+    "questions": [
+      {
+        "q": "Wo stehen die neuen Leihräder?",
+        "options": [
+          "Nur im Park",
+          "An allen wichtigen Bahnhöfen",
+          "Vor den Supermärkten"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Wie lange fährt man mit dem Monatsticket kostenlos?",
+        "options": [
+          "15 Minuten",
+          "30 Minuten",
+          "60 Minuten"
+        ],
+        "answer": 1
+      }
+    ]
+  },
+  {
+    "id": "l-b2-9",
+    "level": "B2",
+    "title": "Podcast: Warum fällt Verzicht so schwer?",
+    "transcript": "Psychologen erklären, dass unser Gehirn kurzfristige Belohnungen stärker gewichtet als langfristige Vorteile. Wer heute ein Stück Kuchen isst, spürt sofort Freude; der gesundheitliche Nutzen von Sport zeigt sich hingegen erst nach Monaten. Deshalb helfen konkrete Routinen mehr als reine Willenskraft.",
+    "questions": [
+      {
+        "q": "Was bevorzugt das Gehirn laut Podcast?",
+        "options": [
+          "Langfristige Planung",
+          "Kurzfristige Belohnungen",
+          "Strenge Verbote"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Was hilft langfristig besser als reine Willenskraft?",
+        "options": [
+          "Konkrete Routinen",
+          "Mehr Geld",
+          "Längere Pausen"
+        ],
+        "answer": 0
+      }
+    ]
+  },
+  {
+    "id": "l-b2-10",
+    "level": "B2",
+    "title": "Nachrichten: Ausbau des Schienennetzes",
+    "transcript": "Das Verkehrsministerium hat heute ein milliardenschweres Programm zur Modernisierung wichtiger Bahnstrecken vorgestellt. Ziel ist es, den Güterverkehr stärker von der Straße auf die Schiene zu verlagern und Verspätungen im Fernverkehr langfristig zu halbieren. Erste Bauarbeiten beginnen bereits im kommenden Frühjahr.",
+    "questions": [
+      {
+        "q": "Was ist ein Ziel des Programms?",
+        "options": [
+          "Mehr Autobahnen zu bauen",
+          "Güterverkehr auf die Schiene zu verlagern",
+          "Nachtzüge abzuschaffen"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Wann starten die ersten Bauarbeiten?",
+        "options": [
+          "Im kommenden Frühjahr",
+          "Erst in fünf Jahren",
+          "Sofort heute"
+        ],
+        "answer": 0
+      }
+    ]
   }
 ]

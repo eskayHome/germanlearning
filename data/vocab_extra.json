@@ -5734,5 +5734,565 @@
     "en": "to take into account",
     "emoji": "⚖️",
     "example": "Bei der Planung muss man alle Faktoren berücksichtigen."
+  },
+  {
+    "level": "B1",
+    "topic": "Feelings",
+    "de": "die Begeisterung",
+    "en": "enthusiasm",
+    "emoji": "🤩",
+    "example": "Die Idee stieß im Team auf große Begeisterung."
+  },
+  {
+    "level": "B1",
+    "topic": "Feelings",
+    "de": "die Enttäuschung",
+    "en": "disappointment",
+    "emoji": "😞",
+    "example": "Nach der Absage war die Enttäuschung groß."
+  },
+  {
+    "level": "B1",
+    "topic": "Feelings",
+    "de": "stolz",
+    "en": "proud",
+    "emoji": "🏅",
+    "example": "Du kannst wirklich stolz auf deine Leistung sein."
+  },
+  {
+    "level": "B1",
+    "topic": "Feelings",
+    "de": "zufrieden",
+    "en": "satisfied / content",
+    "emoji": "😌",
+    "example": "Mit dem Ergebnis bin ich sehr zufrieden."
+  },
+  {
+    "level": "B1",
+    "topic": "Feelings",
+    "de": "neugierig",
+    "en": "curious",
+    "emoji": "🧐",
+    "example": "Kinder sind von Natur aus neugierig."
+  },
+  {
+    "level": "B1",
+    "topic": "Travel",
+    "de": "die Sehenswürdigkeiten",
+    "en": "sights / landmarks",
+    "emoji": "🏛️",
+    "example": "In Wien gibt es viele berühmte Sehenswürdigkeiten."
+  },
+  {
+    "level": "B1",
+    "topic": "Travel",
+    "de": "die Pünktlichkeit",
+    "en": "punctuality",
+    "emoji": "⏱️",
+    "example": "Bei der Bahn ist Pünktlichkeit nicht immer garantiert."
+  },
+  {
+    "level": "B1",
+    "topic": "Travel",
+    "de": "der Aufenthalt",
+    "en": "stay / sojourn",
+    "emoji": "🏨",
+    "example": "Wir wünschen Ihnen einen angenehmen Aufenthalt."
+  },
+  {
+    "level": "B1",
+    "topic": "Travel",
+    "de": "übernachten",
+    "en": "to stay overnight",
+    "emoji": "🛏️",
+    "example": "Auf der Wanderung haben wir in einer Hütte übernachtet."
+  },
+  {
+    "level": "B1",
+    "topic": "Travel",
+    "de": "stornieren",
+    "en": "to cancel",
+    "emoji": "❌",
+    "example": "Bis drei Tage vor Anreise kann man kostenlos stornieren."
+  },
+  {
+    "level": "B1",
+    "topic": "Technology",
+    "de": "die Anwendung",
+    "en": "application / app",
+    "emoji": "📱",
+    "example": "Diese Anwendung erleichtert das Vokabellernen."
+  },
+  {
+    "level": "B1",
+    "topic": "Technology",
+    "de": "das Passwort",
+    "en": "password",
+    "emoji": "🔐",
+    "example": "Verwenden Sie für jedes Konto ein sicheres Passwort."
+  },
+  {
+    "level": "B1",
+    "topic": "Technology",
+    "de": "der Bildschirm",
+    "en": "screen / monitor",
+    "emoji": "🖥️",
+    "example": "Langes Starren auf den Bildschirm ermüdet die Augen."
+  },
+  {
+    "level": "B1",
+    "topic": "Technology",
+    "de": "aktualisieren",
+    "en": "to update",
+    "emoji": "🔄",
+    "example": "Sie sollten Ihr Betriebssystem regelmäßig aktualisieren."
+  },
+  {
+    "level": "B1",
+    "topic": "Education",
+    "de": "die Nachhilfe",
+    "en": "tutoring",
+    "emoji": "📖",
+    "example": "Vor der Matheprüfung nimmt er Nachhilfe."
+  },
+  {
+    "level": "B1",
+    "topic": "Education",
+    "de": "das Referat",
+    "en": "oral presentation",
+    "emoji": "🗣️",
+    "example": "Nächste Woche halte ich ein Referat über erneuerbare Energien."
+  },
+  {
+    "level": "B1",
+    "topic": "Education",
+    "de": "die Note",
+    "en": "grade / mark",
+    "emoji": "📝",
+    "example": "Für den Aufsatz hat sie eine sehr gute Note bekommen."
+  },
+  {
+    "level": "B1",
+    "topic": "Education",
+    "de": "bestehen",
+    "en": "to pass (exam)",
+    "emoji": "✅",
+    "example": "Mit guter Vorbereitung wirst du die B1-Prüfung bestehen."
+  },
+  {
+    "level": "B1",
+    "topic": "Education",
+    "de": "scheitern",
+    "en": "to fail / break down",
+    "emoji": "❌",
+    "example": "Das Projekt darf nicht an fehlender Kommunikation scheitern."
+  },
+  {
+    "level": "B1",
+    "topic": "Services",
+    "de": "die Beratung",
+    "en": "consultation / advice",
+    "emoji": "💬",
+    "example": "Bei der Verbraucherzentrale bekommt man unabhängige Beratung."
+  },
+  {
+    "level": "B1",
+    "topic": "Services",
+    "de": "der Antrag",
+    "en": "application (form)",
+    "emoji": "📄",
+    "example": "Der Antrag muss bis Ende des Monats eingereicht werden."
+  },
+  {
+    "level": "B1",
+    "topic": "Services",
+    "de": "einreichen",
+    "en": "to submit",
+    "emoji": "📥",
+    "example": "Bitte reichen Sie alle Unterlagen vollständig ein."
+  },
+  {
+    "level": "B1",
+    "topic": "Work",
+    "de": "die Gehaltsverhandlung",
+    "en": "salary negotiation",
+    "emoji": "💶",
+    "example": "Bereiten Sie sich gut auf die Gehaltsverhandlung vor."
+  },
+  {
+    "level": "B1",
+    "topic": "Work",
+    "de": "die Beförderung",
+    "en": "promotion",
+    "emoji": "📈",
+    "example": "Nach dem erfolgreichen Projekt hofft er auf eine Beförderung."
+  },
+  {
+    "level": "B1",
+    "topic": "Work",
+    "de": "selbstständig",
+    "en": "self-employed / independent",
+    "emoji": "💼",
+    "example": "Viele Designer arbeiten selbstständig."
+  },
+  {
+    "level": "B1",
+    "topic": "Work",
+    "de": "zuverlässig",
+    "en": "reliable",
+    "emoji": "🤝",
+    "example": "Unsere neue Kollegin ist äußerst zuverlässig."
+  },
+  {
+    "level": "B1",
+    "topic": "Society",
+    "de": "die Integration",
+    "en": "integration",
+    "emoji": "🌍",
+    "example": "Sprache ist der Schlüssel zur erfolgreichen Integration."
+  },
+  {
+    "level": "B1",
+    "topic": "Society",
+    "de": "die Toleranz",
+    "en": "tolerance",
+    "emoji": "🕊️",
+    "example": "Toleranz ist für das Zusammenleben unerlässlich."
+  },
+  {
+    "level": "B1",
+    "topic": "Society",
+    "de": "das Vorurteil",
+    "en": "prejudice",
+    "emoji": "🚫",
+    "example": "Durch persönliche Begegnungen baut man Vorurteile ab."
+  },
+  {
+    "level": "B1",
+    "topic": "Society",
+    "de": "die Vielfalt",
+    "en": "diversity",
+    "emoji": "🌈",
+    "example": "Kulturelle Vielfalt bereichert jede Stadt."
+  },
+  {
+    "level": "B1",
+    "topic": "Health",
+    "de": "der Schlafmangel",
+    "en": "lack of sleep",
+    "emoji": "😴",
+    "example": "Chronischer Schlafmangel beeinträchtigt die Konzentration."
+  },
+  {
+    "level": "B1",
+    "topic": "Health",
+    "de": "die Nebenwirkung",
+    "en": "side effect",
+    "emoji": "💊",
+    "example": "Lesen Sie vor der Einnahme die Hinweise zu Nebenwirkungen."
+  },
+  {
+    "level": "B1",
+    "topic": "Verbs",
+    "de": "beeinflussen",
+    "en": "to influence",
+    "emoji": "🌊",
+    "example": "Soziale Medien beeinflussen oft das Kaufverhalten."
+  },
+  {
+    "level": "B1",
+    "topic": "Verbs",
+    "de": "vergleichen",
+    "en": "to compare",
+    "emoji": "⚖️",
+    "example": "Es lohnt sich, vor dem Kauf die Preise zu vergleichen."
+  },
+  {
+    "level": "B1",
+    "topic": "Verbs",
+    "de": "entwickeln",
+    "en": "to develop",
+    "emoji": "🛠️",
+    "example": "Das Team entwickelt eine neue Strategie."
+  },
+  {
+    "level": "B1",
+    "topic": "Verbs",
+    "de": "begründen",
+    "en": "to justify / give reasons",
+    "emoji": "💡",
+    "example": "Bitte begründen Sie Ihre Entscheidung mit zwei Beispielen."
+  },
+  {
+    "level": "B2",
+    "topic": "Education",
+    "de": "die Chancengleichheit",
+    "en": "equal opportunity",
+    "emoji": "⚖️",
+    "example": "Bildungspolitik sollte Chancengleichheit für alle sichern."
+  },
+  {
+    "level": "B2",
+    "topic": "Education",
+    "de": "die Hochschulreife",
+    "en": "university entrance qualification",
+    "emoji": "🎓",
+    "example": "Die allgemeine Hochschulreife berechtigt zum Studium."
+  },
+  {
+    "level": "B2",
+    "topic": "Education",
+    "de": "die Studiengebühr",
+    "en": "tuition fee",
+    "emoji": "💶",
+    "example": "An staatlichen Universitäten in Deutschland gibt es kaum Studiengebühren."
+  },
+  {
+    "level": "B2",
+    "topic": "Education",
+    "de": "die Interdisziplinarität",
+    "en": "interdisciplinarity",
+    "emoji": "🔗",
+    "example": "Moderne Forschung erfordert zunehmend Interdisziplinarität."
+  },
+  {
+    "level": "B2",
+    "topic": "Education",
+    "de": "sich weiterbilden",
+    "en": "to pursue further education",
+    "emoji": "📚",
+    "example": "Fachkräfte müssen sich kontinuierlich weiterbilden."
+  },
+  {
+    "level": "B2",
+    "topic": "Technology",
+    "de": "die Digitalisierung",
+    "en": "digitalization",
+    "emoji": "💻",
+    "example": "Die Digitalisierung verändert sowohl Verwaltung als auch Schule."
+  },
+  {
+    "level": "B2",
+    "topic": "Technology",
+    "de": "die Cybersicherheit",
+    "en": "cybersecurity",
+    "emoji": "🔐",
+    "example": "Unternehmen investieren verstärkt in Cybersicherheit."
+  },
+  {
+    "level": "B2",
+    "topic": "Technology",
+    "de": "die Schnittstelle",
+    "en": "interface",
+    "emoji": "🔌",
+    "example": "Eine klare Schnittstelle erleichtert die Zusammenarbeit."
+  },
+  {
+    "level": "B2",
+    "topic": "Technology",
+    "de": "die Rechenleistung",
+    "en": "computing power",
+    "emoji": "⚡",
+    "example": "Moderne KI-Modelle benötigen enorme Rechenleistung."
+  },
+  {
+    "level": "B2",
+    "topic": "Technology",
+    "de": "vernetzen",
+    "en": "to network / connect",
+    "emoji": "🌐",
+    "example": "Sensoren vernetzen Maschinen in der smarten Fabrik."
+  },
+  {
+    "level": "B2",
+    "topic": "Work",
+    "de": "die Work-Life-Balance",
+    "en": "work-life balance",
+    "emoji": "⚖️",
+    "example": "Junge Bewerber achten verstärkt auf eine gute Work-Life-Balance."
+  },
+  {
+    "level": "B2",
+    "topic": "Work",
+    "de": "die Eigenverantwortung",
+    "en": "personal responsibility",
+    "emoji": "🎯",
+    "example": "Flache Hierarchien verlangen viel Eigenverantwortung."
+  },
+  {
+    "level": "B2",
+    "topic": "Work",
+    "de": "die Fluktuation",
+    "en": "staff turnover",
+    "emoji": "🔄",
+    "example": "Ein gutes Betriebsklima senkt die Fluktuation."
+  },
+  {
+    "level": "B2",
+    "topic": "Work",
+    "de": "delegieren",
+    "en": "to delegate",
+    "emoji": "📋",
+    "example": "Gute Führungskräfte wissen, welche Aufgaben sie delegieren können."
+  },
+  {
+    "level": "B2",
+    "topic": "Work",
+    "de": "kündigen",
+    "en": "to terminate / resign",
+    "emoji": "📄",
+    "example": "Beide Seiten müssen gesetzliche Kündigungsfristen beachten."
+  },
+  {
+    "level": "B2",
+    "topic": "Society",
+    "de": "die Demografie",
+    "en": "demographics",
+    "emoji": "📊",
+    "example": "Der demografische Wandel stellt das Rentensystem vor Aufgaben."
+  },
+  {
+    "level": "B2",
+    "topic": "Society",
+    "de": "die Polarisierung",
+    "en": "polarization",
+    "emoji": "⚡",
+    "example": "Experten warnen vor einer zunehmenden Polarisierung in Debatten."
+  },
+  {
+    "level": "B2",
+    "topic": "Society",
+    "de": "die Solidarität",
+    "en": "solidarity",
+    "emoji": "🤝",
+    "example": "In Krisenzeiten zeigt sich gesellschaftliche Solidarität."
+  },
+  {
+    "level": "B2",
+    "topic": "Society",
+    "de": "die Ehrenamtlichkeit",
+    "en": "volunteering",
+    "emoji": "🙌",
+    "example": "Ohne Ehrenamtlichkeit würden viele Vereine nicht bestehen."
+  },
+  {
+    "level": "B2",
+    "topic": "Society",
+    "de": "diskriminieren",
+    "en": "to discriminate against",
+    "emoji": "🚫",
+    "example": "Niemand darf aufgrund seiner Herkunft diskriminiert werden."
+  },
+  {
+    "level": "B2",
+    "topic": "Culture",
+    "de": "die Kulturszene",
+    "en": "cultural scene",
+    "emoji": "🎭",
+    "example": "Die freie Kulturszene lebt von staatlicher Förderung."
+  },
+  {
+    "level": "B2",
+    "topic": "Culture",
+    "de": "das Kulturerbe",
+    "en": "cultural heritage",
+    "emoji": "🏛️",
+    "example": "Historische Altstädte gehören zum gemeinsamen Kulturerbe."
+  },
+  {
+    "level": "B2",
+    "topic": "Culture",
+    "de": "interpretieren",
+    "en": "to interpret",
+    "emoji": "🎨",
+    "example": "Jedes Publikum kann das Theaterstück anders interpretieren."
+  },
+  {
+    "level": "B2",
+    "topic": "Psychology",
+    "de": "die Resilienz",
+    "en": "resilience",
+    "emoji": "🛡️",
+    "example": "Resilienz hilft Menschen, Krisen besser zu bewältigen."
+  },
+  {
+    "level": "B2",
+    "topic": "Psychology",
+    "de": "die Überforderung",
+    "en": "overwhelm / overload",
+    "emoji": "😰",
+    "example": "Ständige Erreichbarkeit führt häufig zu Überforderung."
+  },
+  {
+    "level": "B2",
+    "topic": "Psychology",
+    "de": "die Motivation",
+    "en": "motivation",
+    "emoji": "🔥",
+    "example": "Anerkennung stärkt die intrinsische Motivation."
+  },
+  {
+    "level": "B2",
+    "topic": "Psychology",
+    "de": "verdrängen",
+    "en": "to repress / displace",
+    "emoji": "🧠",
+    "example": "Unangenehme Erinnerungen lassen sich nicht dauerhaft verdrängen."
+  },
+  {
+    "level": "B2",
+    "topic": "Academic",
+    "de": "die Schlussfolgerung",
+    "en": "conclusion",
+    "emoji": "📌",
+    "example": "Welche Schlussfolgerung ziehen Sie aus den Zahlen?"
+  },
+  {
+    "level": "B2",
+    "topic": "Academic",
+    "de": "die Kernaussage",
+    "en": "key statement / core message",
+    "emoji": "🎯",
+    "example": "Fassen Sie die Kernaussage des Artikels in zwei Sätzen zusammen."
+  },
+  {
+    "level": "B2",
+    "topic": "Academic",
+    "de": "die Gegenüberstellung",
+    "en": "comparison / juxtaposition",
+    "emoji": "⚖️",
+    "example": "Eine Gegenüberstellung zeigt die Stärken beider Konzepte."
+  },
+  {
+    "level": "B2",
+    "topic": "Verbs",
+    "de": "verdeutlichen",
+    "en": "to clarify / illustrate",
+    "emoji": "💡",
+    "example": "Dieses Beispiel verdeutlicht den theoretischen Zusammenhang."
+  },
+  {
+    "level": "B2",
+    "topic": "Verbs",
+    "de": "zurückführen auf",
+    "en": "to attribute to",
+    "emoji": "🔍",
+    "example": "Der Rückgang lässt sich auf höhere Preise zurückführen."
+  },
+  {
+    "level": "B2",
+    "topic": "Verbs",
+    "de": "infrage stellen",
+    "en": "to call into question",
+    "emoji": "❓",
+    "example": "Neue Messungen stellen bisherige Annahmen infrage."
+  },
+  {
+    "level": "B2",
+    "topic": "Verbs",
+    "de": "bewältigen",
+    "en": "to cope with / overcome",
+    "emoji": "🏔️",
+    "example": "Gemeinsam lässt sich diese Herausforderung bewältigen."
   }
 ]
