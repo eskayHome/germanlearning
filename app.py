@@ -14,7 +14,7 @@ DATA_DIR = os.path.join(BASE, "data")
 STATIC_DIR = os.path.join(BASE, "static")
 
 LEVELS = ["A1", "A2", "B1", "B2"]
-SECTIONS = {"vocab", "reading", "listening", "writing", "speaking", "exams"}
+SECTIONS = {"vocab", "reading", "listening", "writing", "speaking", "grammar", "exams"}
 
 app = Flask(__name__, static_folder=STATIC_DIR, static_url_path="")
 
@@ -36,7 +36,7 @@ def health():
 
 @app.get("/api/levels")
 def levels():
-    return {"levels": LEVELS}
+    return jsonify(load("levels"))
 
 
 @app.get("/api/<section>")
@@ -44,6 +44,11 @@ def content(section):
     if section not in SECTIONS:
         abort(404)
     items = load(section)
+    # Optional "<section>_extra.json" files are appended automatically.
+    extra = os.path.join(DATA_DIR, f"{section}_extra.json")
+    if os.path.exists(extra):
+        with open(extra, encoding="utf-8") as f:
+            items = items + json.load(f)
     level = request.args.get("level")
     if level:
         if level not in LEVELS:

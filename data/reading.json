@@ -1,34 +1,10 @@
 [
-  {
-    "id": "r-a1-1", "level": "A1", "title": "Mein Tag",
-    "text": "Ich heiße Anna. Ich wohne in Berlin. Jeden Morgen trinke ich Kaffee und esse ein Brot. Um acht Uhr fahre ich mit dem Fahrrad zur Arbeit.",
-    "questions": [
-      {"q": "Wie heißt Anna?", "options": ["Anna", "Berta", "Lena"], "answer": 0},
-      {"q": "Wie fährt Anna zur Arbeit?", "options": ["mit dem Auto", "mit dem Zug", "mit dem Fahrrad"], "answer": 2}
-    ]
-  },
-  {
-    "id": "r-a2-1", "level": "A2", "title": "Einkaufen",
-    "text": "Am Samstag gehe ich zum Supermarkt. Ich brauche Milch, Eier und Äpfel. Der Supermarkt ist bis 20 Uhr geöffnet, also habe ich viel Zeit.",
-    "questions": [
-      {"q": "Wann geht die Person einkaufen?", "options": ["am Montag", "am Samstag", "am Sonntag"], "answer": 1},
-      {"q": "Bis wann ist der Supermarkt geöffnet?", "options": ["bis 18 Uhr", "bis 20 Uhr", "bis 22 Uhr"], "answer": 1}
-    ]
-  },
-  {
-    "id": "r-b1-1", "level": "B1", "title": "Homeoffice",
-    "text": "Viele Angestellte arbeiten heute zumindest teilweise von zu Hause. Befürworter sagen, dass sie Zeit auf dem Weg zur Arbeit sparen. Kritiker meinen, dass die Trennung von Beruf und Privatleben schwieriger wird.",
-    "questions": [
-      {"q": "Was ist ein Vorteil des Homeoffice laut Text?", "options": ["Man spart Fahrzeit", "Man verdient mehr", "Man hat keine Pausen"], "answer": 0},
-      {"q": "Was kritisieren die Gegner?", "options": ["zu wenig Kollegen", "schwierige Trennung von Beruf und Privatleben", "zu hohe Miete"], "answer": 1}
-    ]
-  },
-  {
-    "id": "r-b2-1", "level": "B2", "title": "Nachhaltig leben",
-    "text": "Immer mehr Menschen versuchen, ihren ökologischen Fußabdruck zu verringern. Dabei geht es nicht nur um den Verzicht auf Plastik, sondern auch um bewussten Konsum und die Wahl regionaler Produkte. Kritiker halten solche Einzelmaßnahmen jedoch für unzureichend, solange die Politik keine strukturellen Änderungen beschließt.",
-    "questions": [
-      {"q": "Was gehört laut Text zu nachhaltigem Verhalten?", "options": ["bewusster Konsum", "mehr Autofahren", "Fernreisen"], "answer": 0},
-      {"q": "Warum halten Kritiker Einzelmaßnahmen für unzureichend?", "options": ["Sie sind zu teuer.", "Die Politik ändert keine Strukturen.", "Sie sind verboten."], "answer": 1}
-    ]
-  }
+  {"id":"r-a1-1","level":"A1","title":"Mein Tag","text":"Ich heiße Anna. Ich wohne in Berlin. Jeden Morgen trinke ich Kaffee und esse ein Brot. Um acht Uhr fahre ich mit dem Fahrrad zur Arbeit.","questions":[{"q":"Wie heißt Anna?","options":["Anna","Berta","Lena"],"answer":0},{"q":"Wie fährt Anna zur Arbeit?","options":["mit dem Auto","mit dem Zug","mit dem Fahrrad"],"answer":2}]},
+  {"id":"r-a1-2","level":"A1","title":"Meine Familie","text":"Ich habe eine große Familie. Mein Vater ist Koch und meine Mutter ist Lehrerin. Ich habe einen Bruder und eine Schwester. Der Hund heißt Max.","questions":[{"q":"Was ist der Vater von Beruf?","options":["Lehrer","Koch","Arzt"],"answer":1},{"q":"Wie heißt der Hund?","options":["Max","Tom","Bello"],"answer":0}]},
+  {"id":"r-a2-1","level":"A2","title":"Einkaufen","text":"Am Samstag gehe ich zum Supermarkt. Ich brauche Milch, Eier und Äpfel. Der Supermarkt ist bis 20 Uhr geöffnet, also habe ich viel Zeit.","questions":[{"q":"Wann geht die Person einkaufen?","options":["am Montag","am Samstag","am Sonntag"],"answer":1},{"q":"Bis wann ist der Supermarkt geöffnet?","options":["bis 18 Uhr","bis 20 Uhr","bis 22 Uhr"],"answer":1}]},
+  {"id":"r-a2-2","level":"A2","title":"Wohnungsanzeige","text":"Schöne 2-Zimmer-Wohnung zu vermieten. 55 Quadratmeter, im dritten Stock, mit Balkon. Miete 650 Euro warm. Die Wohnung ist ab 1. Juli frei. Besichtigung nur nach Terminvereinbarung.","questions":[{"q":"Wie viele Zimmer hat die Wohnung?","options":["eins","zwei","drei"],"answer":1},{"q":"Was muss man tun, um die Wohnung zu sehen?","options":["einfach vorbeikommen","einen Termin machen","anrufen am Abend"],"answer":1}]},
+  {"id":"r-b1-1","level":"B1","title":"Homeoffice","text":"Viele Angestellte arbeiten heute zumindest teilweise von zu Hause. Befürworter sagen, dass sie Zeit auf dem Weg zur Arbeit sparen. Kritiker meinen, dass die Trennung von Beruf und Privatleben schwieriger wird.","questions":[{"q":"Was ist ein Vorteil des Homeoffice laut Text?","options":["Man spart Fahrzeit","Man verdient mehr","Man hat keine Pausen"],"answer":0},{"q":"Was kritisieren die Gegner?","options":["zu wenig Kollegen","schwierige Trennung von Beruf und Privatleben","zu hohe Miete"],"answer":1}]},
+  {"id":"r-b1-2","level":"B1","title":"Mülltrennung in der Stadt","text":"Seit dem letzten Jahr müssen alle Haushalte den Müll genauer trennen. Die Stadt hat neue Tonnen aufgestellt. Viele Bürger finden das anstrengend, doch die Recyclingquote ist deutlich gestiegen. Ein Sprecher erklärt, dass sich die Mühe langfristig lohnt.","questions":[{"q":"Was hat die Stadt gemacht?","options":["Sie hat Müllabfuhr abgeschafft.","Sie hat neue Tonnen aufgestellt.","Sie hat den Müll verbrannt."],"answer":1},{"q":"Was ist die Folge der Mülltrennung laut Text?","options":["Die Recyclingquote ist gestiegen.","Die Miete ist gesunken.","Es gibt weniger Bürger."],"answer":0}]},
+  {"id":"r-b2-1","level":"B2","title":"Nachhaltig leben","text":"Immer mehr Menschen versuchen, ihren ökologischen Fußabdruck zu verringern. Dabei geht es nicht nur um den Verzicht auf Plastik, sondern auch um bewussten Konsum und die Wahl regionaler Produkte. Kritiker halten solche Einzelmaßnahmen jedoch für unzureichend, solange die Politik keine strukturellen Änderungen beschließt.","questions":[{"q":"Was gehört laut Text zu nachhaltigem Verhalten?","options":["bewusster Konsum","mehr Autofahren","Fernreisen"],"answer":0},{"q":"Warum halten Kritiker Einzelmaßnahmen für unzureichend?","options":["Sie sind zu teuer.","Die Politik ändert keine Strukturen.","Sie sind verboten."],"answer":1}]},
+  {"id":"r-b2-2","level":"B2","title":"Der Fachkräftemangel","text":"Vielen Unternehmen fehlen qualifizierte Mitarbeiter. Die Ursache liegt zum Teil im demografischen Wandel, weil viele Beschäftigte in Rente gehen. Gleichzeitig wird diskutiert, ob Zuwanderung und Weiterbildung die Lücke schließen können. Einige Experten warnen jedoch davor, dass die Probleme nur kurzfristig gelöst würden, wenn Bildungssysteme nicht reformiert werden.","questions":[{"q":"Was ist eine Ursache des Fachkräftemangels?","options":["der demografische Wandel","zu viele Unternehmen","niedrige Löhne allein"],"answer":0},{"q":"Was warnen Experten?","options":["Die Lösung ist schon fertig.","Die Probleme würden nur kurzfristig gelöst.","Es gibt keine Probleme."],"answer":1}]}
 ]

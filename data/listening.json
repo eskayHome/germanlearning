@@ -1,34 +1,10 @@
 [
-  {
-    "id": "l-a1-1", "level": "A1", "title": "Am Bahnhof",
-    "transcript": "Entschuldigung, wann fährt der Zug nach München? Um zehn Uhr fünfzehn, von Gleis drei.",
-    "questions": [
-      {"q": "Wohin fährt der Zug?", "options": ["Hamburg", "München", "Köln"], "answer": 1},
-      {"q": "Von welchem Gleis?", "options": ["Gleis eins", "Gleis zwei", "Gleis drei"], "answer": 2}
-    ]
-  },
-  {
-    "id": "l-a2-1", "level": "A2", "title": "Termin beim Arzt",
-    "transcript": "Praxis Doktor Weber, guten Tag. Ihr Termin ist am Donnerstag um vierzehn Uhr. Bitte kommen Sie zehn Minuten früher.",
-    "questions": [
-      {"q": "Welcher Tag ist der Termin?", "options": ["Dienstag", "Donnerstag", "Freitag"], "answer": 1},
-      {"q": "Wann soll die Person kommen?", "options": ["pünktlich", "zehn Minuten früher", "zehn Minuten später"], "answer": 1}
-    ]
-  },
-  {
-    "id": "l-b1-1", "level": "B1", "title": "Wetterbericht",
-    "transcript": "Am Wochenende bleibt es im Norden meist trocken, im Süden sind Gewitter möglich. Die Temperaturen steigen auf bis zu 25 Grad, am Sonntag wird es aber deutlich kühler.",
-    "questions": [
-      {"q": "Wo sind Gewitter möglich?", "options": ["im Norden", "im Süden", "überall"], "answer": 1},
-      {"q": "Wie ist das Wetter am Sonntag?", "options": ["wärmer", "kühler", "gleich"], "answer": 1}
-    ]
-  },
-  {
-    "id": "l-b2-1", "level": "B2", "title": "Interview zur Energiewende",
-    "transcript": "Die Energiewende ist ein langfristiger Prozess. Zwar hat der Ausbau erneuerbarer Energien in den letzten Jahren stark zugenommen, doch die Speicherung des Stroms bleibt eine große Herausforderung.",
-    "questions": [
-      {"q": "Was wird als große Herausforderung genannt?", "options": ["die Kosten der Autos", "die Speicherung des Stroms", "der Ausbau von Straßen"], "answer": 1},
-      {"q": "Wie beschreibt die Sprecherin die Energiewende?", "options": ["als kurzfristig", "als langfristigen Prozess", "als abgeschlossen"], "answer": 1}
-    ]
-  }
+  {"id":"l-a1-1","level":"A1","title":"Am Bahnhof","transcript":"Entschuldigung, wann fährt der Zug nach München? Um zehn Uhr fünfzehn, von Gleis drei.","questions":[{"q":"Wohin fährt der Zug?","options":["Hamburg","München","Köln"],"answer":1},{"q":"Von welchem Gleis?","options":["Gleis eins","Gleis zwei","Gleis drei"],"answer":2}]},
+  {"id":"l-a1-2","level":"A1","title":"Im Café","transcript":"Guten Tag! Was möchten Sie? Ich nehme einen Kaffee und ein Stück Kuchen, bitte. Das macht vier Euro fünfzig.","questions":[{"q":"Was bestellt die Person?","options":["Tee und Brot","Kaffee und Kuchen","Wasser und Eis"],"answer":1},{"q":"Wie viel kostet es?","options":["vier Euro fünfzig","vierzehn Euro","vier Euro"],"answer":0}]},
+  {"id":"l-a2-1","level":"A2","title":"Termin beim Arzt","transcript":"Praxis Doktor Weber, guten Tag. Ihr Termin ist am Donnerstag um vierzehn Uhr. Bitte kommen Sie zehn Minuten früher.","questions":[{"q":"Welcher Tag ist der Termin?","options":["Dienstag","Donnerstag","Freitag"],"answer":1},{"q":"Wann soll die Person kommen?","options":["pünktlich","zehn Minuten früher","zehn Minuten später"],"answer":1}]},
+  {"id":"l-a2-2","level":"A2","title":"Durchsage im Zug","transcript":"Sehr geehrte Fahrgäste, der Zug nach Frankfurt hat heute etwa zwanzig Minuten Verspätung. Wir bitten um Entschuldigung. Der Anschlusszug wird angepasst.","questions":[{"q":"Wohin fährt der Zug?","options":["Frankfurt","Stuttgart","Dresden"],"answer":0},{"q":"Wie viel Verspätung hat der Zug?","options":["zehn Minuten","zwanzig Minuten","eine Stunde"],"answer":1}]},
+  {"id":"l-b1-1","level":"B1","title":"Wetterbericht","transcript":"Am Wochenende bleibt es im Norden meist trocken, im Süden sind Gewitter möglich. Die Temperaturen steigen auf bis zu 25 Grad, am Sonntag wird es aber deutlich kühler.","questions":[{"q":"Wo sind Gewitter möglich?","options":["im Norden","im Süden","überall"],"answer":1},{"q":"Wie ist das Wetter am Sonntag?","options":["wärmer","kühler","gleich"],"answer":1}]},
+  {"id":"l-b1-2","level":"B1","title":"Interview mit einer Bäckerin","transcript":"Seit fünf Jahren betreibe ich meine Bäckerei. Am Anfang war es schwer, weil ich viele Stunden arbeiten musste. Heute habe ich zwei Angestellte und die Kunden kommen gern. Mein Tipp: Man sollte früh anfangen und immer auf die Qualität achten.","questions":[{"q":"Wie lange betreibt die Bäckerin das Geschäft?","options":["zwei Jahre","fünf Jahre","zehn Jahre"],"answer":1},{"q":"Was ist ihr Tipp?","options":["Man sollte spät anfangen.","Man sollte auf Qualität achten.","Man sollte keine Kunden haben."],"answer":1}]},
+  {"id":"l-b2-1","level":"B2","title":"Interview zur Energiewende","transcript":"Die Energiewende ist ein langfristiger Prozess. Zwar hat der Ausbau erneuerbarer Energien in den letzten Jahren stark zugenommen, doch die Speicherung des Stroms bleibt eine große Herausforderung.","questions":[{"q":"Was wird als große Herausforderung genannt?","options":["die Kosten der Autos","die Speicherung des Stroms","der Ausbau von Straßen"],"answer":1},{"q":"Wie beschreibt die Sprecherin die Energiewende?","options":["als kurzfristig","als langfristigen Prozess","als abgeschlossen"],"answer":1}]},
+  {"id":"l-b2-2","level":"B2","title":"Podcast über Lernen mit KI","transcript":"Viele Schüler nutzen heute Sprachmodelle zum Lernen. Der Vorteil liegt auf der Hand: Man bekommt sofort Erklärungen. Allerdings warnen Pädagogen davor, dass man das eigene Denken nicht auslagern sollte. Wer sich Lösungen einfach vorlesen lässt, lernt wenig dazu.","questions":[{"q":"Was ist laut Text der Vorteil von KI beim Lernen?","options":["Man bekommt sofort Erklärungen.","Man muss nicht lernen.","Man bezahlt nichts."],"answer":0},{"q":"Wovor warnen Pädagogen?","options":["vor Erklärungen","davor, das eigene Denken auszulagern","vor Schulen"],"answer":1}]}
 ]

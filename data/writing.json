@@ -1,26 +1,10 @@
 [
-  {
-    "id": "w-a1-1", "level": "A1", "formal": false, "min_words": 15,
-    "prompt": "Schreiben Sie eine kurze Nachricht an einen Freund: Stellen Sie sich vor und sagen Sie, wo Sie wohnen.",
-    "must_include": ["ich heiße", "ich wohne"],
-    "model_answer": "Hallo Tom, ich heiße Lisa. Ich wohne in Köln mit meiner Familie. Ich arbeite in einem Café. Bis bald, Lisa."
-  },
-  {
-    "id": "w-a2-1", "level": "A2", "formal": true, "min_words": 30,
-    "prompt": "Sie möchten einen Termin bei Herrn Schmidt verschieben. Schreiben Sie eine kurze E-Mail.",
-    "must_include": ["Termin", "Uhrzeit", "Danke"],
-    "model_answer": "Sehr geehrter Herr Schmidt, leider kann ich unseren Termin am Montag nicht wahrnehmen. Könnten wir den Termin auf Dienstag verschieben? Ich wäre um 10 Uhr am besten. Vielen Dank für Ihr Verständnis. Mit freundlichen Grüßen, Maria Müller."
-  },
-  {
-    "id": "w-b1-1", "level": "B1", "formal": false, "min_words": 80,
-    "prompt": "Ihr Freund fragt nach Ihrer Meinung: Sollte man in der Stadt mehr Fahrradwege bauen? Schreiben Sie einen Brief mit Ihrer Meinung, mindestens zwei Argumenten und einem Beispiel.",
-    "must_include": ["meine Meinung", "Argument", "zum Beispiel"],
-    "model_answer": "Lieber Jonas, ich finde, dass wir mehr Fahrradwege bauen sollten. Meine Meinung ist klar: Radfahren ist gesund und schont die Umwelt. Ein wichtiges Argument ist die Sicherheit, denn viele Menschen fahren nur dann mit dem Rad, wenn die Wege getrennt sind. Zum Beispiel in Kopenhagen zeigt sich, wie viel besser der Verkehr funktioniert. Außerdem sparen die Menschen Geld. Viele Grüße, Anna."
-  },
-  {
-    "id": "w-b2-1", "level": "B2", "formal": true, "min_words": 150,
-    "prompt": "Schreiben Sie einen Leserbrief an eine Zeitung zum Thema 'Digitale Medien in der Schule'. Nennen Sie Vor- und Nachteile und machen Sie einen eigenen Vorschlag.",
-    "must_include": ["einerseits", "andererseits", "Vorschlag"],
-    "model_answer": "Sehr geehrte Redaktion, das Thema digitale Medien in der Schule beschäftigt viele Eltern und Lehrkräfte. Einerseits ermöglichen Tablets und Lernprogramme einen individuellen Zugang zum Wissen. Andererseits lenken Geräte leicht ab, und die direkte Begegnung zwischen Lehrer und Schüler darf nicht verloren gehen. Mein Vorschlag lautet daher, digitale Werkzeuge gezielt und mit klaren Regeln einzusetzen. Mit freundlichen Grüßen, Peter Klein."
-  }
+  {"id":"w-a1-1","level":"A1","formal":false,"min_words":15,"prompt":"Schreiben Sie eine kurze Nachricht an einen Freund: Stellen Sie sich vor und sagen Sie, wo Sie wohnen.","must_include":["ich heiße","ich wohne"],"model_answer":"Hallo Tom, ich heiße Lisa. Ich wohne in Köln mit meiner Familie. Ich arbeite in einem Café. Bis bald, Lisa."},
+  {"id":"w-a1-2","level":"A1","formal":true,"min_words":15,"prompt":"Füllen Sie eine kurze Anmeldung aus: Schreiben Sie Ihren Namen, Ihr Alter und Ihre Telefonnummer in einem kurzen Text.","must_include":["ich heiße","ich bin","telefon"],"model_answer":"Ich heiße Maria Schmidt. Ich bin 34 Jahre alt. Meine Telefonnummer ist 0171 2345678."},
+  {"id":"w-a2-1","level":"A2","formal":true,"min_words":30,"prompt":"Sie möchten einen Termin bei Herrn Schmidt verschieben. Schreiben Sie eine kurze E-Mail.","must_include":["Termin","Uhr","Verständnis"],"model_answer":"Sehr geehrter Herr Schmidt, leider kann ich unseren Termin am Montag nicht wahrnehmen. Könnten wir den Termin auf Dienstag verschieben? Ich wäre um 10 Uhr am besten. Vielen Dank für Ihr Verständnis. Mit freundlichen Grüßen, Maria Müller."},
+  {"id":"w-a2-2","level":"A2","formal":false,"min_words":30,"prompt":"Schreiben Sie an Ihre Freundin eine Postkarte aus dem Urlaub. Erzählen Sie, was Sie gemacht haben.","must_include":["habe","bin","Wetter"],"model_answer":"Liebe Sofia, wir sind seit drei Tagen am Meer. Gestern habe ich am Strand gelesen und wir sind mit dem Boot gefahren. Das Wetter ist super, nur abends ist es etwas kühl. Viele Grüße, Jan."},
+  {"id":"w-b1-1","level":"B1","formal":false,"min_words":80,"prompt":"Ihr Freund fragt nach Ihrer Meinung: Sollte man in der Stadt mehr Fahrradwege bauen? Schreiben Sie einen Brief mit Ihrer Meinung, mindestens zwei Argumenten und einem Beispiel.","must_include":["meine Meinung","Argument","zum Beispiel"],"model_answer":"Lieber Jonas, ich finde, dass wir mehr Fahrradwege bauen sollten. Meine Meinung ist klar: Radfahren ist gesund und schont die Umwelt. Ein wichtiges Argument ist die Sicherheit, denn viele Menschen fahren nur dann mit dem Rad, wenn die Wege getrennt sind. Zum Beispiel in Kopenhagen zeigt sich, wie viel besser der Verkehr funktioniert. Außerdem sparen die Menschen Geld. Viele Grüße, Anna."},
+  {"id":"w-b1-2","level":"B1","formal":true,"min_words":80,"prompt":"Sie möchten eine Wohnung mieten. Schreiben Sie eine E-Mail an den Vermieter: Stellen Sie sich vor, nennen Sie einen Grund für Ihr Interesse und fragen Sie nach einem Besichtigungstermin.","must_include":["Sehr geehrte","besichtig","Grund"],"model_answer":"Sehr geehrte Damen und Herren, ich interessiere mich für Ihre Wohnung in der Hauptstraße. Ich arbeite seit zwei Jahren als Ingenieur in der Stadt und suche eine ruhige Wohnung in der Nähe meines Büros. Ich wäre sehr daran interessiert, die Wohnung zu besichtigen. Wann hätten Sie diese Woche einen Termin frei? Mit freundlichen Grüßen, Thomas Berg."},
+  {"id":"w-b2-1","level":"B2","formal":true,"min_words":150,"prompt":"Schreiben Sie einen Leserbrief an eine Zeitung zum Thema 'Digitale Medien in der Schule'. Nennen Sie Vor- und Nachteile und machen Sie einen eigenen Vorschlag.","must_include":["einerseits","andererseits","Vorschlag"],"model_answer":"Sehr geehrte Redaktion, das Thema digitale Medien in der Schule beschäftigt viele Eltern und Lehrkräfte. Einerseits ermöglichen Tablets und Lernprogramme einen individuellen Zugang zum Wissen. Andererseits lenken Geräte leicht ab, und die direkte Begegnung zwischen Lehrer und Schüler darf nicht verloren gehen. Mein Vorschlag lautet daher, digitale Werkzeuge gezielt und mit klaren Regeln einzusetzen. Mit freundlichen Grüßen, Peter Klein."},
+  {"id":"w-b2-2","level":"B2","formal":true,"min_words":150,"prompt":"Ihr Unternehmen plant, die Arbeitszeit auf vier Tage pro Woche zu verkürzen. Schreiben Sie eine Stellungnahme: Nennen Sie Chancen und Risiken und begründen Sie Ihre Empfehlung.","must_include":["Chance","Risiko","empfehle"],"model_answer":"Sehr geehrte Damen und Herren, die geplante Verkürzung der Arbeitszeit auf vier Tage bietet klare Chancen. Mitarbeiter gewinnen Freizeit, was die Zufriedenheit und die Gesundheit fördern kann. Ein Risiko besteht jedoch darin, dass Aufgaben in kürzerer Zeit erledigt werden müssen. Daher empfehle ich eine Testphase von sechs Monaten mit klaren Zielen. Mit freundlichen Grüßen, Sabine Hoffmann."}
 ]

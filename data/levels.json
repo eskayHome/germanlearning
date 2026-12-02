@@ -1,0 +1,66 @@
+[
+  {
+    "code": "A1",
+    "title": "Beginner: first steps",
+    "summary": "Introduce yourself, handle basic shopping, directions and daily routines.",
+    "hours": "approx. 80–100 study hours",
+    "vocab": "approx. 500 words",
+    "exams": "Goethe Start Deutsch 1, telc A1",
+    "can_do": [
+      "Introduce yourself and others with name, origin and address",
+      "Understand very simple questions and announcements",
+      "Order food and ask prices in a shop",
+      "Write a short postcard or form with personal data"
+    ],
+    "grammar": ["Present tense (regular and irregular verbs)", "Articles der / die / das", "Word order: verb in second position", "Simple negation with nicht / kein"],
+    "plan": ["Memory cards: 10 new words a day, say each one aloud", "Listen to one short dialogue and answer the questions", "Write 3–4 sentences about your day", "Practise one speaking prompt with a partner or out loud"]
+  },
+  {
+    "code": "A2",
+    "title": "Elementary: everyday life",
+    "summary": "Talk about the past, plans and health, and handle appointments and letters.",
+    "hours": "approx. 180–200 study hours",
+    "vocab": "approx. 1000 words",
+    "exams": "Goethe Start Deutsch 2, telc A2",
+    "can_do": [
+      "Talk about past events with the Perfekt tense",
+      "Make appointments and phone calls for simple matters",
+      "Understand the main points of short announcements and texts",
+      "Write a short formal or informal letter or e-mail"
+    ],
+    "grammar": ["Perfekt tense (habe / bin + Partizip II)", "Modal verbs: können, müssen, wollen, sollen", "Accusative and dative cases", "Connectors: weil, dass, wenn"],
+    "plan": ["Memory cards: 15 words a day, with picture and example sentence", "Read one short text and answer the questions", "Write a short e-mail using the writing checker", "Practise past-tense sentences out loud"]
+  },
+  {
+    "code": "B1",
+    "title": "Intermediate: independence",
+    "summary": "Handle most situations while travelling or working, give opinions and describe experiences.",
+    "hours": "approx. 350–400 study hours",
+    "vocab": "approx. 2000 words",
+    "exams": "Goethe-Zertifikat B1, telc B1 (Zertifikat Deutsch)",
+    "can_do": [
+      "Follow the main points of clear standard speech on familiar topics",
+      "Describe experiences, plans and reasons",
+      "Give and justify your opinion in a discussion",
+      "Write a personal letter or opinion text with arguments"
+    ],
+    "grammar": ["Subordinate clauses: dass, ob, obwohl, damit", "Genitive case (basics)", "Passive present (Vorgangspassiv)", "Konjunktiv II for wishes and polite requests"],
+    "plan": ["Memory cards: review old words, add 10 new ones with context", "Listen to an interview and summarise it in German", "Write an opinion text with two arguments and one example", "Give a 1-minute spoken opinion and record it"]
+  },
+  {
+    "code": "B2",
+    "title": "Upper intermediate: fluency",
+    "summary": "Follow complex texts and talks, argue clearly, and write detailed formal texts.",
+    "hours": "approx. 500–600 study hours",
+    "vocab": "approx. 4000 words",
+    "exams": "Goethe-Zertifikat B2, telc B2",
+    "can_do": [
+      "Understand the main content of complex texts and news",
+      "Argue for and against a position with examples",
+      "Speak spontaneously with good fluency on many topics",
+      "Write an argumentative essay or formal letter"
+    ],
+    "grammar": ["Konjunktiv I and II in reported speech", "Passive with modal verbs", "Relative clauses in all cases", "Connectors: einerseits / andererseits, trotzdem, infolgedessen"],
+    "plan": ["Memory cards: learn words in context, not in isolation", "Read a complex article and note the key arguments", "Write an argumentative essay of 150+ words", "Prepare and deliver a 3-minute presentation"]
+  }
+]
