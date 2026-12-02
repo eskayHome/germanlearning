@@ -1,0 +1,8 @@
+[
+  {"id": "s-a1-1", "level": "A1", "prompt": "Stellen Sie sich vor: Wie heißen Sie und woher kommen Sie?", "model_answer": "Ich heiße Sara und ich komme aus Spanien.", "tip": "Use 'Ich heiße' and 'Ich komme aus'."},
+  {"id": "s-a1-2", "level": "A1", "prompt": "Sagen Sie, was Sie zum Frühstück essen.", "model_answer": "Zum Frühstück esse ich Brot und trinke Kaffee.", "tip": "Verb is always in second position."},
+  {"id": "s-a2-1", "level": "A2", "prompt": "Erzählen Sie: Was haben Sie am Wochenende gemacht?", "model_answer": "Am Wochenende habe ich meine Freunde besucht und wir sind ins Kino gegangen.", "tip": "Use the Perfekt tense: habe/bin + Partizip II."},
+  {"id": "s-a2-2", "level": "A2", "prompt": "Sie sind beim Arzt. Beschreiben Sie Ihre Beschwerden.", "model_answer": "Ich habe seit zwei Tagen Kopfschmerzen und ich fühle mich müde.", "tip": "Use 'seit' with the present tense for ongoing states."},
+  {"id": "s-b1-1", "level": "B1", "prompt": "Beschreiben Sie Vor- und Nachteile von Homeoffice.", "model_answer": "Ein Vorteil ist, dass man Zeit spart, weil der Arbeitsweg wegfällt. Ein Nachteil ist, dass die Grenze zwischen Arbeit und Freizeit verschwimmt.", "tip": "Use connectors like 'einerseits', 'außerdem', 'allerdings'."},
+  {"id": "s-b2-1", "level": "B2", "prompt": "Nehmen Sie Stellung: Sollte Autofahren in Innenstädten verboten werden?", "model_answer": "Ich bin der Meinung, dass man Autos in Innenstädten stark einschränken sollte, weil die Luftqualität sonst leidet. Allerdings müssen Alternativen wie der öffentliche Nahverkehr zuerst gut ausgebaut werden.", "tip": "Use Konjunktiv and argumentative connectors such as 'allerdings' and 'zuerst'."}
+]

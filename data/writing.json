@@ -1,0 +1,26 @@
+[
+  {
+    "id": "w-a1-1", "level": "A1", "formal": false, "min_words": 15,
+    "prompt": "Schreiben Sie eine kurze Nachricht an einen Freund: Stellen Sie sich vor und sagen Sie, wo Sie wohnen.",
+    "must_include": ["ich heiße", "ich wohne"],
+    "model_answer": "Hallo Tom, ich heiße Lisa. Ich wohne in Köln mit meiner Familie. Ich arbeite in einem Café. Bis bald, Lisa."
+  },
+  {
+    "id": "w-a2-1", "level": "A2", "formal": true, "min_words": 30,
+    "prompt": "Sie möchten einen Termin bei Herrn Schmidt verschieben. Schreiben Sie eine kurze E-Mail.",
+    "must_include": ["Termin", "Uhrzeit", "Danke"],
+    "model_answer": "Sehr geehrter Herr Schmidt, leider kann ich unseren Termin am Montag nicht wahrnehmen. Könnten wir den Termin auf Dienstag verschieben? Ich wäre um 10 Uhr am besten. Vielen Dank für Ihr Verständnis. Mit freundlichen Grüßen, Maria Müller."
+  },
+  {
+    "id": "w-b1-1", "level": "B1", "formal": false, "min_words": 80,
+    "prompt": "Ihr Freund fragt nach Ihrer Meinung: Sollte man in der Stadt mehr Fahrradwege bauen? Schreiben Sie einen Brief mit Ihrer Meinung, mindestens zwei Argumenten und einem Beispiel.",
+    "must_include": ["meine Meinung", "Argument", "zum Beispiel"],
+    "model_answer": "Lieber Jonas, ich finde, dass wir mehr Fahrradwege bauen sollten. Meine Meinung ist klar: Radfahren ist gesund und schont die Umwelt. Ein wichtiges Argument ist die Sicherheit, denn viele Menschen fahren nur dann mit dem Rad, wenn die Wege getrennt sind. Zum Beispiel in Kopenhagen zeigt sich, wie viel besser der Verkehr funktioniert. Außerdem sparen die Menschen Geld. Viele Grüße, Anna."
+  },
+  {
+    "id": "w-b2-1", "level": "B2", "formal": true, "min_words": 150,
+    "prompt": "Schreiben Sie einen Leserbrief an eine Zeitung zum Thema 'Digitale Medien in der Schule'. Nennen Sie Vor- und Nachteile und machen Sie einen eigenen Vorschlag.",
+    "must_include": ["einerseits", "andererseits", "Vorschlag"],
+    "model_answer": "Sehr geehrte Redaktion, das Thema digitale Medien in der Schule beschäftigt viele Eltern und Lehrkräfte. Einerseits ermöglichen Tablets und Lernprogramme einen individuellen Zugang zum Wissen. Andererseits lenken Geräte leicht ab, und die direkte Begegnung zwischen Lehrer und Schüler darf nicht verloren gehen. Mein Vorschlag lautet daher, digitale Werkzeuge gezielt und mit klaren Regeln einzusetzen. Mit freundlichen Grüßen, Peter Klein."
+  }
+]

@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Deutsch A1–B2</title>
+<style>
+:root { color-scheme: light; --bg:#f7f5ef; --card:#fff; --ink:#222; --accent:#c0392b; --gold:#f1c40f; --ok:#27ae60; --bad:#e74c3c; }
+* { box-sizing: border-box; }
+body { margin:0; font-family: system-ui, sans-serif; background:var(--bg); color:var(--ink); }
+header { background:#222; color:#fff; padding:12px 16px; display:flex; flex-wrap:wrap; gap:8px; align-items:center; justify-content:space-between; }
+header h1 { font-size:20px; margin:0; }
+nav button, .lvl button { margin:2px; padding:8px 12px; border:0; border-radius:6px; cursor:pointer; background:#444; color:#fff; font-size:15px; }
+nav button.active, .lvl button.active { background:var(--gold); color:#222; }
+main { max-width:800px; margin:0 auto; padding:16px; }
+.panel { background:var(--card); border-radius:10px; padding:16px; box-shadow:0 1px 3px rgba(0,0,0,.1); margin-bottom:16px; }
+.flip { perspective:800px; height:200px; cursor:pointer; margin:12px 0; }
+.flip-inner { position:relative; width:100%; height:100%; transition:transform .5s; transform-style:preserve-3d; }
+.flip.show .flip-inner { transform:rotateY(180deg); }
+.face { position:absolute; inset:0; backface-visibility:hidden; border-radius:12px; display:flex; flex-direction:column; align-items:center; justify-content:center; padding:12px; text-align:center; }
+.front { background:#fff8e1; border:3px solid var(--gold); }
+.back { background:#e8f6ff; border:3px solid #3498db; transform:rotateY(180deg); }
+.emoji { font-size:72px; line-height:1; }
+.big { font-size:28px; font-weight:bold; }
+.hint { color:#666; font-size:14px; margin-top:6px; }
+.row { display:flex; gap:8px; flex-wrap:wrap; }
+.btn { padding:10px 16px; border:0; border-radius:6px; background:var(--accent); color:#fff; font-size:15px; cursor:pointer; }
+.btn.alt { background:#555; }
+.opt { display:block; width:100%; text-align:left; margin:6px 0; padding:10px; border:2px solid #ccc; border-radius:6px; background:#fff; font-size:16px; cursor:pointer; }
+.opt.right { border-color:var(--ok); background:#eafaf1; }
+.opt.wrong { border-color:var(--bad); background:#fdecea; }
+textarea { width:100%; min-height:140px; font-size:16px; padding:8px; border-radius:6px; border:1px solid #bbb; }
+.tip { color:#555; font-style:italic; }
+.ok { color:var(--ok); font-weight:bold; } .bad { color:var(--bad); }
+.small { font-size:13px; color:#666; }
+</style>
+</head>
+<body>
+<header>
+  <h1>🇩🇪 Deutsch A1–B2</h1>
+  <div class="lvl" id="levels"></div>
+</header>
+<nav style="padding:8px 16px;background:#333;">
+  <button data-s="cards">🃏 Memory cards</button>
+  <button data-s="reading">📖 Reading</button>
+  <button data-s="listening">🎧 Listening</button>
+  <button data-s="writing">✍️ Writing</button>
+  <button data-s="speaking">🗣️ Speaking</button>
+  <button data-s="exams">🎓 Goethe / telc</button>
+</nav>
+<main id="app"><p>Loading…</p></main>
+
+<script>
+const state = { level: "A1", section: "cards", cache: {} };
+const $ = (s) => document.querySelector(s);
+const esc = (t) => String(t).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"})[c]);
+
+async function data(section) {
+  if (!state.cache[section]) {
+    const r = await fetch(`/api/${section}`);
+    state.cache[section] = await r.json();
+  }
+  return state.cache[section];
+}
+
+function renderLevels() {
+  const levels = ["A1", "A2", "B1", "B2"];
+  $("#levels").innerHTML = levels.map(l =>
+    `<button class="${l === state.level ? "active" : ""}" data-l="${l}">${l}</button>`).join("");
+}
+
+function setActive() {
+  document.querySelectorAll("nav button").forEach(b => b.classList.toggle("active", b.dataset.s === state.section));
+}
+
+document.addEventListener("click", (e) => {
+  const lv = e.target.closest("[data-l]");
+  if (lv) { state.level = lv.dataset.l; renderLevels(); render(); return; }
+  const sn = e.target.closest("nav [data-s]");
+  if (sn) { state.section = sn.dataset.s; setActive(); render(); }
+});
+
+async function render() {
+  const app = $("#app");
+  app.innerHTML = "<p>Loading…</p>";
+  const fn = { cards: cards, reading: reading, listening: listening, writing: writing, speaking: speaking, exams: exams }[state.section];
+  await fn(app);
+}
+
+/* ---------- Memory cards: picture + word, flip to reveal ---------- */
+let deck = [], idx = 0;
+async function cards(app) {
+  const all = await data("vocab");
+  deck = all.filter(v => v.level === state.level);
+  idx = 0;
+  drawCard(app);
+}
+function drawCard(app) {
+  if (!deck.length) { app.innerHTML = `<div class="panel">No cards for this level yet.</div>`; return; }
+  const c = deck[idx];
+  app.innerHTML = `
+    <div class="panel">
+      <div class="small">${esc(c.topic)} · card ${idx + 1} / ${deck.length}</div>
+      <div class="flip" id="flip">
+        <div class="flip-inner">
+          <div class="face front"><div class="emoji">${esc(c.emoji)}</div><div class="hint">Tap to reveal</div></div>
+          <div class="face back"><div class="big">${esc(c.de)}</div><div>${esc(c.en)}</div><div class="hint">${esc(c.example)}</div></div>
+        </div>
+      </div>
+      <div class="row">
+        <button class="btn alt" id="prev">◀ Prev</button>
+        <button class="btn alt" id="shuffle">🔀 Shuffle</button>
+        <button class="btn" id="next">Next ▶</button>
+      </div>
+      <p class="small">Tip: say the word aloud while you look at the picture. The picture links the German word to a memory.</p>
+    </div>`;
+  $("#flip").onclick = () => $("#flip").classList.toggle("show");
+  $("#prev").onclick = () => { idx = (idx - 1 + deck.length) % deck.length; drawCard(app); };
+  $("#next").onclick = () => { idx = (idx + 1) % deck.length; drawCard(app); };
+  $("#shuffle").onclick = () => { deck.sort(() => Math.random() - 0.5); idx = 0; drawCard(app); };
+}
+
+/* ---------- Reading ---------- */
+async function reading(app) {
+  const items = (await data("reading")).filter(i => i.level === state.level);
+  if (!items.length) { app.innerHTML = `<div class="panel">No texts for this level yet.</div>`; return; }
+  app.innerHTML = items.map((t, n) => `
+    <div class="panel" data-id="${t.id}">
+      <h3>${esc(t.title)}</h3><p>${esc(t.text)}</p>
+      ${t.questions.map((q, qi) => `
+        <div><b>${esc(q.q)}</b>
+        ${q.options.map((o, oi) => `<button class="opt" data-q="${n}-${qi}" data-o="${oi}" data-a="${q.answer}">${esc(o)}</button>`).join("")}
+        </div>`).join("")}
+    </div>`).join("");
+  wireQuiz(app);
+}
+
+/* ---------- Listening: browser text-to-speech reads the transcript ---------- */
+async function listening(app) {
+  const items = (await data("listening")).filter(i => i.level === state.level);
+  if (!items.length) { app.innerHTML = `<div class="panel">No audio exercises for this level yet.</div>`; return; }
+  app.innerHTML = items.map((t, n) => `
+    <div class="panel">
+      <h3>${esc(t.title)}</h3>
+      <div class="row"><button class="btn" data-speak="${n}">🔊 Play</button><button class="btn alt" data-show="${n}">Show transcript</button></div>
+      <p class="small" id="tr-${n}" style="display:none">${esc(t.transcript)}</p>
+      ${t.questions.map((q, qi) => `
+        <div><b>${esc(q.q)}</b>
+        ${q.options.map((o, oi) => `<button class="opt" data-q="${n}-${qi}" data-o="${oi}" data-a="${q.answer}">${esc(o)}</button>`).join("")}
+        </div>`).join("")}
+    </div>`).join("");
+  app.querySelectorAll("[data-speak]").forEach(b => b.onclick = () => speak(items[b.dataset.speak].transcript));
+  app.querySelectorAll("[data-show]").forEach(b => b.onclick = () => { const p = $("#tr-" + b.dataset.show); p.style.display = p.style.display === "none" ? "block" : "none"; });
+  wireQuiz(app);
+}
+function speak(text) {
+  if (!("speechSynthesis" in window)) return alert("Text-to-speech not supported in this browser.");
+  const u = new SpeechSynthesisUtterance(text);
+  u.lang = "de-DE"; u.rate = 0.85;
+  speechSynthesis.cancel(); speechSynthesis.speak(u);
+}
+
+/* ---------- Quiz wiring shared by reading and listening ---------- */
+function wireQuiz(app) {
+  app.querySelectorAll(".opt").forEach(b => b.onclick = () => {
+    const group = app.querySelectorAll(`[data-q="${b.dataset.q}"]`);
+    if ([...group].some(x => x.classList.contains("right") || x.classList.contains("wrong"))) return;
+    const correct = b.dataset.a === b.dataset.o;
+    b.classList.add(correct ? "right" : "wrong");
+    if (!correct) group[+b.dataset.a].classList.add("right");
+  });
+}
+
+/* ---------- Writing: local checker via /api/check-writing ---------- */
+async function writing(app) {
+  const items = (await data("writing")).filter(i => i.level === state.level);
+  if (!items.length) { app.innerHTML = `<div class="panel">No writing tasks for this level yet.</div>`; return; }
+  const t = items[0];
+  app.innerHTML = `
+    <div class="panel">
+      <h3>Schreiben (${esc(state.level)})</h3>
+      <p>${esc(t.prompt)}</p>
+      <p class="small">Minimum ${t.min_words} words. ${t.formal ? "Formal (Sie)." : "Informal (du)."}</p>
+      <textarea id="wtext" placeholder="Schreiben Sie hier…"></textarea>
+      <div class="row"><button class="btn" id="check">Check my text</button><button class="btn alt" id="model">Show model answer</button></div>
+      <div id="wres"></div>
+    </div>`;
+  $("#check").onclick = async () => {
+    const r = await fetch("/api/check-writing", { method: "POST", headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ id: t.id, text: $("#wtext").value }) });
+    const d = await r.json();
+    $("#wres").innerHTML = `<p>Words: ${d.word_count} / ${d.min_words}</p>
+      <p class="${d.passed ? "ok" : "bad"}">${d.passed ? "Looks complete ✔" : "Needs work"}</p>
+      ${d.tips.map(x => `<p class="tip">• ${esc(x)}</p>`).join("")}`;
+  };
+  $("#model").onclick = () => { $("#wres").innerHTML = `<p><b>Model answer:</b> ${esc(t.model_answer)}</p>`; };
+}
+
+/* ---------- Speaking: practice prompts, optional browser speech recognition ---------- */
+async function speaking(app) {
+  const items = (await data("speaking")).filter(i => i.level === state.level);
+  if (!items.length) { app.innerHTML = `<div class="panel">No speaking prompts for this level yet.</div>`; return; }
+  let i = 0;
+  const SR = window.SpeechRecognition || window.webkitSpeechRecognition;
+  const draw = () => {
+    const s = items[i];
+    app.innerHTML = `
+      <div class="panel">
+        <h3>Sprechen (${esc(state.level)}) · ${i + 1}/${items.length}</h3>
+        <p><b>${esc(s.prompt)}</b></p>
+        <p class="tip">${esc(s.tip)}</p>
+        <div class="row">
+          <button class="btn alt" id="listen">🔊 Hear model</button>
+          <button class="btn" id="rec">🎤 Speak</button>
+          <button class="btn alt" id="reveal">Show answer</button>
+          <button class="btn alt" id="nx">Next ▶</button>
+        </div>
+        <p id="heard" class="small"></p>
+        <p id="ans" style="display:none"><b>Model:</b> ${esc(s.model_answer)}</p>
+        <p class="small">${SR ? "" : "Speech recognition needs Chrome or Edge; you can still practise out loud and compare with the model."}</p>
+      </div>`;
+    $("#listen").onclick = () => speak(s.model_answer);
+    $("#reveal").onclick = () => { $("#ans").style.display = "block"; };
+    $("#nx").onclick = () => { i = (i + 1) % items.length; draw(); };
+    $("#rec").onclick = () => {
+      if (!SR) return alert("Speech recognition not available in this browser.");
+      const r = new SR(); r.lang = "de-DE";
+      r.onresult = (ev) => { $("#heard").textContent = "You said: " + ev.results[0][0].transcript; };
+      r.onerror = () => { $("#heard").textContent = "Could not hear you, try again."; };
+      r.start();
+    };
+  };
+  draw();
+}
+
+/* ---------- Exams info ---------- */
+async function exams(app) {
+  const items = (await data("exams")).filter(i => i.level === state.level);
+  app.innerHTML = items.map(e => `
+    <div class="panel"><h3>${esc(e.name)}</h3>
+      <ul>${e.sections.map(s => `<li><b>${esc(s.skill)}:</b> ${esc(s.focus)}</li>`).join("")}</ul>
+      <p class="small">${esc(e.note)}</p></div>`).join("") || `<div class="panel">No info yet.</div>`;
+}
+
+renderLevels();
+render();
+</script>
+</body>
+</html>

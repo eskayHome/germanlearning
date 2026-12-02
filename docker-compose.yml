@@ -1,0 +1,6 @@
+services:
+  german:
+    image: ghcr.io/eskayhome/german-app:latest
+    restart: unless-stopped
+    ports:
+      - "8000:8000"

@@ -1,0 +1,34 @@
+[
+  {
+    "id": "l-a1-1", "level": "A1", "title": "Am Bahnhof",
+    "transcript": "Entschuldigung, wann fährt der Zug nach München? Um zehn Uhr fünfzehn, von Gleis drei.",
+    "questions": [
+      {"q": "Wohin fährt der Zug?", "options": ["Hamburg", "München", "Köln"], "answer": 1},
+      {"q": "Von welchem Gleis?", "options": ["Gleis eins", "Gleis zwei", "Gleis drei"], "answer": 2}
+    ]
+  },
+  {
+    "id": "l-a2-1", "level": "A2", "title": "Termin beim Arzt",
+    "transcript": "Praxis Doktor Weber, guten Tag. Ihr Termin ist am Donnerstag um vierzehn Uhr. Bitte kommen Sie zehn Minuten früher.",
+    "questions": [
+      {"q": "Welcher Tag ist der Termin?", "options": ["Dienstag", "Donnerstag", "Freitag"], "answer": 1},
+      {"q": "Wann soll die Person kommen?", "options": ["pünktlich", "zehn Minuten früher", "zehn Minuten später"], "answer": 1}
+    ]
+  },
+  {
+    "id": "l-b1-1", "level": "B1", "title": "Wetterbericht",
+    "transcript": "Am Wochenende bleibt es im Norden meist trocken, im Süden sind Gewitter möglich. Die Temperaturen steigen auf bis zu 25 Grad, am Sonntag wird es aber deutlich kühler.",
+    "questions": [
+      {"q": "Wo sind Gewitter möglich?", "options": ["im Norden", "im Süden", "überall"], "answer": 1},
+      {"q": "Wie ist das Wetter am Sonntag?", "options": ["wärmer", "kühler", "gleich"], "answer": 1}
+    ]
+  },
+  {
+    "id": "l-b2-1", "level": "B2", "title": "Interview zur Energiewende",
+    "transcript": "Die Energiewende ist ein langfristiger Prozess. Zwar hat der Ausbau erneuerbarer Energien in den letzten Jahren stark zugenommen, doch die Speicherung des Stroms bleibt eine große Herausforderung.",
+    "questions": [
+      {"q": "Was wird als große Herausforderung genannt?", "options": ["die Kosten der Autos", "die Speicherung des Stroms", "der Ausbau von Straßen"], "answer": 1},
+      {"q": "Wie beschreibt die Sprecherin die Energiewende?", "options": ["als kurzfristig", "als langfristigen Prozess", "als abgeschlossen"], "answer": 1}
+    ]
+  }
+]
