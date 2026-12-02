@@ -278,5 +278,40 @@
     "prompt": "Teil 2 (Diskussion): 'Sollten öffentliche Bibliotheken rund um die Uhr geöffnet bleiben (ohne Personal in der Nacht)?'",
     "model_answer": "Ich halte das Konzept einer 24-Stunden-Bibliothek mit automatischer Ausleihe für sehr zeitgemäß, insbesondere für Berufstätige und Studierende, die abends lernen. Zwar gibt es Bedenken hinsichtlich der Sicherheit und möglicher Schäden, doch lassen sich diese durch Zugangskarten und klare Nutzungsregeln gut begrenzen.",
     "tip": "Propose practical safeguards when addressing counter-arguments."
+  },
+  {
+    "id": "s-a1-15",
+    "level": "A1",
+    "prompt": "Prüfungstipp (Nachfragen): Sie haben den Prüfer oder Partner nicht verstanden. Bitten Sie höflich um Wiederholung.",
+    "model_answer": "Entschuldigung, wie bitte? Ich habe das nicht verstanden. Können Sie das bitte noch einmal sagen?",
+    "tip": "In Goethe/telc A1 videos, asking 'Wie bitte?' or 'Noch einmal, bitte!' is encouraged and never penalized."
+  },
+  {
+    "id": "s-a1-16",
+    "level": "A1",
+    "prompt": "Teil 2 (Themenkarte: Wohnen – Stichwort 'Stadt / Wohnung'): Stellen Sie eine Frage und antworten Sie.",
+    "model_answer": "Wo wohnen Sie? Wohnen Sie in einem Haus oder in einer Wohnung? – Ich wohne in einer Wohnung in Frankfurt.",
+    "tip": "Keep it short and natural, then say 'Danke!' after your partner answers."
+  },
+  {
+    "id": "s-a2-15",
+    "level": "A2",
+    "prompt": "telc A2 Teil 1 (Sich kennenlernen): Fragen Sie Ihren Partner nach seiner Familie und seinen Hobbys.",
+    "model_answer": "Hast du Geschwister oder Kinder? Und was machst du gern in deiner Freizeit? – Ich habe einen Bruder. In meiner Freizeit spiele ich gern Gitarre und koche.",
+    "tip": "In telc A2, Teil 1 is a relaxed dialogue between both candidates."
+  },
+  {
+    "id": "s-b1-12",
+    "level": "B1",
+    "prompt": "Teil 3 (Auf eine Frage antworten): Ihr Partner fragt nach Ihrer Präsentation, ob Sie Ihren Tipp selbst im Alltag umsetzen. Antworten Sie ausführlich.",
+    "model_answer": "Danke für die gute Frage! Ja, ich versuche das zumindest unter der Woche umzusetzen, auch wenn es bei viel Stress nicht immer klappt. Am wichtigsten ist mir, dass man kleine Schritte macht.",
+    "tip": "Use 'Danke für die gute Frage!' and give a realistic, nuanced answer."
+  },
+  {
+    "id": "s-b2-12",
+    "level": "B2",
+    "prompt": "telc B2 Teil 1 (Über ein Thema / Artikel sprechen): Fassen Sie ein aktuelles Thema kurz zusammen und nennen Sie Ihre eigene Erfahrung dazu.",
+    "model_answer": "In dem Beitrag geht es um die Frage, ob bezahlbare Wohnungen in Großstädten durch neue Bauprojekte gesichert werden können. Aus eigener Erfahrung weiß ich, wie schwierig die Wohnungssuche geworden ist, weshalb ich eine Mischung aus Neubau und Mietpreisbremse für notwendig halte.",
+    "tip": "In telc B2 Teil 1, briefly summarize the core issue before giving your personal perspective."
   }
 ]

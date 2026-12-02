@@ -1,10 +1,234 @@
 [
-  {"level":"A1","name":"Goethe-Zertifikat A1: Start Deutsch 1","sections":[{"skill":"Lesen (25 min)","focus":"Part 1: short messages/emails; Part 2: classified ads/websites; Part 3: public signs & notices"},{"skill":"Hören (20 min)","focus":"Part 1: everyday dialogues; Part 2: public announcements; Part 3: phone messages"},{"skill":"Schreiben (20 min)","focus":"Part 1: fill in a form (5 gaps); Part 2: short ~30-word message covering 3 points"},{"skill":"Sprechen (15 min, group)","focus":"Part 1: introduce yourself + spell/numbers; Part 2: ask & answer topic-card questions; Part 3: make & respond to requests"}],"note":"Passing score: 60/100 points. Check goethe.de for current timings and format."},
-  {"level":"A1","name":"telc Deutsch A1","sections":[{"skill":"Hören (20 min)","focus":"Part 1: short everyday conversations; Part 2: public announcements; Part 3: phone/voicemail messages"},{"skill":"Lesen (25 min)","focus":"Part 1: short letters/emails; Part 2: ads & information; Part 3: signs & short notices"},{"skill":"Schreiben (20 min)","focus":"Part 1: complete a form with personal data; Part 2: write a short ~30-word letter/email (3 points)"},{"skill":"Sprechen (15 min, group)","focus":"Part 1: introduce yourself; Part 2: ask & answer questions with word cards; Part 3: formulate & answer polite requests"}],"note":"Equivalent to Goethe Start Deutsch 1 (CEFR A1). Check telc.net for sample papers and dates."},
-  {"level":"A2","name":"Goethe-Zertifikat A2","sections":[{"skill":"Lesen (30 min)","focus":"Part 1: magazine/news articles; Part 2: information boards; Part 3: emails/letters; Part 4: ads/websites"},{"skill":"Hören (30 min)","focus":"Part 1: short messages/radio; Part 2: conversations; Part 3: interviews; Part 4: radio/news announcements"},{"skill":"Schreiben (30 min)","focus":"Part 1: short informal SMS/message (3 points); Part 2: semi-formal/formal email (3 points)"},{"skill":"Sprechen (15 min, pairs)","focus":"Part 1: ask & answer personal questions; Part 2: 1-min monologue from mind map; Part 3: plan an activity together"}],"note":"Passing score: 60/100 points. Check goethe.de for current timings and sample tests."},
-  {"level":"A2","name":"telc Deutsch A2","sections":[{"skill":"Hören (20 min)","focus":"Part 1: phone/voicemail messages; Part 2: public announcements; Part 3: everyday conversations"},{"skill":"Lesen & Sprachbausteine (30 min)","focus":"Part 1: ads/directory; Part 2: newspaper/info texts; Part 3: grammar & vocabulary gap-fill"},{"skill":"Schreiben (20 min)","focus":"Write an informal or semi-formal letter/email covering 3–4 guiding points"},{"skill":"Sprechen (15 min, pairs)","focus":"Part 1: introduce yourself; Part 2: talk about an everyday topic; Part 3: negotiate/plan something together"}],"note":"Check telc.net for official practice exams and scoring details."},
-  {"level":"B1","name":"Goethe-Zertifikat B1","sections":[{"skill":"Lesen (65 min)","focus":"5 parts: blog posts, press reports, ads/announcements, reader opinions, rules/instructions"},{"skill":"Hören (40 min)","focus":"4 parts: announcements/voicemails, tour guide talk, everyday conversation, radio discussion"},{"skill":"Schreiben (60 min)","focus":"Part 1: informal email (80 words); Part 2: opinion forum post (80 words); Part 3: formal email (40 words)"},{"skill":"Sprechen (15 min, pairs)","focus":"Part 1: plan something together; Part 2: 3-min structured presentation; Part 3: feedback & follow-up questions"}],"note":"Modular exam: each of the 4 modules can be taken separately. Passing: 60/100 per module."},
-  {"level":"B1","name":"telc Deutsch B1 (Zertifikat Deutsch)","sections":[{"skill":"Leseverstehen & Sprachbausteine (90 min)","focus":"Global/detail/selective reading plus grammar & vocabulary gap-fill texts"},{"skill":"Hörverstehen (30 min)","focus":"Global comprehension, detailed listening, and selective announcements"},{"skill":"Schriftlicher Ausdruck (30 min)","focus":"Write a semi-formal or informal letter/email covering 4 guiding points"},{"skill":"Mündliche Prüfung (15 min, pairs)","focus":"Part 1: get to know each other; Part 2: talk about a topic; Part 3: plan something together"}],"note":"Widely accepted for residence and citizenship routes in Germany. Check telc.net for dates."},
-  {"level":"B2","name":"Goethe-Zertifikat B2","sections":[{"skill":"Lesen (65 min)","focus":"5 parts: forum opinions, magazine articles, commentaries, editorial viewpoints, rules/policies"},{"skill":"Hören (40 min)","focus":"4 parts: everyday talks, radio interview, panel discussion, expert lecture"},{"skill":"Schreiben (75 min)","focus":"Part 1: argumentative forum post (150 words); Part 2: formal workplace/official email (100 words)"},{"skill":"Sprechen (15 min, pairs)","focus":"Part 1: 4-min structured presentation comparing options; Part 2: 5-min pro/contra debate"}],"note":"Modular exam accepted for university and professional recognition. Passing: 60/100 per module."},
-  {"level":"B2","name":"telc Deutsch B2","sections":[{"skill":"Leseverstehen & Sprachbausteine (90 min)","focus":"Complex articles, headline matching, detailed reading, and B2 grammar/lexis gap-fill"},{"skill":"Hörverstehen (20 min)","focus":"News/global listening, radio interview details, and short announcements"},{"skill":"Schriftlicher Ausdruck (30 min)","focus":"Choose between a formal complaint/request or an information/application letter (150+ words)"},{"skill":"Mündliche Prüfung (15 min, pairs)","focus":"Part 1: brief presentation; Part 2: discussion on a controversial text; Part 3: joint problem-solving"}],"note":"Often required for university admission and skilled professions in Germany."}
+  {
+    "level": "A1",
+    "name": "Goethe-Zertifikat A1: Start Deutsch 1",
+    "sections": [
+      {
+        "skill": "Lesen (25 min)",
+        "focus": "Part 1: short messages/emails; Part 2: classified ads/websites; Part 3: public signs & notices"
+      },
+      {
+        "skill": "Hören (20 min)",
+        "focus": "Part 1: everyday dialogues; Part 2: public announcements; Part 3: phone messages"
+      },
+      {
+        "skill": "Schreiben (20 min)",
+        "focus": "Part 1: fill in a form (5 gaps); Part 2: short ~30-word message covering 3 points"
+      },
+      {
+        "skill": "Sprechen (15 min, group)",
+        "focus": "Part 1: introduce yourself + spell/numbers; Part 2: ask & answer topic-card questions; Part 3: make & respond to requests"
+      }
+    ],
+    "note": "Passing score: 60/100 points. Check goethe.de for current timings and format.",
+    "videos": [
+      {
+        "label": "Goethe A1 Start Deutsch 1 Sprechen (Modellsatz)",
+        "url": "https://www.youtube.com/results?search_query=Goethe+Zertifikat+A1+Start+Deutsch+1+Sprechen+Modellsatz"
+      }
+    ]
+  },
+  {
+    "level": "A1",
+    "name": "telc Deutsch A1",
+    "sections": [
+      {
+        "skill": "Hören (20 min)",
+        "focus": "Part 1: short everyday conversations; Part 2: public announcements; Part 3: phone/voicemail messages"
+      },
+      {
+        "skill": "Lesen (25 min)",
+        "focus": "Part 1: short letters/emails; Part 2: ads & information; Part 3: signs & short notices"
+      },
+      {
+        "skill": "Schreiben (20 min)",
+        "focus": "Part 1: complete a form with personal data; Part 2: write a short ~30-word letter/email (3 points)"
+      },
+      {
+        "skill": "Sprechen (15 min, group)",
+        "focus": "Part 1: introduce yourself; Part 2: ask & answer questions with word cards; Part 3: formulate & answer polite requests"
+      }
+    ],
+    "note": "Equivalent to Goethe Start Deutsch 1 (CEFR A1). Check telc.net for sample papers and dates.",
+    "videos": [
+      {
+        "label": "telc Deutsch A1 Mündliche Prüfung",
+        "url": "https://www.youtube.com/results?search_query=telc+Deutsch+A1+M%C3%BCndliche+Pr%C3%BCfung+Sprechen"
+      }
+    ]
+  },
+  {
+    "level": "A2",
+    "name": "Goethe-Zertifikat A2",
+    "sections": [
+      {
+        "skill": "Lesen (30 min)",
+        "focus": "Part 1: magazine/news articles; Part 2: information boards; Part 3: emails/letters; Part 4: ads/websites"
+      },
+      {
+        "skill": "Hören (30 min)",
+        "focus": "Part 1: short messages/radio; Part 2: conversations; Part 3: interviews; Part 4: radio/news announcements"
+      },
+      {
+        "skill": "Schreiben (30 min)",
+        "focus": "Part 1: short informal SMS/message (3 points); Part 2: semi-formal/formal email (3 points)"
+      },
+      {
+        "skill": "Sprechen (15 min, pairs)",
+        "focus": "Part 1: ask & answer personal questions; Part 2: 1-min monologue from mind map; Part 3: plan an activity together"
+      }
+    ],
+    "note": "Passing score: 60/100 points. Check goethe.de for current timings and sample tests.",
+    "videos": [
+      {
+        "label": "Goethe-Zertifikat A2 Sprechen (Teil 1–3)",
+        "url": "https://www.youtube.com/results?search_query=Goethe+Zertifikat+A2+Sprechen+Pr%C3%BCfung"
+      }
+    ]
+  },
+  {
+    "level": "A2",
+    "name": "telc Deutsch A2",
+    "sections": [
+      {
+        "skill": "Hören (20 min)",
+        "focus": "Part 1: phone/voicemail messages; Part 2: public announcements; Part 3: everyday conversations"
+      },
+      {
+        "skill": "Lesen & Sprachbausteine (30 min)",
+        "focus": "Part 1: ads/directory; Part 2: newspaper/info texts; Part 3: grammar & vocabulary gap-fill"
+      },
+      {
+        "skill": "Schreiben (20 min)",
+        "focus": "Write an informal or semi-formal letter/email covering 3–4 guiding points"
+      },
+      {
+        "skill": "Sprechen (15 min, pairs)",
+        "focus": "Part 1: introduce yourself; Part 2: talk about an everyday topic; Part 3: negotiate/plan something together"
+      }
+    ],
+    "note": "Check telc.net for official practice exams and scoring details.",
+    "videos": [
+      {
+        "label": "telc Deutsch A2 Mündliche Prüfung",
+        "url": "https://www.youtube.com/results?search_query=telc+Deutsch+A2+M%C3%BCndliche+Pr%C3%BCfung+Sprechen"
+      }
+    ]
+  },
+  {
+    "level": "B1",
+    "name": "Goethe-Zertifikat B1",
+    "sections": [
+      {
+        "skill": "Lesen (65 min)",
+        "focus": "5 parts: blog posts, press reports, ads/announcements, reader opinions, rules/instructions"
+      },
+      {
+        "skill": "Hören (40 min)",
+        "focus": "4 parts: announcements/voicemails, tour guide talk, everyday conversation, radio discussion"
+      },
+      {
+        "skill": "Schreiben (60 min)",
+        "focus": "Part 1: informal email (80 words); Part 2: opinion forum post (80 words); Part 3: formal email (40 words)"
+      },
+      {
+        "skill": "Sprechen (15 min, pairs)",
+        "focus": "Part 1: plan something together; Part 2: 3-min structured presentation; Part 3: feedback & follow-up questions"
+      }
+    ],
+    "note": "Modular exam: each of the 4 modules can be taken separately. Passing: 60/100 per module.",
+    "videos": [
+      {
+        "label": "Goethe-Zertifikat B1 Sprechen (Teil 1–3)",
+        "url": "https://www.youtube.com/results?search_query=Goethe+Zertifikat+B1+Sprechen+Pr%C3%BCfung"
+      }
+    ]
+  },
+  {
+    "level": "B1",
+    "name": "telc Deutsch B1 (Zertifikat Deutsch)",
+    "sections": [
+      {
+        "skill": "Leseverstehen & Sprachbausteine (90 min)",
+        "focus": "Global/detail/selective reading plus grammar & vocabulary gap-fill texts"
+      },
+      {
+        "skill": "Hörverstehen (30 min)",
+        "focus": "Global comprehension, detailed listening, and selective announcements"
+      },
+      {
+        "skill": "Schriftlicher Ausdruck (30 min)",
+        "focus": "Write a semi-formal or informal letter/email covering 4 guiding points"
+      },
+      {
+        "skill": "Mündliche Prüfung (15 min, pairs)",
+        "focus": "Part 1: get to know each other; Part 2: talk about a topic; Part 3: plan something together"
+      }
+    ],
+    "note": "Widely accepted for residence and citizenship routes in Germany. Check telc.net for dates.",
+    "videos": [
+      {
+        "label": "telc Deutsch B1 Mündliche Prüfung",
+        "url": "https://www.youtube.com/results?search_query=telc+Deutsch+B1+M%C3%BCndliche+Pr%C3%BCfung+Sprechen"
+      }
+    ]
+  },
+  {
+    "level": "B2",
+    "name": "Goethe-Zertifikat B2",
+    "sections": [
+      {
+        "skill": "Lesen (65 min)",
+        "focus": "5 parts: forum opinions, magazine articles, commentaries, editorial viewpoints, rules/policies"
+      },
+      {
+        "skill": "Hören (40 min)",
+        "focus": "4 parts: everyday talks, radio interview, panel discussion, expert lecture"
+      },
+      {
+        "skill": "Schreiben (75 min)",
+        "focus": "Part 1: argumentative forum post (150 words); Part 2: formal workplace/official email (100 words)"
+      },
+      {
+        "skill": "Sprechen (15 min, pairs)",
+        "focus": "Part 1: 4-min structured presentation comparing options; Part 2: 5-min pro/contra debate"
+      }
+    ],
+    "note": "Modular exam accepted for university and professional recognition. Passing: 60/100 per module.",
+    "videos": [
+      {
+        "label": "Goethe-Zertifikat B2 Sprechen (Vortrag & Diskussion)",
+        "url": "https://www.youtube.com/results?search_query=Goethe+Zertifikat+B2+Sprechen+Pr%C3%BCfung"
+      }
+    ]
+  },
+  {
+    "level": "B2",
+    "name": "telc Deutsch B2",
+    "sections": [
+      {
+        "skill": "Leseverstehen & Sprachbausteine (90 min)",
+        "focus": "Complex articles, headline matching, detailed reading, and B2 grammar/lexis gap-fill"
+      },
+      {
+        "skill": "Hörverstehen (20 min)",
+        "focus": "News/global listening, radio interview details, and short announcements"
+      },
+      {
+        "skill": "Schriftlicher Ausdruck (30 min)",
+        "focus": "Choose between a formal complaint/request or an information/application letter (150+ words)"
+      },
+      {
+        "skill": "Mündliche Prüfung (15 min, pairs)",
+        "focus": "Part 1: brief presentation; Part 2: discussion on a controversial text; Part 3: joint problem-solving"
+      }
+    ],
+    "note": "Often required for university admission and skilled professions in Germany.",
+    "videos": [
+      {
+        "label": "telc Deutsch B2 Mündliche Prüfung (Simulation)",
+        "url": "https://www.youtube.com/results?search_query=telc+Deutsch+B2+M%C3%BCndliche+Pr%C3%BCfung+Sprechen"
+      }
+    ]
+  }
 ]

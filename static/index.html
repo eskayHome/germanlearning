@@ -328,9 +328,13 @@ async function writing(app) {
 /* ---------- Speaking: practice prompts, optional browser speech recognition ---------- */
 async function speaking(app) {
   const items = (await data("speaking")).filter(i => i.level === state.level);
+  const examVideos = (await data("exams")).filter(e => e.level === state.level).flatMap(e => e.videos || []);
   if (!items.length) { app.innerHTML = `<div class="panel">No speaking prompts for this level yet.</div>`; return; }
   let i = 0;
   const SR = window.SpeechRecognition || window.webkitSpeechRecognition;
+  const videoBox = examVideos.length
+    ? `<div class="panel"><b>🎬 Watch real ${esc(state.level)} speaking exam videos on YouTube:</b><ul>${examVideos.map(v => `<li><a href="${esc(v.url)}" target="_blank" rel="noopener">${esc(v.label)}</a></li>`).join("")}</ul></div>`
+    : "";
   const draw = () => {
     const s = items[i];
     app.innerHTML = voiceBarHtml() + `
@@ -347,7 +351,7 @@ async function speaking(app) {
         <p id="heard" class="small"></p>
         <p id="ans" style="display:none"><b>Model:</b> ${esc(s.model_answer)}</p>
         <p class="small">${SR ? "" : "Speech recognition needs Chrome or Edge; you can still practise out loud and compare with the model."}</p>
-      </div>`;
+      </div>` + videoBox;
     wireVoiceBar(app);
     $("#listen").onclick = () => speak(s.model_answer);
     $("#reveal").onclick = () => { $("#ans").style.display = "block"; };
@@ -384,6 +388,7 @@ async function exams(app) {
   app.innerHTML = items.map(e => `
     <div class="panel"><h3>${esc(e.name)}</h3>
       <ul>${e.sections.map(s => `<li><b>${esc(s.skill)}:</b> ${esc(s.focus)}</li>`).join("")}</ul>
+      ${(e.videos && e.videos.length) ? `<p class="small"><b>🎬 Speaking exam videos:</b> ${e.videos.map(v => `<a href="${esc(v.url)}" target="_blank" rel="noopener">${esc(v.label)}</a>`).join(" · ")}</p>` : ""}
       <p class="small">${esc(e.note)}</p></div>`).join("") || `<div class="panel">No info yet.</div>`;
 }
 
