@@ -34,6 +34,9 @@ SECTIONS = {"vocab", "reading", "listening", "writing", "speaking", "grammar", "
 
 app = Flask(__name__, static_folder=STATIC_DIR, static_url_path="")
 app.permanent_session_lifetime = timedelta(days=30)
+app.config["SESSION_COOKIE_HTTPONLY"] = True
+app.config["SESSION_COOKIE_SAMESITE"] = "Lax"
+app.config["SESSION_COOKIE_SECURE"] = os.environ.get("SESSION_COOKIE_SECURE", "").lower() in ("1", "true", "yes")
 
 
 def _load_secret_key():
@@ -139,11 +142,18 @@ def klasse7():
     return jsonify(load("klasse7"))
 
 
-@app.get("/api/profiles")
-def list_profiles():
-    with get_db() as conn:
-        rows = conn.execute("SELECT id, username, avatar, xp, pin_hash IS NOT NULL AS has_pin FROM users ORDER BY id").fetchall()
-    return jsonify([dict(r) for r in rows])
+_AUTH_ATTEMPTS = {}
+
+
+def _check_rate_limit(limit=10, window_seconds=60):
+    ip = (request.headers.get("X-Forwarded-For") or request.remote_addr or "unknown").split(",")[0].strip()
+    now = datetime.now(timezone.utc).timestamp()
+    recent = [t for t in _AUTH_ATTEMPTS.get(ip, []) if now - t < window_seconds]
+    if len(recent) >= limit:
+        return False
+    recent.append(now)
+    _AUTH_ATTEMPTS[ip] = recent
+    return True
 
 
 @app.get("/api/me")
@@ -161,47 +171,51 @@ def me():
 
 @app.post("/api/register")
 def register():
+    if not _check_rate_limit():
+        return jsonify({"error": "Zu viele Versuche. Bitte warte eine Minute."}), 429
     payload = request.get_json(silent=True) or {}
     username = str(payload.get("username", "")).strip()[:30]
     avatar = str(payload.get("avatar", "🦊")).strip()[:8] or "🦊"
-    pin = str(payload.get("pin", "")).strip()
+    password = str(payload.get("password", ""))
     if len(username) < 2:
-        return jsonify({"error": "Name muss mindestens 2 Zeichen lang sein."}), 400
-    if pin and (not pin.isdigit() or len(pin) != 4):
-        return jsonify({"error": "PIN muss genau 4 Ziffern haben (oder leer lassen)."}), 400
+        return jsonify({"error": "Benutzername muss mindestens 2 Zeichen lang sein."}), 400
+    if len(password) < 6:
+        return jsonify({"error": "Passwort muss mindestens 6 Zeichen lang sein."}), 400
 
-    pin_hash = generate_password_hash(pin) if pin else None
+    pw_hash = generate_password_hash(password)
     now = datetime.now(timezone.utc).isoformat()
     with get_db() as conn:
         try:
             cur = conn.execute(
                 "INSERT INTO users (username, avatar, pin_hash, xp, created_at) VALUES (?, ?, ?, 0, ?)",
-                (username, avatar, pin_hash, now),
+                (username, avatar, pw_hash, now),
             )
             uid = cur.lastrowid
         except sqlite3.IntegrityError:
-            return jsonify({"error": "Dieser Name existiert schon."}), 409
+            return jsonify({"error": "Dieser Benutzername ist bereits vergeben."}), 409
         user = _user_payload(conn, uid)
 
-    session.permanent = True
+    session.permanent = bool(payload.get("remember", True))
     session["user_id"] = uid
     return jsonify({"user": user}), 201
 
 
 @app.post("/api/login")
 def login():
+    if not _check_rate_limit():
+        return jsonify({"error": "Zu viele Versuche. Bitte warte eine Minute."}), 429
     payload = request.get_json(silent=True) or {}
-    user_id = payload.get("user_id")
-    pin = str(payload.get("pin", "")).strip()
+    username = str(payload.get("username", "")).strip()
+    password = str(payload.get("password", ""))
+    if not username or not password:
+        return jsonify({"error": "Bitte Benutzername und Passwort eingeben."}), 400
     with get_db() as conn:
-        row = conn.execute("SELECT id, pin_hash FROM users WHERE id = ?", (user_id,)).fetchone()
-        if not row:
-            return jsonify({"error": "Profil nicht gefunden."}), 404
-        if row["pin_hash"] and not check_password_hash(row["pin_hash"], pin):
-            return jsonify({"error": "Falscher PIN."}), 401
+        row = conn.execute("SELECT id, pin_hash FROM users WHERE username = ?", (username,)).fetchone()
+        if not row or not row["pin_hash"] or not check_password_hash(row["pin_hash"], password):
+            return jsonify({"error": "Benutzername oder Passwort ist falsch."}), 401
         user = _user_payload(conn, row["id"])
 
-    session.permanent = True
+    session.permanent = bool(payload.get("remember", True))
     session["user_id"] = row["id"]
     return jsonify({"user": user})
 

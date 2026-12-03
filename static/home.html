@@ -74,26 +74,17 @@ main {
   justify-content: space-between;
   gap: 12px;
 }
-.profiles-grid {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 10px;
-  margin: 12px 0 16px;
-}
-.prof-btn {
-  display: flex;
-  align-items: center;
-  gap: 8px;
-  padding: 10px 14px;
-  border-radius: 12px;
-  border: 2px solid var(--border);
+.tabs { display: flex; gap: 8px; margin-bottom: 14px; }
+.tab-btn {
+  padding: 8px 16px;
+  border-radius: 10px;
+  border: 1px solid var(--border);
   background: transparent;
   color: var(--ink);
-  cursor: pointer;
-  font-size: 15px;
   font-weight: 600;
+  cursor: pointer;
 }
-.prof-btn:hover { border-color: var(--primary); background: var(--primary-soft); }
+.tab-btn.active { background: var(--primary); color: #fff; border-color: var(--primary); }
 .avatar-row { display: flex; gap: 6px; flex-wrap: wrap; margin: 8px 0; }
 .av-opt {
   font-size: 22px;
@@ -104,8 +95,8 @@ main {
   cursor: pointer;
 }
 .av-opt.active { border-color: var(--primary); background: var(--primary-soft); }
-.form-row { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin-top: 10px; }
-input {
+.form-grid { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin-top: 10px; }
+input[type="text"], input[type="password"], input:not([type]) {
   padding: 9px 12px;
   border-radius: 9px;
   border: 1px solid var(--border);
@@ -160,7 +151,6 @@ input {
 .course-card.alt .badge { background: var(--accent); }
 .icon { font-size: 44px; margin-bottom: 8px; }
 h2 { margin: 0 0 8px; font-size: 22px; }
-h3 { margin: 0 0 8px; font-size: 18px; }
 p { margin: 0 0 12px; color: var(--muted); font-size: 15px; line-height: 1.5; }
 ul { margin: 0 0 18px; padding-left: 18px; font-size: 14px; color: var(--muted); }
 li { margin: 4px 0; }
@@ -180,11 +170,11 @@ li { margin: 4px 0; }
 <body>
 <header>
   <h1>🇩🇪 Deutsch Lernplattform</h1>
-  <p>Profil wählen & Kurs starten / Choose your profile & course</p>
+  <p>Anmelden & Kurs wählen / Sign in & choose your course</p>
 </header>
 
 <main>
-  <section class="panel" id="auth-panel">Lade Profil…</section>
+  <section class="panel" id="auth-panel">Lade Konto…</section>
 
   <div class="courses">
     <a class="course-card" href="/klasse7">
@@ -224,6 +214,7 @@ li { margin: 4px 0; }
 <script>
 const AVATARS = ["🦊", "🦁", "🐼", "🚀", "🦉", "⚽", "🎨", "📚"];
 let selectedAvatar = AVATARS[0];
+let authTab = "login";
 const esc = (t) => String(t).replace(/[&<>"']/g, c => ({ "&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;" })[c]);
 
 async function loadAuth() {
@@ -238,80 +229,63 @@ async function loadAuth() {
           <span style="font-size:28px;vertical-align:middle;margin-right:8px;">${esc(user.avatar)}</span>
           <strong style="font-size:18px;">Hallo, ${esc(user.username)}!</strong>
           <span style="margin-left:10px;font-weight:700;color:#d97706;">⭐ ${user.xp} XP</span>
-          <span style="margin-left:8px;font-size:13px;color:var(--muted);">(${user.done.length} Aufgaben gelöst · auf diesem Gerät angemeldet)</span>
+          <span style="margin-left:8px;font-size:13px;color:var(--muted);">(${user.done.length} Aufgaben gelöst)</span>
         </div>
-        <button class="btn alt" onclick="logoutUser()">Profil wechseln</button>
+        <button class="btn alt" onclick="logoutUser()">Abmelden</button>
       </div>
     `;
     return;
   }
 
-  const pRes = await fetch("/api/profiles");
-  const profiles = await pRes.json();
-
   panel.innerHTML = `
-    <h3>👤 Wer lernt heute?</h3>
-    <p style="margin-bottom:8px;">Wähle dein Profil (du bleibst auf diesem Gerät angemeldet) oder erstelle ein neues:</p>
-    <div class="profiles-grid" id="prof-list">
-      ${profiles.length
-        ? profiles.map(p => `
-          <button class="prof-btn" onclick="loginProfile(${p.id}, ${p.has_pin ? "true" : "false"}, ${JSON.stringify(p.username)})">
-            <span>${esc(p.avatar)}</span>
-            <span>${esc(p.username)}</span>
-            <span style="font-size:12px;color:var(--muted);">⭐ ${p.xp}</span>
-            ${p.has_pin ? '<span title="Mit PIN geschützt">🔒</span>' : ""}
-          </button>
-        `).join("")
-        : '<span style="color:var(--muted);font-size:14px;">Noch keine Profile vorhanden. Erstelle das erste Profil!</span>'}
+    <div class="tabs">
+      <button class="tab-btn ${authTab==="login"?"active":""}" onclick="switchTab('login')">Anmelden</button>
+      <button class="tab-btn ${authTab==="register"?"active":""}" onclick="switchTab('register')">Neues Konto erstellen</button>
     </div>
-    <div id="pin-prompt" style="display:none;margin-bottom:12px;"></div>
-    <hr style="border:0;border-top:1px solid var(--border);margin:14px 0;">
-    <strong>+ Neues Profil erstellen</strong>
-    <div class="avatar-row" id="av-row">
-      ${AVATARS.map((a, i) => `<button type="button" class="av-opt ${i===0?"active":""}" onclick="pickAvatar('${a}', this)">${a}</button>`).join("")}
-    </div>
-    <div class="form-row">
-      <input id="reg-name" placeholder="Dein Name (z. B. Mia)" maxlength="30">
-      <input id="reg-pin" placeholder="Optional: 4-stelliger PIN" maxlength="4" inputmode="numeric" style="width:185px;">
-      <button class="btn" onclick="registerUser()">Profil erstellen</button>
-    </div>
+    ${authTab === "login" ? `
+      <form onsubmit="submitLogin(event)">
+        <div class="form-grid">
+          <input id="login-user" placeholder="Benutzername" autocomplete="username" required>
+          <input id="login-pw" type="password" placeholder="Passwort" autocomplete="current-password" required>
+          <button class="btn" type="submit">Anmelden</button>
+        </div>
+        <label style="display:inline-flex;align-items:center;gap:6px;margin-top:10px;font-size:13px;color:var(--muted);">
+          <input id="login-rem" type="checkbox" checked> Auf diesem Gerät angemeldet bleiben (30 Tage)
+        </label>
+      </form>
+    ` : `
+      <form onsubmit="submitRegister(event)">
+        <div class="avatar-row">
+          ${AVATARS.map(a => `<button type="button" class="av-opt ${a===selectedAvatar?"active":""}" onclick="pickAvatar('${a}', this)">${a}</button>`).join("")}
+        </div>
+        <div class="form-grid">
+          <input id="reg-user" placeholder="Benutzername (min. 2 Zeichen)" maxlength="30" autocomplete="username" required>
+          <input id="reg-pw" type="password" placeholder="Passwort (min. 6 Zeichen)" autocomplete="new-password" required>
+          <input id="reg-pw2" type="password" placeholder="Passwort wiederholen" autocomplete="new-password" required>
+          <button class="btn" type="submit">Konto erstellen</button>
+        </div>
+      </form>
+    `}
     <div class="msg" id="auth-msg"></div>
   `;
 }
 
+window.switchTab = (t) => { authTab = t; loadAuth(); };
 window.pickAvatar = (av, btn) => {
   selectedAvatar = av;
   document.querySelectorAll(".av-opt").forEach(b => b.classList.remove("active"));
   btn.classList.add("active");
 };
 
-window.loginProfile = async (id, hasPin, name) => {
-  if (hasPin) {
-    const box = document.getElementById("pin-prompt");
-    box.style.display = "block";
-    box.innerHTML = `
-      <div class="form-row">
-        <span><strong>PIN für ${esc(name)}:</strong></span>
-        <input id="login-pin" type="password" maxlength="4" inputmode="numeric" placeholder="4-stelliger PIN" style="width:140px;">
-        <button class="btn" onclick="submitPin(${id})">Anmelden</button>
-      </div>
-    `;
-    document.getElementById("login-pin").focus();
-    return;
-  }
-  await doLogin(id, "");
-};
-
-window.submitPin = async (id) => {
-  const pin = document.getElementById("login-pin").value;
-  await doLogin(id, pin);
-};
-
-async function doLogin(user_id, pin) {
+window.submitLogin = async (e) => {
+  e.preventDefault();
+  const username = document.getElementById("login-user").value;
+  const password = document.getElementById("login-pw").value;
+  const remember = document.getElementById("login-rem").checked;
   const res = await fetch("/api/login", {
     method: "POST",
     headers: { "Content-Type": "application/json" },
-    body: JSON.stringify({ user_id, pin })
+    body: JSON.stringify({ username, password, remember })
   });
   const data = await res.json();
   if (!res.ok) {
@@ -319,19 +293,25 @@ async function doLogin(user_id, pin) {
     return;
   }
   loadAuth();
-}
+};
 
-window.registerUser = async () => {
-  const username = document.getElementById("reg-name").value;
-  const pin = document.getElementById("reg-pin").value;
+window.submitRegister = async (e) => {
+  e.preventDefault();
+  const username = document.getElementById("reg-user").value;
+  const password = document.getElementById("reg-pw").value;
+  const pw2 = document.getElementById("reg-pw2").value;
+  if (password !== pw2) {
+    document.getElementById("auth-msg").textContent = "Passwörter stimmen nicht überein.";
+    return;
+  }
   const res = await fetch("/api/register", {
     method: "POST",
     headers: { "Content-Type": "application/json" },
-    body: JSON.stringify({ username, avatar: selectedAvatar, pin })
+    body: JSON.stringify({ username, avatar: selectedAvatar, password, remember: true })
   });
   const data = await res.json();
   if (!res.ok) {
-    document.getElementById("auth-msg").textContent = data.error || "Fehler bei der Registrierung.";
+    document.getElementById("auth-msg").textContent = data.error || "Registrierung fehlgeschlagen.";
     return;
   }
   loadAuth();
