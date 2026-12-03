@@ -8,7 +8,7 @@ COPY app.py ./
 COPY data ./data
 COPY static ./static
 
-RUN useradd -m appuser && chown -R appuser:appuser /app/data
+RUN useradd -m appuser && mkdir -p /app/userdata && chown -R appuser:appuser /app/data /app/userdata
 USER appuser
 EXPOSE 8000
 HEALTHCHECK CMD python -c "import urllib.request;urllib.request.urlopen('http://127.0.0.1:8000/api/health')" || exit 1

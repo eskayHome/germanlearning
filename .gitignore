@@ -1,0 +1,6 @@
+.env
+userdata/
+data/users.db
+data/.secret_key
+__pycache__/
+*.pyc

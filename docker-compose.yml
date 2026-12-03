@@ -3,5 +3,17 @@ services:
     build: .
     image: ghcr.io/eskayhome/german-app:latest
     restart: unless-stopped
+    environment:
+      - STATE_DIR=/app/userdata
+      - SECRET_KEY=${SECRET_KEY:-}
+    volumes:
+      - ./userdata:/app/userdata
     ports:
-      - "8000:8000"
+      - "${APP_PORT:-127.0.0.1:8000}:8000"
+
+  cloudflared:
+    image: cloudflare/cloudflared:latest
+    restart: unless-stopped
+    command: tunnel --no-autoupdate run --token ${TUNNEL_TOKEN}
+    depends_on:
+      - german
