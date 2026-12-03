@@ -401,9 +401,10 @@ main { max-width: 960px; margin: 0 auto; padding: 20px 16px 60px; }
     <small>Interaktives Deutsch-Training: Lesen · Zuhören · Grammatik</small>
   </div>
   <div class="stats-bar">
+    <span class="pill" id="user-pill" style="display:none;"></span>
     <span class="pill xp" id="xp-pill">⭐ 0 XP</span>
     <span class="pill" id="rank-pill">🌱 Wort-Entdecker</span>
-    <a class="link-btn" href="/a1-b2">A1–B2 Modus</a>
+    <a class="link-btn" href="/">← Kurs wechseln</a>
   </div>
 </header>
 
@@ -449,6 +450,18 @@ function awardXP(id, amount) {
     state.progress.done[id] = true;
     state.progress.xp += amount;
     saveProgress();
+    if (state.user) {
+      fetch("/api/progress", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ task_id: id, xp: amount })
+      }).then(r => r.ok ? r.json() : null).then(d => {
+        if (d && d.user) {
+          state.progress.xp = d.user.xp;
+          updateHeaderStats();
+        }
+      }).catch(() => {});
+    }
     return true;
   }
   return false;
@@ -465,6 +478,13 @@ function updateHeaderStats() {
   const xp = state.progress.xp || 0;
   $("#xp-pill").textContent = `⭐ ${xp} XP`;
   $("#rank-pill").textContent = getRank(xp);
+  const up = $("#user-pill");
+  if (state.user) {
+    up.style.display = "inline-flex";
+    up.textContent = `${state.user.avatar} ${state.user.username}`;
+  } else {
+    up.style.display = "none";
+  }
 }
 
 // --- Audio / TTS (uses /api/tts if available, falls back seamlessly to Web Speech API) ---
@@ -1120,9 +1140,18 @@ window.checkComma = (modId, exId) => {
 
 async function init() {
   try {
-    const res = await fetch("/api/klasse7");
-    if (!res.ok) throw new Error("API error");
-    DATA = await res.json();
+    const [kRes, meRes] = await Promise.all([fetch("/api/klasse7"), fetch("/api/me")]);
+    if (!kRes.ok) throw new Error("API error");
+    DATA = await kRes.json();
+    if (meRes.ok) {
+      const meData = await meRes.json();
+      if (meData.user) {
+        state.user = meData.user;
+        state.progress.xp = meData.user.xp || 0;
+        state.progress.done = {};
+        (meData.user.done || []).forEach(id => { state.progress.done[id] = true; });
+      }
+    }
     render();
   } catch (err) {
     $("#app").innerHTML = `<div class="card"><h3>Fehler beim Laden</h3><p>${esc(err.message)}</p></div>`;

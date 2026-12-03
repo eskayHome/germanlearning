@@ -4,13 +4,17 @@ Flask serves a small JSON API and the static single-page frontend.
 Content lives in ./data/*.json so you can extend it without touching code.
 """
 import asyncio
+from datetime import datetime, timedelta, timezone
 import hashlib
 import json
 import os
 import re
+import secrets
+import sqlite3
 import tempfile
 
-from flask import Flask, Response, abort, jsonify, request, send_from_directory
+from flask import Flask, Response, abort, jsonify, request, send_from_directory, session
+from werkzeug.security import check_password_hash, generate_password_hash
 
 try:
     import edge_tts
@@ -20,11 +24,81 @@ except ImportError:
 BASE = os.path.dirname(os.path.abspath(__file__))
 DATA_DIR = os.path.join(BASE, "data")
 STATIC_DIR = os.path.join(BASE, "static")
+DB_PATH = os.environ.get("DB_PATH", os.path.join(DATA_DIR, "users.db"))
 
 LEVELS = ["A1", "A2", "B1", "B2"]
 SECTIONS = {"vocab", "reading", "listening", "writing", "speaking", "grammar", "exams", "mock_exams"}
 
 app = Flask(__name__, static_folder=STATIC_DIR, static_url_path="")
+app.permanent_session_lifetime = timedelta(days=30)
+
+
+def _load_secret_key():
+    if os.environ.get("SECRET_KEY"):
+        return os.environ["SECRET_KEY"]
+    key_file = os.path.join(DATA_DIR, ".secret_key")
+    if os.path.exists(key_file):
+        with open(key_file, encoding="utf-8") as f:
+            return f.read().strip()
+    key = secrets.token_hex(32)
+    os.makedirs(DATA_DIR, exist_ok=True)
+    with open(key_file, "w", encoding="utf-8") as f:
+        f.write(key)
+    return key
+
+
+app.secret_key = _load_secret_key()
+
+
+def get_db():
+    conn = sqlite3.connect(DB_PATH)
+    conn.row_factory = sqlite3.Row
+    return conn
+
+
+def init_db():
+    os.makedirs(os.path.dirname(DB_PATH), exist_ok=True)
+    with get_db() as conn:
+        conn.execute(
+            """
+            CREATE TABLE IF NOT EXISTS users (
+                id INTEGER PRIMARY KEY AUTOINCREMENT,
+                username TEXT UNIQUE COLLATE NOCASE NOT NULL,
+                avatar TEXT NOT NULL DEFAULT '🦊',
+                pin_hash TEXT,
+                xp INTEGER NOT NULL DEFAULT 0,
+                created_at TEXT NOT NULL
+            )
+            """
+        )
+        conn.execute(
+            """
+            CREATE TABLE IF NOT EXISTS user_progress (
+                user_id INTEGER NOT NULL,
+                task_id TEXT NOT NULL,
+                completed_at TEXT NOT NULL,
+                PRIMARY KEY (user_id, task_id),
+                FOREIGN KEY (user_id) REFERENCES users(id) ON DELETE CASCADE
+            )
+            """
+        )
+
+
+init_db()
+
+
+def _user_payload(conn, user_id):
+    row = conn.execute("SELECT id, username, avatar, xp FROM users WHERE id = ?", (user_id,)).fetchone()
+    if not row:
+        return None
+    done_rows = conn.execute("SELECT task_id FROM user_progress WHERE user_id = ?", (user_id,)).fetchall()
+    return {
+        "id": row["id"],
+        "username": row["username"],
+        "avatar": row["avatar"],
+        "xp": row["xp"],
+        "done": [r["task_id"] for r in done_rows],
+    }
 
 
 def load(section):
@@ -44,6 +118,11 @@ def load_with_extra(section):
 
 @app.get("/")
 def index():
+    return send_from_directory(STATIC_DIR, "home.html")
+
+
+@app.get("/klasse7")
+def klasse7_page():
     return send_from_directory(STATIC_DIR, "klasse7.html")
 
 
@@ -55,6 +134,102 @@ def a1_b2():
 @app.get("/api/klasse7")
 def klasse7():
     return jsonify(load("klasse7"))
+
+
+@app.get("/api/profiles")
+def list_profiles():
+    with get_db() as conn:
+        rows = conn.execute("SELECT id, username, avatar, xp, pin_hash IS NOT NULL AS has_pin FROM users ORDER BY id").fetchall()
+    return jsonify([dict(r) for r in rows])
+
+
+@app.get("/api/me")
+def me():
+    uid = session.get("user_id")
+    if not uid:
+        return jsonify({"user": None})
+    with get_db() as conn:
+        user = _user_payload(conn, uid)
+    if not user:
+        session.clear()
+        return jsonify({"user": None})
+    return jsonify({"user": user})
+
+
+@app.post("/api/register")
+def register():
+    payload = request.get_json(silent=True) or {}
+    username = str(payload.get("username", "")).strip()[:30]
+    avatar = str(payload.get("avatar", "🦊")).strip()[:8] or "🦊"
+    pin = str(payload.get("pin", "")).strip()
+    if len(username) < 2:
+        return jsonify({"error": "Name muss mindestens 2 Zeichen lang sein."}), 400
+    if pin and (not pin.isdigit() or len(pin) != 4):
+        return jsonify({"error": "PIN muss genau 4 Ziffern haben (oder leer lassen)."}), 400
+
+    pin_hash = generate_password_hash(pin) if pin else None
+    now = datetime.now(timezone.utc).isoformat()
+    with get_db() as conn:
+        try:
+            cur = conn.execute(
+                "INSERT INTO users (username, avatar, pin_hash, xp, created_at) VALUES (?, ?, ?, 0, ?)",
+                (username, avatar, pin_hash, now),
+            )
+            uid = cur.lastrowid
+        except sqlite3.IntegrityError:
+            return jsonify({"error": "Dieser Name existiert schon."}), 409
+        user = _user_payload(conn, uid)
+
+    session.permanent = True
+    session["user_id"] = uid
+    return jsonify({"user": user}), 201
+
+
+@app.post("/api/login")
+def login():
+    payload = request.get_json(silent=True) or {}
+    user_id = payload.get("user_id")
+    pin = str(payload.get("pin", "")).strip()
+    with get_db() as conn:
+        row = conn.execute("SELECT id, pin_hash FROM users WHERE id = ?", (user_id,)).fetchone()
+        if not row:
+            return jsonify({"error": "Profil nicht gefunden."}), 404
+        if row["pin_hash"] and not check_password_hash(row["pin_hash"], pin):
+            return jsonify({"error": "Falscher PIN."}), 401
+        user = _user_payload(conn, row["id"])
+
+    session.permanent = True
+    session["user_id"] = row["id"]
+    return jsonify({"user": user})
+
+
+@app.post("/api/logout")
+def logout():
+    session.clear()
+    return jsonify({"ok": True})
+
+
+@app.post("/api/progress")
+def save_progress():
+    uid = session.get("user_id")
+    if not uid:
+        return jsonify({"error": "Nicht angemeldet."}), 401
+    payload = request.get_json(silent=True) or {}
+    task_id = str(payload.get("task_id", "")).strip()[:64]
+    xp_add = max(0, min(int(payload.get("xp", 0)), 100))
+    if not task_id:
+        return jsonify({"error": "task_id fehlt."}), 400
+
+    now = datetime.now(timezone.utc).isoformat()
+    with get_db() as conn:
+        cur = conn.execute(
+            "INSERT OR IGNORE INTO user_progress (user_id, task_id, completed_at) VALUES (?, ?, ?)",
+            (uid, task_id, now),
+        )
+        if cur.rowcount > 0 and xp_add > 0:
+            conn.execute("UPDATE users SET xp = xp + ? WHERE id = ?", (xp_add, uid))
+        user = _user_payload(conn, uid)
+    return jsonify({"user": user})
 
 
 @app.get("/api/health")

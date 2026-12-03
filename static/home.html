@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Deutsch Lernen — Kursauswahl</title>
+<style>
+:root {
+  color-scheme: light dark;
+  --bg: #f4f6fb;
+  --card: #ffffff;
+  --ink: #1e2430;
+  --muted: #5d6678;
+  --border: #dce2ee;
+  --primary: #2563eb;
+  --primary-soft: #eff6ff;
+  --accent: #c0392b;
+  --ok: #16a34a;
+  --bad: #dc2626;
+  --shadow: 0 4px 18px rgba(15, 23, 42, 0.08);
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0f172a;
+    --card: #1e293b;
+    --ink: #f1f5f9;
+    --muted: #94a3b8;
+    --border: #334155;
+    --primary: #3b82f6;
+    --primary-soft: #1e3a8a33;
+    --accent: #e05344;
+    --ok: #22c55e;
+    --bad: #f87171;
+    --shadow: 0 6px 20px rgba(0, 0, 0, 0.4);
+  }
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  background: var(--bg);
+  color: var(--ink);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+header {
+  background: linear-gradient(135deg, #1e293b, #0f172a);
+  color: #fff;
+  padding: 20px 24px;
+  text-align: center;
+}
+header h1 { margin: 0 0 6px; font-size: 26px; }
+header p { margin: 0; opacity: 0.85; font-size: 15px; }
+main {
+  max-width: 920px;
+  width: 100%;
+  margin: 24px auto 48px;
+  padding: 0 16px;
+  flex: 1;
+}
+.panel {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 20px;
+  box-shadow: var(--shadow);
+  margin-bottom: 24px;
+}
+.user-banner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+.profiles-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 12px 0 16px;
+}
+.prof-btn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 14px;
+  border-radius: 12px;
+  border: 2px solid var(--border);
+  background: transparent;
+  color: var(--ink);
+  cursor: pointer;
+  font-size: 15px;
+  font-weight: 600;
+}
+.prof-btn:hover { border-color: var(--primary); background: var(--primary-soft); }
+.avatar-row { display: flex; gap: 6px; flex-wrap: wrap; margin: 8px 0; }
+.av-opt {
+  font-size: 22px;
+  padding: 6px 10px;
+  border-radius: 10px;
+  border: 2px solid var(--border);
+  background: transparent;
+  cursor: pointer;
+}
+.av-opt.active { border-color: var(--primary); background: var(--primary-soft); }
+.form-row { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin-top: 10px; }
+input {
+  padding: 9px 12px;
+  border-radius: 9px;
+  border: 1px solid var(--border);
+  background: var(--bg);
+  color: var(--ink);
+  font-size: 15px;
+}
+.btn {
+  padding: 9px 16px;
+  border: 0;
+  border-radius: 9px;
+  background: var(--primary);
+  color: #fff;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+.btn.alt { background: #64748b; }
+.msg { font-size: 14px; margin-top: 8px; color: var(--bad); }
+
+.courses {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 20px;
+}
+.course-card {
+  background: var(--card);
+  border: 2px solid var(--border);
+  border-radius: 18px;
+  padding: 24px;
+  box-shadow: var(--shadow);
+  text-decoration: none;
+  color: inherit;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  transition: transform 0.18s ease, border-color 0.18s ease;
+}
+.course-card:hover { transform: translateY(-4px); border-color: var(--primary); }
+.course-card.alt:hover { border-color: var(--accent); }
+.badge {
+  display: inline-block;
+  font-size: 12px;
+  font-weight: 700;
+  padding: 4px 10px;
+  border-radius: 999px;
+  color: #fff;
+  background: var(--primary);
+  margin-bottom: 12px;
+  width: fit-content;
+}
+.course-card.alt .badge { background: var(--accent); }
+.icon { font-size: 44px; margin-bottom: 8px; }
+h2 { margin: 0 0 8px; font-size: 22px; }
+h3 { margin: 0 0 8px; font-size: 18px; }
+p { margin: 0 0 12px; color: var(--muted); font-size: 15px; line-height: 1.5; }
+ul { margin: 0 0 18px; padding-left: 18px; font-size: 14px; color: var(--muted); }
+li { margin: 4px 0; }
+.cta {
+  display: inline-block;
+  text-align: center;
+  padding: 11px 16px;
+  border-radius: 10px;
+  font-weight: 700;
+  font-size: 15px;
+  background: var(--primary);
+  color: #fff;
+}
+.course-card.alt .cta { background: var(--accent); }
+</style>
+</head>
+<body>
+<header>
+  <h1>🇩🇪 Deutsch Lernplattform</h1>
+  <p>Profil wählen & Kurs starten / Choose your profile & course</p>
+</header>
+
+<main>
+  <section class="panel" id="auth-panel">Lade Profil…</section>
+
+  <div class="courses">
+    <a class="course-card" href="/klasse7">
+      <div>
+        <div class="icon">📘</div>
+        <span class="badge">Schule · Klasse 7</span>
+        <h2>Die Sprachstarken 7 (Klett)</h2>
+        <p>Interaktives Training für Schülerinnen und Schüler der 7. Klasse — mit Fokus auf Lesen, Zuhören und Grammatik.</p>
+        <ul>
+          <li>7 Kapitel (Cornelia Funke, Pro & Kontra, Bericht, «Löcher» u. a.)</li>
+          <li>Lesetexte mit klickbaren Worterklärungen & Textbelegen</li>
+          <li>Hörverstehen & Lückentext-Diktate mit Audio</li>
+          <li>Grammatik: Wortarten, 4 Fälle, Verschiebeprobe, Zeiten & Kommas</li>
+        </ul>
+      </div>
+      <span class="cta">Klasse 7 starten →</span>
+    </a>
+
+    <a class="course-card alt" href="/a1-b2">
+      <div>
+        <div class="icon">🎓</div>
+        <span class="badge">Zertifikate · A1–B2</span>
+        <h2>Deutsch A1–B2 (Goethe / telc)</h2>
+        <p>Vokabelkarten, Lesen, Hören, Schreiben, Sprechen und Prüfungsvorbereitung für die Niveaus A1 bis B2.</p>
+        <ul>
+          <li>Lernkarten mit Bildern & Audio</li>
+          <li>Schreibtraining mit automatischem Feedback</li>
+          <li>Sprechübungen & Grammatik</li>
+          <li>Goethe- / telc-Prüfungsübersicht & Modelltests</li>
+        </ul>
+      </div>
+      <span class="cta">A1–B2 starten →</span>
+    </a>
+  </div>
+</main>
+
+<script>
+const AVATARS = ["🦊", "🦁", "🐼", "🚀", "🦉", "⚽", "🎨", "📚"];
+let selectedAvatar = AVATARS[0];
+const esc = (t) => String(t).replace(/[&<>"']/g, c => ({ "&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;" })[c]);
+
+async function loadAuth() {
+  const res = await fetch("/api/me");
+  const { user } = await res.json();
+  const panel = document.getElementById("auth-panel");
+
+  if (user) {
+    panel.innerHTML = `
+      <div class="user-banner">
+        <div>
+          <span style="font-size:28px;vertical-align:middle;margin-right:8px;">${esc(user.avatar)}</span>
+          <strong style="font-size:18px;">Hallo, ${esc(user.username)}!</strong>
+          <span style="margin-left:10px;font-weight:700;color:#d97706;">⭐ ${user.xp} XP</span>
+          <span style="margin-left:8px;font-size:13px;color:var(--muted);">(${user.done.length} Aufgaben gelöst · auf diesem Gerät angemeldet)</span>
+        </div>
+        <button class="btn alt" onclick="logoutUser()">Profil wechseln</button>
+      </div>
+    `;
+    return;
+  }
+
+  const pRes = await fetch("/api/profiles");
+  const profiles = await pRes.json();
+
+  panel.innerHTML = `
+    <h3>👤 Wer lernt heute?</h3>
+    <p style="margin-bottom:8px;">Wähle dein Profil (du bleibst auf diesem Gerät angemeldet) oder erstelle ein neues:</p>
+    <div class="profiles-grid" id="prof-list">
+      ${profiles.length
+        ? profiles.map(p => `
+          <button class="prof-btn" onclick="loginProfile(${p.id}, ${p.has_pin ? "true" : "false"}, ${JSON.stringify(p.username)})">
+            <span>${esc(p.avatar)}</span>
+            <span>${esc(p.username)}</span>
+            <span style="font-size:12px;color:var(--muted);">⭐ ${p.xp}</span>
+            ${p.has_pin ? '<span title="Mit PIN geschützt">🔒</span>' : ""}
+          </button>
+        `).join("")
+        : '<span style="color:var(--muted);font-size:14px;">Noch keine Profile vorhanden. Erstelle das erste Profil!</span>'}
+    </div>
+    <div id="pin-prompt" style="display:none;margin-bottom:12px;"></div>
+    <hr style="border:0;border-top:1px solid var(--border);margin:14px 0;">
+    <strong>+ Neues Profil erstellen</strong>
+    <div class="avatar-row" id="av-row">
+      ${AVATARS.map((a, i) => `<button type="button" class="av-opt ${i===0?"active":""}" onclick="pickAvatar('${a}', this)">${a}</button>`).join("")}
+    </div>
+    <div class="form-row">
+      <input id="reg-name" placeholder="Dein Name (z. B. Mia)" maxlength="30">
+      <input id="reg-pin" placeholder="Optional: 4-stelliger PIN" maxlength="4" inputmode="numeric" style="width:185px;">
+      <button class="btn" onclick="registerUser()">Profil erstellen</button>
+    </div>
+    <div class="msg" id="auth-msg"></div>
+  `;
+}
+
+window.pickAvatar = (av, btn) => {
+  selectedAvatar = av;
+  document.querySelectorAll(".av-opt").forEach(b => b.classList.remove("active"));
+  btn.classList.add("active");
+};
+
+window.loginProfile = async (id, hasPin, name) => {
+  if (hasPin) {
+    const box = document.getElementById("pin-prompt");
+    box.style.display = "block";
+    box.innerHTML = `
+      <div class="form-row">
+        <span><strong>PIN für ${esc(name)}:</strong></span>
+        <input id="login-pin" type="password" maxlength="4" inputmode="numeric" placeholder="4-stelliger PIN" style="width:140px;">
+        <button class="btn" onclick="submitPin(${id})">Anmelden</button>
+      </div>
+    `;
+    document.getElementById("login-pin").focus();
+    return;
+  }
+  await doLogin(id, "");
+};
+
+window.submitPin = async (id) => {
+  const pin = document.getElementById("login-pin").value;
+  await doLogin(id, pin);
+};
+
+async function doLogin(user_id, pin) {
+  const res = await fetch("/api/login", {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({ user_id, pin })
+  });
+  const data = await res.json();
+  if (!res.ok) {
+    document.getElementById("auth-msg").textContent = data.error || "Anmeldung fehlgeschlagen.";
+    return;
+  }
+  loadAuth();
+}
+
+window.registerUser = async () => {
+  const username = document.getElementById("reg-name").value;
+  const pin = document.getElementById("reg-pin").value;
+  const res = await fetch("/api/register", {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({ username, avatar: selectedAvatar, pin })
+  });
+  const data = await res.json();
+  if (!res.ok) {
+    document.getElementById("auth-msg").textContent = data.error || "Fehler bei der Registrierung.";
+    return;
+  }
+  loadAuth();
+};
+
+window.logoutUser = async () => {
+  await fetch("/api/logout", { method: "POST" });
+  loadAuth();
+};
+
+loadAuth();
+</script>
+</body>
+</html>
