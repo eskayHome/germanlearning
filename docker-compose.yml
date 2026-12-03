@@ -1,6 +1,5 @@
 services:
   german:
-    build: .
     image: ghcr.io/eskayhome/german-app:latest
     restart: unless-stopped
     environment:
