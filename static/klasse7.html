@@ -1,0 +1,1138 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Die Sprachstarken 7 — Klasse 7 Deutsch</title>
+<style>
+:root {
+  color-scheme: light dark;
+  --bg: #f4f6fb;
+  --card: #ffffff;
+  --ink: #1e2430;
+  --muted: #5d6678;
+  --border: #dce2ee;
+  --primary: #2563eb;
+  --primary-soft: #eff6ff;
+  --accent: #f59e0b;
+  --ok: #16a34a;
+  --ok-bg: #dcfce7;
+  --bad: #dc2626;
+  --bad-bg: #fee2e2;
+  --shadow: 0 2px 10px rgba(15, 23, 42, 0.06);
+  --chip-bg: #eef2ff;
+  --chip-ink: #1e40af;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0f172a;
+    --card: #1e293b;
+    --ink: #f1f5f9;
+    --muted: #94a3b8;
+    --border: #334155;
+    --primary: #3b82f6;
+    --primary-soft: #1e3a8a33;
+    --accent: #fbbf24;
+    --ok: #22c55e;
+    --ok-bg: #14532d66;
+    --bad: #f87171;
+    --bad-bg: #7f1d1d66;
+    --shadow: 0 4px 14px rgba(0, 0, 0, 0.35);
+    --chip-bg: #312e81;
+    --chip-ink: #c7d2fe;
+  }
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  background: var(--bg);
+  color: var(--ink);
+  line-height: 1.55;
+}
+header {
+  background: linear-gradient(135deg, #1e3a8a, #2563eb);
+  color: #fff;
+  padding: 14px 20px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.15);
+}
+.brand h1 { margin: 0; font-size: 20px; letter-spacing: -0.01em; }
+.brand small { opacity: 0.85; font-size: 13px; display: block; }
+.stats-bar {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+.pill {
+  background: rgba(255,255,255,0.16);
+  padding: 5px 12px;
+  border-radius: 999px;
+  font-size: 13px;
+  font-weight: 600;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+.pill.xp { background: #f59e0b; color: #1e2430; }
+.link-btn {
+  color: #fff;
+  text-decoration: none;
+  font-size: 13px;
+  opacity: 0.85;
+  border: 1px solid rgba(255,255,255,0.35);
+  padding: 4px 10px;
+  border-radius: 8px;
+}
+.link-btn:hover { opacity: 1; background: rgba(255,255,255,0.1); }
+
+nav {
+  background: var(--card);
+  border-bottom: 1px solid var(--border);
+  padding: 8px 16px;
+  display: flex;
+  gap: 8px;
+  overflow-x: auto;
+  position: sticky;
+  top: 0;
+  z-index: 20;
+}
+nav button {
+  border: 1px solid var(--border);
+  background: transparent;
+  color: var(--ink);
+  padding: 8px 14px;
+  border-radius: 10px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: all 0.15s ease;
+}
+nav button:hover { border-color: var(--primary); color: var(--primary); }
+nav button.active {
+  background: var(--primary);
+  color: #fff;
+  border-color: var(--primary);
+}
+
+main { max-width: 960px; margin: 0 auto; padding: 20px 16px 60px; }
+
+.hero {
+  background: var(--card);
+  border-radius: 16px;
+  padding: 20px;
+  box-shadow: var(--shadow);
+  border: 1px solid var(--border);
+  margin-bottom: 20px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+}
+.hero h2 { margin: 0 0 6px; font-size: 22px; }
+.hero p { margin: 0; color: var(--muted); font-size: 15px; }
+
+.progress-wrap { min-width: 220px; flex: 0 1 260px; }
+.progress-label { display: flex; justify-content: space-between; font-size: 13px; font-weight: 600; margin-bottom: 6px; }
+.progress-bar { height: 10px; background: var(--border); border-radius: 999px; overflow: hidden; }
+.progress-fill { height: 100%; background: linear-gradient(90deg, #2563eb, #16a34a); transition: width 0.35s ease; }
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 14px;
+}
+.card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 16px;
+  box-shadow: var(--shadow);
+  transition: transform 0.15s ease, border-color 0.15s ease;
+}
+.card.clickable { cursor: pointer; }
+.card.clickable:hover { transform: translateY(-2px); border-color: var(--primary); }
+.chap-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 12px;
+  font-weight: 700;
+  padding: 3px 10px;
+  border-radius: 999px;
+  color: #fff;
+  margin-bottom: 8px;
+}
+.card h3 { margin: 4px 0 6px; font-size: 17px; }
+.card p { margin: 0; color: var(--muted); font-size: 14px; }
+
+.filter-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+  margin-bottom: 16px;
+}
+.filter-bar select, .filter-bar button {
+  padding: 7px 12px;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  background: var(--card);
+  color: var(--ink);
+  font-size: 14px;
+}
+
+.btn {
+  padding: 9px 15px;
+  border: 0;
+  border-radius: 9px;
+  background: var(--primary);
+  color: #fff;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+.btn:hover { filter: brightness(1.06); }
+.btn.alt { background: #64748b; }
+.btn.ok { background: var(--ok); }
+.btn.ghost {
+  background: transparent;
+  color: var(--primary);
+  border: 1px solid var(--primary);
+}
+.btn.sm { padding: 5px 10px; font-size: 13px; }
+
+.reading-box {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 20px;
+  margin-bottom: 16px;
+  box-shadow: var(--shadow);
+}
+.para {
+  padding: 10px 12px;
+  border-radius: 10px;
+  margin: 8px 0;
+  font-size: 16px;
+  border-left: 3px solid transparent;
+  transition: background 0.25s ease, border-color 0.25s ease;
+}
+.para.evidence {
+  background: var(--ok-bg);
+  border-left-color: var(--ok);
+}
+.gloss-word {
+  border-bottom: 2px dashed var(--primary);
+  cursor: pointer;
+  font-weight: 600;
+  color: var(--primary);
+  padding: 0 2px;
+  border-radius: 3px;
+}
+.gloss-word:hover { background: var(--primary-soft); }
+.gloss-popup {
+  background: var(--primary-soft);
+  border: 1px solid var(--primary);
+  border-radius: 10px;
+  padding: 10px 14px;
+  margin: 10px 0;
+  font-size: 14px;
+}
+
+.q-card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 16px;
+  margin-bottom: 12px;
+}
+.opt {
+  display: block;
+  width: 100%;
+  text-align: left;
+  padding: 10px 14px;
+  margin: 6px 0;
+  border: 2px solid var(--border);
+  border-radius: 10px;
+  background: transparent;
+  color: var(--ink);
+  font-size: 15px;
+  cursor: pointer;
+}
+.opt:hover:not(:disabled) { border-color: var(--primary); background: var(--primary-soft); }
+.opt.right { border-color: var(--ok); background: var(--ok-bg); font-weight: 600; }
+.opt.wrong { border-color: var(--bad); background: var(--bad-bg); }
+
+.feedback {
+  margin-top: 10px;
+  padding: 10px 12px;
+  border-radius: 10px;
+  font-size: 14px;
+}
+.feedback.ok { background: var(--ok-bg); color: var(--ink); border: 1px solid var(--ok); }
+.feedback.bad { background: var(--bad-bg); color: var(--ink); border: 1px solid var(--bad); }
+
+.audio-panel {
+  background: var(--primary-soft);
+  border: 1px solid var(--primary);
+  border-radius: 14px;
+  padding: 16px;
+  margin-bottom: 16px;
+}
+.audio-controls { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-top: 10px; }
+.transcript {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 12px;
+  margin-top: 12px;
+  font-size: 15px;
+}
+
+.blank-input {
+  border: 2px solid var(--primary);
+  border-radius: 8px;
+  padding: 4px 8px;
+  font-size: 15px;
+  width: 135px;
+  background: var(--card);
+  color: var(--ink);
+  font-weight: 600;
+}
+.blank-input.right { border-color: var(--ok); background: var(--ok-bg); }
+.blank-input.wrong { border-color: var(--bad); background: var(--bad-bg); }
+
+.rule-card {
+  background: var(--primary-soft);
+  border-left: 4px solid var(--primary);
+  border-radius: 10px;
+  padding: 14px 16px;
+  margin-bottom: 16px;
+}
+.rule-card h4 { margin: 0 0 6px; color: var(--primary); }
+.rule-card ul { margin: 6px 0 0; padding-left: 18px; font-size: 14px; }
+
+.word-tokens { display: flex; flex-wrap: wrap; gap: 8px; margin: 12px 0; }
+.w-chip {
+  padding: 7px 12px;
+  border-radius: 10px;
+  border: 2px solid var(--border);
+  background: var(--card);
+  color: var(--ink);
+  font-size: 15px;
+  cursor: pointer;
+  user-select: none;
+}
+.w-chip.selected { border-color: var(--primary); background: var(--chip-bg); color: var(--chip-ink); font-weight: 700; }
+.w-chip.right { border-color: var(--ok); background: var(--ok-bg); }
+.w-chip.wrong { border-color: var(--bad); background: var(--bad-bg); }
+
+.comma-row { display: flex; flex-wrap: wrap; align-items: center; gap: 4px; margin: 14px 0; font-size: 17px; }
+.comma-gap {
+  min-width: 24px;
+  height: 30px;
+  border-radius: 6px;
+  border: 1px dashed var(--border);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  font-weight: 800;
+  color: var(--primary);
+  padding: 0 4px;
+}
+.comma-gap.active { background: var(--primary); color: #fff; border-style: solid; }
+.comma-gap.right { background: var(--ok); color: #fff; border-color: var(--ok); }
+.comma-gap.wrong { background: var(--bad); color: #fff; border-color: var(--bad); }
+
+.reorder-zone {
+  min-height: 52px;
+  border: 2px dashed var(--primary);
+  border-radius: 12px;
+  padding: 10px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 10px 0;
+  background: var(--primary-soft);
+}
+.s-chip {
+  padding: 8px 13px;
+  border-radius: 10px;
+  background: var(--card);
+  border: 2px solid var(--border);
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+}
+.s-chip:hover { border-color: var(--primary); }
+
+.tag {
+  display: inline-block;
+  font-size: 12px;
+  padding: 2px 8px;
+  border-radius: 6px;
+  background: var(--chip-bg);
+  color: var(--chip-ink);
+  font-weight: 600;
+}
+.done-badge {
+  color: var(--ok);
+  font-weight: 700;
+  font-size: 13px;
+}
+</style>
+</head>
+<body>
+<header>
+  <div class="brand">
+    <h1>📘 Die Sprachstarken 7 — Klasse 7</h1>
+    <small>Interaktives Deutsch-Training: Lesen · Zuhören · Grammatik</small>
+  </div>
+  <div class="stats-bar">
+    <span class="pill xp" id="xp-pill">⭐ 0 XP</span>
+    <span class="pill" id="rank-pill">🌱 Wort-Entdecker</span>
+    <a class="link-btn" href="/a1-b2">A1–B2 Modus</a>
+  </div>
+</header>
+
+<nav id="main-nav">
+  <button data-tab="overview" class="active">🏠 Übersicht</button>
+  <button data-tab="reading">📖 Lesen</button>
+  <button data-tab="listening">🎧 Zuhören</button>
+  <button data-tab="grammar">📐 Grammatik</button>
+</nav>
+
+<main id="app">Lade Inhalte…</main>
+
+<script>
+const $ = (s) => document.querySelector(s);
+const esc = (t) => String(t).replace(/[&<>"']/g, c => ({ "&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;" })[c]);
+
+const STORAGE_KEY = "sprachstarken7_progress_v1";
+let DATA = null;
+let state = {
+  tab: "overview",
+  chapterFilter: "all",
+  activeReadingId: null,
+  activeListeningId: null,
+  activeGrammarId: null,
+  progress: loadProgress()
+};
+
+function loadProgress() {
+  try {
+    const raw = localStorage.getItem(STORAGE_KEY);
+    if (raw) return JSON.parse(raw);
+  } catch {}
+  return { xp: 0, done: {} };
+}
+
+function saveProgress() {
+  try { localStorage.setItem(STORAGE_KEY, JSON.stringify(state.progress)); } catch {}
+  updateHeaderStats();
+}
+
+function awardXP(id, amount) {
+  if (!state.progress.done[id]) {
+    state.progress.done[id] = true;
+    state.progress.xp += amount;
+    saveProgress();
+    return true;
+  }
+  return false;
+}
+
+function getRank(xp) {
+  if (xp >= 250) return "🏆 Sprachstarke/r";
+  if (xp >= 150) return "🚀 Grammatik-Ass";
+  if (xp >= 70) return "✍️ Satz-Profi";
+  return "🌱 Wort-Entdecker";
+}
+
+function updateHeaderStats() {
+  const xp = state.progress.xp || 0;
+  $("#xp-pill").textContent = `⭐ ${xp} XP`;
+  $("#rank-pill").textContent = getRank(xp);
+}
+
+// --- Audio / TTS (uses /api/tts if available, falls back seamlessly to Web Speech API) ---
+let currentAudio = null;
+let activeBtn = null;
+
+function stopAudio() {
+  if (currentAudio) {
+    currentAudio.pause();
+    currentAudio = null;
+  }
+  if (window.speechSynthesis) {
+    window.speechSynthesis.cancel();
+  }
+  if (activeBtn) {
+    activeBtn.textContent = activeBtn.dataset.label || "▶ Anhören";
+    activeBtn = null;
+  }
+}
+
+async function speakGerman(text, { voice = "katja", slow = false, btn = null } = {}) {
+  stopAudio();
+  if (btn) {
+    btn.dataset.label = btn.textContent;
+    btn.textContent = "🔊 Spricht…";
+    activeBtn = btn;
+  }
+  const url = `/api/tts?text=${encodeURIComponent(text)}&voice=${encodeURIComponent(voice)}&slow=${slow ? "1" : "0"}`;
+  try {
+    const res = await fetch(url);
+    if (!res.ok) throw new Error("TTS unavailable");
+    const blob = await res.blob();
+    const audioUrl = URL.createObjectURL(blob);
+    currentAudio = new Audio(audioUrl);
+    currentAudio.onended = () => { URL.revokeObjectURL(audioUrl); stopAudio(); };
+    currentAudio.onerror = () => { URL.revokeObjectURL(audioUrl); fallbackSpeak(text, slow); };
+    await currentAudio.play();
+  } catch {
+    fallbackSpeak(text, slow);
+  }
+}
+
+function fallbackSpeak(text, slow) {
+  if (!window.speechSynthesis) {
+    alert("Sprachausgabe wird in diesem Browser leider nicht unterstützt.");
+    stopAudio();
+    return;
+  }
+  const utter = new SpeechSynthesisUtterance(text);
+  utter.lang = "de-DE";
+  utter.rate = slow ? 0.78 : 0.98;
+  const voices = window.speechSynthesis.getVoices();
+  const deVoice = voices.find(v => v.lang.startsWith("de"));
+  if (deVoice) utter.voice = deVoice;
+  utter.onend = () => stopAudio();
+  utter.onerror = () => stopAudio();
+  window.speechSynthesis.speak(utter);
+}
+
+// --- Navigation ---
+document.querySelectorAll("#main-nav button").forEach(btn => {
+  btn.addEventListener("click", () => {
+    stopAudio();
+    state.tab = btn.dataset.tab;
+    state.activeReadingId = null;
+    state.activeListeningId = null;
+    state.activeGrammarId = null;
+    setActiveNav();
+    render();
+  });
+});
+
+function setActiveNav() {
+  document.querySelectorAll("#main-nav button").forEach(b => {
+    b.classList.toggle("active", b.dataset.tab === state.tab);
+  });
+}
+
+function chapterById(id) {
+  return DATA.chapters.find(c => c.id === id) || DATA.chapters[0];
+}
+
+function totalTasksCount() {
+  const r = DATA.reading.reduce((acc, x) => acc + x.questions.length, 0);
+  const l = DATA.listening.reduce((acc, x) => acc + x.questions.length + (x.fill_blanks ? 1 : 0), 0);
+  const g = DATA.grammar.reduce((acc, x) => acc + x.exercises.length, 0);
+  return r + l + g;
+}
+
+function render() {
+  updateHeaderStats();
+  const app = $("#app");
+  if (state.tab === "overview") return renderOverview(app);
+  if (state.tab === "reading") return renderReading(app);
+  if (state.tab === "listening") return renderListening(app);
+  if (state.tab === "grammar") return renderGrammar(app);
+}
+
+function renderOverview(app) {
+  const total = totalTasksCount();
+  const doneCount = Object.keys(state.progress.done).length;
+  const pct = total ? Math.round((doneCount / total) * 100) : 0;
+
+  let html = `
+    <div class="hero">
+      <div>
+        <h2>Willkommen in Klasse 7!</h2>
+        <p>${esc(DATA.meta.reference)} — Wähle ein Kapitel oder trainiere gezielt <strong>Lesen</strong>, <strong>Zuhören</strong> und <strong>Grammatik</strong>.</p>
+      </div>
+      <div class="progress-wrap">
+        <div class="progress-label"><span>Gesamtfortschritt</span><span>${doneCount} / ${total} (${pct}%)</span></div>
+        <div class="progress-bar"><div class="progress-fill" style="width:${pct}%"></div></div>
+      </div>
+    </div>
+
+    <div class="grid" style="margin-bottom:24px;">
+      <div class="card clickable" onclick="jumpTo('reading')">
+        <h3>📖 Lesen (${DATA.reading.length} Texte)</h3>
+        <p>Biografien, Sachtexte, Argumentationen & Jugendbuch-Auszüge mit klickbaren Worterklärungen und Textbelegen.</p>
+      </div>
+      <div class="card clickable" onclick="jumpTo('listening')">
+        <h3>🎧 Zuhören (${DATA.listening.length} Hörtexte)</h3>
+        <p>Interviews, Diskussionen, Durchsagen & Hördiktate mit Tempo-Regler und Lückentext-Training.</p>
+      </div>
+      <div class="card clickable" onclick="jumpTo('grammar')">
+        <h3>📐 Grammatik (${DATA.grammar.length} Module)</h3>
+        <p>Wortarten, 4 Fälle, Verschiebeprobe, Zeiten (Verbenfächer), Kommasetzung & Rechtschreibung.</p>
+      </div>
+    </div>
+
+    <h3 style="margin-bottom:12px;">📚 Kapitel aus «Die Sprachstarken 7»</h3>
+    <div class="grid">
+  `;
+
+  for (const ch of DATA.chapters) {
+    const rCount = DATA.reading.filter(x => x.chapter === ch.id).length;
+    const lCount = DATA.listening.filter(x => x.chapter === ch.id).length;
+    const gCount = DATA.grammar.filter(x => x.chapter === ch.id).length;
+    html += `
+      <div class="card clickable" onclick="openChapter('${ch.id}')">
+        <span class="chap-badge" style="background:${ch.color}">${ch.icon} Kapitel ${ch.number}</span>
+        <h3>${esc(ch.title)}</h3>
+        <p style="margin-bottom:10px;">${esc(ch.subtitle)}</p>
+        <div style="display:flex;gap:6px;flex-wrap:wrap;">
+          ${rCount ? `<span class="tag">📖 ${rCount} Lesen</span>` : ""}
+          ${lCount ? `<span class="tag">🎧 ${lCount} Hören</span>` : ""}
+          ${gCount ? `<span class="tag">📐 ${gCount} Grammatik</span>` : ""}
+        </div>
+      </div>
+    `;
+  }
+  html += `</div>`;
+  app.innerHTML = html;
+}
+
+window.jumpTo = (tab, chapter = "all") => {
+  stopAudio();
+  state.tab = tab;
+  state.chapterFilter = chapter;
+  state.activeReadingId = null;
+  state.activeListeningId = null;
+  state.activeGrammarId = null;
+  setActiveNav();
+  render();
+};
+
+window.openChapter = (chapId) => {
+  const hasR = DATA.reading.some(x => x.chapter === chapId);
+  const hasL = DATA.listening.some(x => x.chapter === chapId);
+  const target = hasR ? "reading" : hasL ? "listening" : "grammar";
+  jumpTo(target, chapId);
+};
+
+function renderFilterBar(tab) {
+  return `
+    <div class="filter-bar">
+      <label for="chap-sel"><strong>Kapitel filtern:</strong></label>
+      <select id="chap-sel" onchange="state.chapterFilter=this.value; state.activeReadingId=null; state.activeListeningId=null; state.activeGrammarId=null; render();">
+        <option value="all" ${state.chapterFilter === "all" ? "selected" : ""}>Alle Kapitel</option>
+        ${DATA.chapters.map(c => `<option value="${c.id}" ${state.chapterFilter === c.id ? "selected" : ""}>Kap. ${c.number}: ${esc(c.title)}</option>`).join("")}
+      </select>
+    </div>
+  `;
+}
+
+// ==================== READING ====================
+function renderReading(app) {
+  if (state.activeReadingId) {
+    const item = DATA.reading.find(r => r.id === state.activeReadingId);
+    if (item) return renderReadingDetail(app, item);
+  }
+  const items = state.chapterFilter === "all"
+    ? DATA.reading
+    : DATA.reading.filter(r => r.chapter === state.chapterFilter);
+
+  let html = `<h2>📖 Lesetraining</h2>${renderFilterBar("reading")}<div class="grid">`;
+  for (const r of items) {
+    const ch = chapterById(r.chapter);
+    const doneQ = r.questions.filter((_, i) => state.progress.done[`${r.id}_q${i}`]).length;
+    html += `
+      <div class="card clickable" onclick="state.activeReadingId='${r.id}'; render();">
+        <span class="chap-badge" style="background:${ch.color}">${ch.icon} Kap. ${ch.number} · ${esc(r.text_type)}</span>
+        <h3>${esc(r.title)}</h3>
+        <p>${esc(r.difficulty)} · ${r.questions.length} Fragen</p>
+        <div style="margin-top:8px;" class="done-badge">${doneQ === r.questions.length ? "✅ Abgeschlossen" : `${doneQ}/${r.questions.length} gelöst`}</div>
+      </div>
+    `;
+  }
+  if (!items.length) html += `<p>Keine Lesetexte in diesem Kapitel. Wähle «Alle Kapitel».</p>`;
+  html += `</div>`;
+  app.innerHTML = html;
+}
+
+function highlightGlossary(text, glossary) {
+  if (!glossary) return esc(text);
+  let out = esc(text);
+  for (const word of Object.keys(glossary)) {
+    const re = new RegExp(`\\b(${word.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")})\\b`, "g");
+    out = out.replace(re, `<span class="gloss-word" onclick="showGloss('${esc(word)}')">$1</span>`);
+  }
+  return out;
+}
+
+window.showGloss = (word) => {
+  const item = DATA.reading.find(r => r.id === state.activeReadingId);
+  if (!item || !item.glossary || !item.glossary[word]) return;
+  const g = item.glossary[word];
+  const box = $("#gloss-box");
+  box.style.display = "block";
+  box.innerHTML = `<strong>💡 ${esc(word)}</strong> <span class="tag">${esc(g.pos)}</span><br>${esc(g.explanation)}`;
+};
+
+function renderReadingDetail(app, item) {
+  const ch = chapterById(item.chapter);
+  let html = `
+    <button class="btn alt sm" style="margin-bottom:12px;" onclick="stopAudio(); state.activeReadingId=null; render();">← Zurück zu Lesen</button>
+    <div class="reading-box">
+      <div style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;align-items:center;">
+        <span class="chap-badge" style="background:${ch.color}">${ch.icon} Kap. ${ch.number} · ${esc(item.text_type)}</span>
+        <button class="btn sm ghost" onclick="speakGerman(${JSON.stringify(item.paragraphs.join(' '))}, {btn:this})">🔊 Text vorlesen</button>
+      </div>
+      <h2 style="margin:6px 0 8px;">${esc(item.title)}</h2>
+      <p style="font-size:13px;color:var(--muted);margin-top:0;">Tipp: Klicke auf <span class="gloss-word">unterstrichene Wörter</span> für eine Worterklärung.</p>
+      <div id="gloss-box" class="gloss-popup" style="display:none;"></div>
+      ${item.paragraphs.map((p, idx) => `<div class="para" id="para-${idx}">${highlightGlossary(p, item.glossary)}</div>`).join("")}
+    </div>
+    <h3>Verständnisfragen</h3>
+  `;
+
+  item.questions.forEach((q, qi) => {
+    const qKey = `${item.id}_q${qi}`;
+    html += `
+      <div class="q-card" id="qcard-${qi}">
+        <strong>${qi + 1}. ${esc(q.q)}</strong>
+        <div style="margin-top:8px;">
+          ${q.options.map((opt, oi) => `
+            <button class="opt" onclick="answerReading('${item.id}', ${qi}, ${oi}, this)">${esc(opt)}</button>
+          `).join("")}
+        </div>
+        <div id="rfb-${qi}"></div>
+      </div>
+    `;
+  });
+  app.innerHTML = html;
+}
+
+window.answerReading = (id, qi, oi, btn) => {
+  const item = DATA.reading.find(r => r.id === id);
+  const q = item.questions[qi];
+  const card = $(`#qcard-${qi}`);
+  card.querySelectorAll(".opt").forEach((b, idx) => {
+    b.disabled = true;
+    if (idx === q.answer) b.classList.add("right");
+    else if (idx === oi) b.classList.add("wrong");
+  });
+  const ok = oi === q.answer;
+  if (ok) awardXP(`${id}_q${qi}`, 15);
+  document.querySelectorAll(".para").forEach(p => p.classList.remove("evidence"));
+  if (typeof q.evidence_paragraph === "number") {
+    const pEl = $(`#para-${q.evidence_paragraph}`);
+    if (pEl) pEl.classList.add("evidence");
+  }
+  $(`#rfb-${qi}`).innerHTML = `
+    <div class="feedback ${ok ? "ok" : "bad"}">
+      ${ok ? "✅ Richtig! (+15 XP)" : "❌ Nicht ganz."} ${esc(q.explanation)}
+      ${typeof q.evidence_paragraph === "number" ? "<br><small>📌 Die passende Textstelle wurde oben grün markiert.</small>" : ""}
+    </div>
+  `;
+};
+
+// ==================== LISTENING ====================
+function renderListening(app) {
+  if (state.activeListeningId) {
+    const item = DATA.listening.find(l => l.id === state.activeListeningId);
+    if (item) return renderListeningDetail(app, item);
+  }
+  const items = state.chapterFilter === "all"
+    ? DATA.listening
+    : DATA.listening.filter(l => l.chapter === state.chapterFilter);
+
+  let html = `<h2>🎧 Hörverstehen & Diktat</h2>${renderFilterBar("listening")}<div class="grid">`;
+  for (const l of items) {
+    const ch = chapterById(l.chapter);
+    const total = l.questions.length + (l.fill_blanks ? 1 : 0);
+    const done = l.questions.filter((_, i) => state.progress.done[`${l.id}_q${i}`]).length
+      + (l.fill_blanks && state.progress.done[`${l.id}_dict`] ? 1 : 0);
+    html += `
+      <div class="card clickable" onclick="state.activeListeningId='${l.id}'; render();">
+        <span class="chap-badge" style="background:${ch.color}">${ch.icon} Kap. ${ch.number} · ${esc(l.format)}</span>
+        <h3>${esc(l.title)}</h3>
+        <p>${l.questions.length} Hörfragen${l.fill_blanks ? " + Lückentext-Diktat" : ""}</p>
+        <div style="margin-top:8px;" class="done-badge">${done === total ? "✅ Abgeschlossen" : `${done}/${total} gelöst`}</div>
+      </div>
+    `;
+  }
+  if (!items.length) html += `<p>Keine Hörtexte in diesem Kapitel. Wähle «Alle Kapitel».</p>`;
+  html += `</div>`;
+  app.innerHTML = html;
+}
+
+function renderListeningDetail(app, item) {
+  const ch = chapterById(item.chapter);
+  const fullText = item.script.map(s => s.text).join(" ");
+  let html = `
+    <button class="btn alt sm" style="margin-bottom:12px;" onclick="stopAudio(); state.activeListeningId=null; render();">← Zurück zu Zuhören</button>
+    <div class="audio-panel">
+      <span class="chap-badge" style="background:${ch.color}">${ch.icon} Kap. ${ch.number} · ${esc(item.format)}</span>
+      <h2 style="margin:6px 0;">${esc(item.title)}</h2>
+      <p style="margin:0;font-size:14px;">Höre zuerst aufmerksam zu, bevor du das Transkript öffnest.</p>
+      <div class="audio-controls">
+        <button class="btn" onclick="playListening('${item.id}', false, this)">▶ Normal abspielen</button>
+        <button class="btn ghost" onclick="playListening('${item.id}', true, this)">🐢 Langsam (0.8×)</button>
+        <button class="btn alt" onclick="stopAudio()">⏹ Stopp</button>
+        <button class="btn sm ghost" onclick="toggleTranscript()">📄 Transkript zeigen/verstecken</button>
+      </div>
+      <div id="transcript-box" class="transcript" style="display:none;">
+        ${item.script.map(s => `<p style="margin:6px 0;"><strong>${esc(s.speaker)}:</strong> ${esc(s.text)}</p>`).join("")}
+      </div>
+    </div>
+
+    <h3>1. Hörverständnis-Fragen</h3>
+  `;
+
+  item.questions.forEach((q, qi) => {
+    html += `
+      <div class="q-card" id="lqcard-${qi}">
+        <strong>${qi + 1}. ${esc(q.q)}</strong>
+        <div style="margin-top:8px;">
+          ${q.options.map((opt, oi) => `
+            <button class="opt" onclick="answerListening('${item.id}', ${qi}, ${oi})">${esc(opt)}</button>
+          `).join("")}
+        </div>
+        <div id="lfb-${qi}"></div>
+      </div>
+    `;
+  });
+
+  if (item.fill_blanks) {
+    const fb = item.fill_blanks;
+    let bIdx = 0;
+    const sentenceHtml = fb.parts.map(part => {
+      if (part === null) {
+        const idx = bIdx++;
+        return `<input class="blank-input" id="lblank-${idx}" placeholder="Wort ${idx + 1}" autocomplete="off">`;
+      }
+      return esc(part);
+    }).join("");
+    html += `
+      <h3 style="margin-top:20px;">2. Hördiktat — Lücken ausfüllen</h3>
+      <div class="q-card">
+        <div style="margin-bottom:10px;display:flex;gap:8px;flex-wrap:wrap;align-items:center;">
+          <button class="btn sm" onclick="speakGerman(${JSON.stringify(fb.audio_text)}, {voice:'${item.voice}', slow:true, btn:this})">🎧 Satz langsam anhören</button>
+          <span class="tag">💡 Tipp: ${esc(fb.hint)}</span>
+        </div>
+        <div style="font-size:16px;line-height:2.1;">${sentenceHtml}</div>
+        <button class="btn ok sm" style="margin-top:12px;" onclick="checkListeningBlanks('${item.id}')">✓ Überprüfen</button>
+        <div id="lblank-fb"></div>
+      </div>
+    `;
+  }
+  app.innerHTML = html;
+}
+
+window.playListening = (id, slow, btn) => {
+  const item = DATA.listening.find(l => l.id === id);
+  const fullText = item.script.map(s => s.text).join(" ");
+  speakGerman(fullText, { voice: item.voice || "katja", slow, btn });
+};
+
+window.toggleTranscript = () => {
+  const box = $("#transcript-box");
+  box.style.display = box.style.display === "none" ? "block" : "none";
+};
+
+window.answerListening = (id, qi, oi) => {
+  const item = DATA.listening.find(l => l.id === id);
+  const q = item.questions[qi];
+  const card = $(`#lqcard-${qi}`);
+  card.querySelectorAll(".opt").forEach((b, idx) => {
+    b.disabled = true;
+    if (idx === q.answer) b.classList.add("right");
+    else if (idx === oi) b.classList.add("wrong");
+  });
+  const ok = oi === q.answer;
+  if (ok) awardXP(`${id}_q${qi}`, 15);
+  $(`#lfb-${qi}`).innerHTML = `
+    <div class="feedback ${ok ? "ok" : "bad"}">
+      ${ok ? "✅ Richtig! (+15 XP)" : "❌ Nicht ganz."} ${esc(q.explanation)}
+    </div>
+  `;
+};
+
+window.checkListeningBlanks = (id) => {
+  const item = DATA.listening.find(l => l.id === id);
+  const answers = item.fill_blanks.answers;
+  let allRight = true;
+  answers.forEach((ans, idx) => {
+    const inp = $(`#lblank-${idx}`);
+    const val = inp.value.trim();
+    inp.classList.remove("right", "wrong");
+    if (val === ans) {
+      inp.classList.add("right");
+    } else {
+      inp.classList.add("wrong");
+      allRight = false;
+    }
+  });
+  if (allRight) awardXP(`${id}_dict`, 25);
+  $("#lblank-fb").innerHTML = `
+    <div class="feedback ${allRight ? "ok" : "bad"}">
+      ${allRight
+        ? "✅ Perfekt gehört und richtig geschrieben! (+25 XP)"
+        : `❌ Noch nicht ganz. Achte auch auf Gross-/Kleinschreibung. Lösung: <strong>${answers.map(esc).join(", ")}</strong>`}
+    </div>
+  `;
+};
+
+// ==================== GRAMMAR ====================
+function renderGrammar(app) {
+  if (state.activeGrammarId) {
+    const mod = DATA.grammar.find(g => g.id === state.activeGrammarId);
+    if (mod) return renderGrammarDetail(app, mod);
+  }
+  const items = state.chapterFilter === "all"
+    ? DATA.grammar
+    : DATA.grammar.filter(g => g.chapter === state.chapterFilter);
+
+  let html = `<h2>📐 Grammatik & Rechtschreibung</h2>${renderFilterBar("grammar")}<div class="grid">`;
+  for (const g of items) {
+    const ch = chapterById(g.chapter);
+    const done = g.exercises.filter(e => state.progress.done[e.id]).length;
+    html += `
+      <div class="card clickable" onclick="state.activeGrammarId='${g.id}'; render();">
+        <span class="chap-badge" style="background:${ch.color}">${ch.icon} Kap. ${ch.number}</span>
+        <h3>${esc(g.topic)}</h3>
+        <p>${g.exercises.length} interaktive Übungen</p>
+        <div style="margin-top:8px;" class="done-badge">${done === g.exercises.length ? "✅ Abgeschlossen" : `${done}/${g.exercises.length} gelöst`}</div>
+      </div>
+    `;
+  }
+  if (!items.length) html += `<p>Keine Grammatikmodule in diesem Kapitel. Wähle «Alle Kapitel».</p>`;
+  html += `</div>`;
+  app.innerHTML = html;
+}
+
+const grammarWorkState = {};
+
+function renderGrammarDetail(app, mod) {
+  const ch = chapterById(mod.chapter);
+  let html = `
+    <button class="btn alt sm" style="margin-bottom:12px;" onclick="state.activeGrammarId=null; render();">← Zurück zu Grammatik</button>
+    <span class="chap-badge" style="background:${ch.color}">${ch.icon} Kap. ${ch.number}</span>
+    <h2 style="margin:4px 0 12px;">${esc(mod.topic)}</h2>
+
+    <div class="rule-card">
+      <h4>📘 Regelkarte: ${esc(mod.rule_card.title)}</h4>
+      <p style="margin:4px 0;">${esc(mod.rule_card.explanation)}</p>
+      <p style="margin:6px 0;font-size:14px;"><strong>💡 Merkhilfe:</strong> ${esc(mod.rule_card.tip)}</p>
+      <ul>${mod.rule_card.examples.map(ex => `<li>${esc(ex)}</li>`).join("")}</ul>
+    </div>
+  `;
+
+  mod.exercises.forEach((ex, idx) => {
+    html += `<div class="q-card" id="gcard-${ex.id}">`;
+    if (ex.type === "word_tag") {
+      grammarWorkState[ex.id] = new Set();
+      html += `
+        <strong>${idx + 1}. ${esc(ex.instruction)}</strong>
+        <div class="word-tokens">
+          ${ex.words.map((w, wi) => `<span class="w-chip" id="wt-${ex.id}-${wi}" onclick="toggleWordTag('${ex.id}', ${wi}, this)">${esc(w.text)}</span>`).join("")}
+        </div>
+        <button class="btn ok sm" onclick="checkWordTag('${mod.id}', '${ex.id}')">✓ Überprüfen</button>
+      `;
+    } else if (ex.type === "case_quiz" || ex.type === "fill") {
+      html += `
+        <strong>${idx + 1}. ${esc(ex.instruction || ex.question)}</strong>
+        ${ex.sentence ? `<p style="font-size:17px;margin:8px 0;">${esc(ex.sentence).replace(/\[(.*?)\]/g, '<mark style="padding:2px 6px;border-radius:6px;">$1</mark>')}</p>` : ""}
+        ${ex.prompt ? `<p style="font-size:17px;margin:8px 0;">${esc(ex.prompt)}</p>` : ""}
+        ${ex.sentence && ex.instruction ? "" : (ex.sentence ? `<p style="margin:4px 0 8px;">${esc(ex.question)}</p>` : "")}
+        <div>
+          ${ex.options.map((opt, oi) => `<button class="opt" onclick="checkGrammarMC('${mod.id}', '${ex.id}', ${oi})">${esc(opt)}</button>`).join("")}
+        </div>
+      `;
+    } else if (ex.type === "reorder") {
+      grammarWorkState[ex.id] = { picked: [] };
+      html += `
+        <strong>${idx + 1}. ${esc(ex.instruction)}</strong>
+        <p style="font-size:13px;color:var(--muted);margin:4px 0;">Klicke die Satzglieder in der richtigen Reihenfolge an:</p>
+        <div class="reorder-zone" id="rzone-${ex.id}"><span style="color:var(--muted);font-size:14px;">Hier erscheint dein Satz…</span></div>
+        <div style="display:flex;flex-wrap:wrap;gap:8px;margin:10px 0;" id="rpool-${ex.id}">
+          ${ex.chunks.map((c, ci) => `<span class="s-chip" id="schip-${ex.id}-${ci}" onclick="pickChunk('${ex.id}', ${ci}, ${JSON.stringify(c)})">${esc(c)}</span>`).join("")}
+        </div>
+        <div style="display:flex;gap:8px;flex-wrap:wrap;">
+          <button class="btn ok sm" onclick="checkReorder('${mod.id}', '${ex.id}')">✓ Satz prüfen</button>
+          <button class="btn alt sm" onclick="resetReorder('${mod.id}', '${ex.id}')">↺ Zurücksetzen</button>
+        </div>
+      `;
+    } else if (ex.type === "comma") {
+      grammarWorkState[ex.id] = new Set();
+      html += `
+        <strong>${idx + 1}. ${esc(ex.instruction)}</strong>
+        <div class="comma-row">
+          ${ex.words.map((w, wi) => `
+            <span>${esc(w)}</span>
+            ${wi < ex.words.length - 1 ? `<span class="comma-gap" id="cg-${ex.id}-${wi}" onclick="toggleComma('${ex.id}', ${wi}, this)">·</span>` : ""}
+          `).join("")}
+        </div>
+        <button class="btn ok sm" onclick="checkComma('${mod.id}', '${ex.id}')">✓ Kommas prüfen</button>
+      `;
+    }
+    html += `<div id="gfb-${ex.id}"></div></div>`;
+  });
+  app.innerHTML = html;
+}
+
+function findGrammarEx(modId, exId) {
+  const mod = DATA.grammar.find(g => g.id === modId);
+  return mod.exercises.find(e => e.id === exId);
+}
+
+window.toggleWordTag = (exId, wi, el) => {
+  const set = grammarWorkState[exId];
+  if (set.has(wi)) { set.delete(wi); el.classList.remove("selected"); }
+  else { set.add(wi); el.classList.add("selected"); }
+};
+
+window.checkWordTag = (modId, exId) => {
+  const ex = findGrammarEx(modId, exId);
+  const picked = grammarWorkState[exId];
+  let perfect = true;
+  ex.words.forEach((w, wi) => {
+    const el = $(`#wt-${exId}-${wi}`);
+    el.classList.remove("right", "wrong");
+    const isTarget = w.tag === ex.target_tag;
+    const isPicked = picked.has(wi);
+    if (isTarget && isPicked) el.classList.add("right");
+    else if (isTarget !== isPicked) { el.classList.add("wrong"); perfect = false; }
+  });
+  if (perfect) awardXP(exId, 20);
+  $(`#gfb-${exId}`).innerHTML = `
+    <div class="feedback ${perfect ? "ok" : "bad"}">
+      ${perfect ? "✅ Alle richtig gefunden! (+20 XP)" : "❌ Schau dir die rot markierten Wörter noch einmal an."} ${esc(ex.explanation)}
+    </div>
+  `;
+};
+
+window.checkGrammarMC = (modId, exId, oi) => {
+  const ex = findGrammarEx(modId, exId);
+  const card = $(`#gcard-${exId}`);
+  card.querySelectorAll(".opt").forEach((b, idx) => {
+    b.disabled = true;
+    if (idx === ex.answer) b.classList.add("right");
+    else if (idx === oi) b.classList.add("wrong");
+  });
+  const ok = oi === ex.answer;
+  if (ok) awardXP(exId, 15);
+  $(`#gfb-${exId}`).innerHTML = `
+    <div class="feedback ${ok ? "ok" : "bad"}">
+      ${ok ? "✅ Richtig! (+15 XP)" : "❌ Nicht ganz."} ${esc(ex.explanation)}
+    </div>
+  `;
+};
+
+window.pickChunk = (exId, ci, text) => {
+  const st = grammarWorkState[exId];
+  if (st.picked.some(p => p.ci === ci)) return;
+  st.picked.push({ ci, text });
+  $(`#schip-${exId}-${ci}`).style.opacity = "0.35";
+  renderReorderZone(exId);
+};
+
+function renderReorderZone(exId) {
+  const st = grammarWorkState[exId];
+  const zone = $(`#rzone-${exId}`);
+  if (!st.picked.length) {
+    zone.innerHTML = `<span style="color:var(--muted);font-size:14px;">Hier erscheint dein Satz…</span>`;
+    return;
+  }
+  zone.innerHTML = st.picked.map((p, idx) => `<span class="s-chip" onclick="unpickChunk('${exId}', ${idx})">${esc(p.text)}</span>`).join("");
+}
+
+window.unpickChunk = (exId, idx) => {
+  const st = grammarWorkState[exId];
+  const [removed] = st.picked.splice(idx, 1);
+  $(`#schip-${exId}-${removed.ci}`).style.opacity = "1";
+  renderReorderZone(exId);
+};
+
+window.resetReorder = (modId, exId) => {
+  const ex = findGrammarEx(modId, exId);
+  grammarWorkState[exId] = { picked: [] };
+  ex.chunks.forEach((_, ci) => { $(`#schip-${exId}-${ci}`).style.opacity = "1"; });
+  renderReorderZone(exId);
+  $(`#gfb-${exId}`).innerHTML = "";
+};
+
+window.checkReorder = (modId, exId) => {
+  const ex = findGrammarEx(modId, exId);
+  const userOrder = grammarWorkState[exId].picked.map(p => p.text);
+  const ok = ex.valid_orders.some(v => v.length === userOrder.length && v.every((w, i) => w === userOrder[i]));
+  if (ok) awardXP(exId, 25);
+  $(`#gfb-${exId}`).innerHTML = `
+    <div class="feedback ${ok ? "ok" : "bad"}">
+      ${ok ? "✅ Stark! (+25 XP) " + esc(ex.explanation) : "❌ Prüfe die Verb-Zweit-Stellung (Position 2) und ob alle Satzglieder verwendet wurden."}
+    </div>
+  `;
+};
+
+window.toggleComma = (exId, wi, el) => {
+  const set = grammarWorkState[exId];
+  if (set.has(wi)) { set.delete(wi); el.classList.remove("active"); el.textContent = "·"; }
+  else { set.add(wi); el.classList.add("active"); el.textContent = ","; }
+};
+
+window.checkComma = (modId, exId) => {
+  const ex = findGrammarEx(modId, exId);
+  const picked = grammarWorkState[exId];
+  const expected = new Set(ex.comma_after_indices);
+  let ok = picked.size === expected.size && [...expected].every(i => picked.has(i));
+  for (let wi = 0; wi < ex.words.length - 1; wi++) {
+    const el = $(`#cg-${exId}-${wi}`);
+    el.classList.remove("right", "wrong");
+    if (expected.has(wi) && picked.has(wi)) el.classList.add("right");
+    else if (expected.has(wi) !== picked.has(wi)) el.classList.add("wrong");
+  }
+  if (ok) awardXP(exId, 20);
+  $(`#gfb-${exId}`).innerHTML = `
+    <div class="feedback ${ok ? "ok" : "bad"}">
+      ${ok ? "✅ Kommas perfekt gesetzt! (+20 XP)" : "❌ Überprüfe die Nebensatz-Grenze."} ${esc(ex.explanation)}
+    </div>
+  `;
+};
+
+async function init() {
+  try {
+    const res = await fetch("/api/klasse7");
+    if (!res.ok) throw new Error("API error");
+    DATA = await res.json();
+    render();
+  } catch (err) {
+    $("#app").innerHTML = `<div class="card"><h3>Fehler beim Laden</h3><p>${esc(err.message)}</p></div>`;
+  }
+}
+
+if (window.speechSynthesis) {
+  window.speechSynthesis.onvoiceschanged = () => {};
+}
+init();
+</script>
+</body>
+</html>

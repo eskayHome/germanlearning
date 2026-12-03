@@ -1,0 +1,721 @@
+{
+  "meta": {
+    "title": "Die Sprachstarken 7 — Klasse 7",
+    "subtitle": "Interaktives Deutsch-Training: Lesen · Zuhören · Grammatik",
+    "reference": "Angelehnt an «Die Sprachstarken 7» (Klett und Balmer)"
+  },
+  "chapters": [
+    {
+      "id": "kap1",
+      "number": 1,
+      "title": "Einem Autor begegnen",
+      "subtitle": "Cornelia Funke & Figuren imaginieren",
+      "icon": "📚",
+      "color": "#e67e22",
+      "summary": "Biografien lesen, Gedanken von Romanfiguren verstehen und Texte lebendig vorlesen."
+    },
+    {
+      "id": "kap2",
+      "number": 2,
+      "title": "Pro und kontra",
+      "subtitle": "Zuhören & begründet argumentieren",
+      "icon": "🗣️",
+      "color": "#2980b9",
+      "summary": "Meinungen vertreten, Argumente mit Beispielen stützen und genau zuhören."
+    },
+    {
+      "id": "kap3",
+      "number": 3,
+      "title": "Worte sind mehr als Worte",
+      "subtitle": "Kreativ schreiben & Wortarten nutzen",
+      "icon": "✨",
+      "color": "#8e44ad",
+      "summary": "Mit Sprache spielen, Miniaturgedichte verfassen und die Wirkung von Adjektiven und Verben entdecken."
+    },
+    {
+      "id": "kap4",
+      "number": 4,
+      "title": "Vorsicht, Lesegefahr!",
+      "subtitle": "Orte der Sprache & Mediennutzung",
+      "icon": "🔍",
+      "color": "#16a085",
+      "summary": "Über das eigene Leseverhalten nachdenken, Bibliotheken und digitale Medien vergleichen."
+    },
+    {
+      "id": "kap5",
+      "number": 5,
+      "title": "Was ist ein guter Bericht?",
+      "subtitle": "Sachtexte erschliessen & W-Fragen",
+      "icon": "📰",
+      "color": "#c0392b",
+      "summary": "Berichten vs. Erzählen unterscheiden, sachlich informieren und die wichtigsten W-Fragen beantworten."
+    },
+    {
+      "id": "kap6",
+      "number": 6,
+      "title": "Lesen und imaginieren",
+      "subtitle": "Jugendroman «Löcher» (Louis Sachar)",
+      "icon": "🏜️",
+      "color": "#d35400",
+      "summary": "Innere Bilder beim Lesen entwickeln, Zeitsprünge verstehen und Figuren analysieren."
+    },
+    {
+      "id": "kap7",
+      "number": 7,
+      "title": "Grammatik & Rechtschreibung",
+      "subtitle": "Verbenfächer, 4 Fälle, Verschiebeprobe & Kommas",
+      "icon": "📐",
+      "color": "#2c3e50",
+      "summary": "Systematisches Training zu Wortarten, Kasus, Satzgliedern, Zeiten, Kommasetzung und Rechtschreibregeln."
+    }
+  ],
+  "reading": [
+    {
+      "id": "r1",
+      "chapter": "kap1",
+      "title": "Cornelia Funke — Wie alles begann",
+      "text_type": "Biografie",
+      "difficulty": "Grundanspruch",
+      "paragraphs": [
+        "Cornelia Funke wurde 1958 in Dorsten geboren. Schon als Kind liebte sie Geschichten und erfand eigene Welten, obwohl sie zuerst nicht Schriftstellerin, sondern Astronautin oder Pilotin werden wollte.",
+        "Nach dem Abitur studierte sie Buchillustration in Hamburg. Sie zeichnete Bilder für Kinderbücher anderer Autorinnen und Autoren. Dabei merkte sie oft, dass ihr die Geschichten nicht ganz gefielen – also begann sie, selbst zu schreiben.",
+        "Heute gehören ihre Romane wie «Tintenherz», «Drachenreiter» oder «Herr der Diebe» zu den bekanntesten Jugendbüchern weltweit. Ihre Bücher wurden in über 40 Sprachen übersetzt."
+      ],
+      "glossary": {
+        "Schriftstellerin": { "pos": "Nomen (die)", "explanation": "Eine Frau, die Bücher oder Geschichten schreibt (author)." },
+        "Buchillustration": { "pos": "Nomen (die)", "explanation": "Das Zeichnen von Bildern für Bücher." },
+        "Romane": { "pos": "Nomen (der Roman)", "explanation": "Lange, erfundene Geschichten in Buchform (novels)." }
+      },
+      "questions": [
+        {
+          "q": "Was wollte Cornelia Funke als Kind ursprünglich werden?",
+          "options": ["Lehrerin oder Ärztin", "Astronautin oder Pilotin", "Malerin oder Sängerin"],
+          "answer": 1,
+          "evidence_paragraph": 0,
+          "explanation": "Im ersten Abschnitt steht: «obwohl sie zuerst nicht Schriftstellerin, sondern Astronautin oder Pilotin werden wollte.»"
+        },
+        {
+          "q": "Warum begann sie selbst Geschichten zu schreiben?",
+          "options": [
+            "Weil sie keine Arbeit als Illustratorin fand.",
+            "Weil ihr die Geschichten, die sie illustrieren sollte, oft nicht gefielen.",
+            "Weil ihre Lehrerin es ihr empfahl."
+          ],
+          "answer": 1,
+          "evidence_paragraph": 1,
+          "explanation": "Im zweiten Abschnitt heisst es, dass ihr die Geschichten anderer oft nicht ganz gefielen."
+        },
+        {
+          "q": "Richtig oder falsch: Ihre Bücher gibt es nur auf Deutsch.",
+          "options": ["Richtig", "Falsch"],
+          "answer": 1,
+          "evidence_paragraph": 2,
+          "explanation": "Falsch! Ihre Bücher wurden in über 40 Sprachen übersetzt."
+        }
+      ]
+    },
+    {
+      "id": "r2",
+      "chapter": "kap2",
+      "title": "Handyverbot im Klassenzimmer — Pro & Kontra",
+      "text_type": "Argumentation",
+      "difficulty": "Grundanspruch",
+      "paragraphs": [
+        "Immer mehr Schulen diskutieren darüber, ob Smartphones während des gesamten Schultags verboten werden sollen. Befürworterinnen und Befürworter sagen, dass Schülerinnen und Schüler sich ohne Handy besser auf den Unterricht konzentrieren können. Ausserdem sprechen die Jugendlichen in den Pausen wieder mehr miteinander, statt nur auf den Bildschirm zu starren.",
+        "Gegnerinnen und Gegner eines strengen Verbots betonen jedoch, dass das Smartphone ein nützliches Lernwerkzeug sein kann. Mit digitalen Wörterbüchern, Lern-Apps oder Recherchen lässt sich der Unterricht abwechslungsreich gestalten. Zudem sei es wichtig, einen verantwortungsvollen Umgang mit dem Handy zu lernen, statt es einfach wegzuschliessen."
+      ],
+      "glossary": {
+        "Befürworterinnen": { "pos": "Nomen (die)", "explanation": "Personen, die für eine Idee sind (supporters)." },
+        "verantwortungsvollen": { "pos": "Adjektiv", "explanation": "Mit Vernunft und Sorgfalt handelnd (responsible)." },
+        "Recherchen": { "pos": "Nomen (die Recherche)", "explanation": "Gezieltes Suchen nach Informationen (research)." }
+      },
+      "questions": [
+        {
+          "q": "Welches Argument spricht FÜR ein Handyverbot?",
+          "options": [
+            "Man kann digitale Wörterbücher nutzen.",
+            "Jugendliche reden in den Pausen wieder mehr miteinander.",
+            "Der Unterricht wird abwechslungsreicher."
+          ],
+          "answer": 1,
+          "evidence_paragraph": 0,
+          "explanation": "Im Pro-Abschnitt wird genannt, dass Jugendliche in den Pausen wieder mehr miteinander sprechen."
+        },
+        {
+          "q": "Welches Argument bringen die Gegner eines strengen Verbots vor?",
+          "options": [
+            "Smartphones können als nützliches Lernwerkzeug dienen.",
+            "Ohne Handy langweilen sich alle.",
+            "Lehrpersonen brauchen die Handys für Notrufe."
+          ],
+          "answer": 0,
+          "evidence_paragraph": 1,
+          "explanation": "Im zweiten Abschnitt wird das Smartphone als nützliches Lernwerkzeug (z. B. für Lern-Apps) beschrieben."
+        }
+      ]
+    },
+    {
+      "id": "r3",
+      "chapter": "kap3",
+      "title": "Worte malen Bilder — Ein Elfchen & Sprachspiel",
+      "text_type": "Literarischer Text",
+      "difficulty": "Grundanspruch",
+      "paragraphs": [
+        "Stille. / Kalter Morgen. / Nebel schleicht leise / über das nasse Gras. / Herbst.",
+        "Kleine Gedichte wie das Elfchen bestehen aus genau elf Wörtern, verteilt auf fünf Zeilen. Jedes einzelne Wort trägt eine klare Bedeutung: Nomen benennen Dinge, Adjektive schaffen Atmosphäre und Verben bringen Bewegung ins Bild. Wenn man ein einziges Adjektiv austauscht – zum Beispiel «kalter» durch «goldener» –, verändert sich sofort die ganze Stimmung des Gedichts."
+      ],
+      "glossary": {
+        "Elfchen": { "pos": "Nomen (das)", "explanation": "Ein kurzes Gedicht aus genau 11 Wörtern in 5 Zeilen." },
+        "Atmosphäre": { "pos": "Nomen (die)", "explanation": "Die Stimmung oder das Gefühl, das ein Text erzeugt." }
+      },
+      "questions": [
+        {
+          "q": "Wie viele Wörter hat ein Elfchen?",
+          "options": ["7 Wörter", "11 Wörter", "15 Wörter"],
+          "answer": 1,
+          "evidence_paragraph": 1,
+          "explanation": "Ein Elfchen besteht aus genau elf Wörtern auf fünf Zeilen."
+        },
+        {
+          "q": "Welche Wortart bringt laut Text Bewegung ins Bild?",
+          "options": ["Nomen", "Verben", "Pronomen"],
+          "answer": 1,
+          "evidence_paragraph": 1,
+          "explanation": "Im Text steht: «und Verben bringen Bewegung ins Bild» (z. B. schleicht)."
+        }
+      ]
+    },
+    {
+      "id": "r4",
+      "chapter": "kap4",
+      "title": "Vorsicht, Lesegefahr! — Warum Lesen trainiert",
+      "text_type": "Sachtext",
+      "difficulty": "Erweiterter Anspruch",
+      "paragraphs": [
+        "Wer regelmässig liest, merkt oft gar nicht, wie viel dabei im Gehirn passiert. Beim Lesen von Geschichten müssen wir uns Gesichter, Orte und Geräusche selbst vorstellen. Anders als im Film liefert uns das Buch keine fertigen Bilder – unser Kopf arbeitet wie ein eigenes Kino.",
+        "Studien zeigen ausserdem, dass Jugendliche, die mindestens 15 Minuten pro Tag freiwillig lesen, einen deutlich grösseren Wortschatz aufbauen und Texte in allen Schulfächern schneller verstehen. Egal ob Comic, Fantasy-Roman, Sachbuch oder Magazin: Hauptsache, man findet ein Thema, das einen wirklich packt."
+      ],
+      "glossary": {
+        "Wortschatz": { "pos": "Nomen (der)", "explanation": "Alle Wörter, die jemand kennt und verwenden kann (vocabulary)." },
+        "freiwillig": { "pos": "Adjektiv", "explanation": "Aus eigenem Wunsch, ohne Zwang (voluntarily)." }
+      },
+      "questions": [
+        {
+          "q": "Warum wird Lesen im Text mit einem «eigenen Kino» verglichen?",
+          "options": [
+            "Weil Bücher oft verfilmt werden.",
+            "Weil wir uns Bilder, Orte und Geräusche selbst im Kopf vorstellen müssen.",
+            "Weil man beim Lesen Popcorn isst."
+          ],
+          "answer": 1,
+          "evidence_paragraph": 0,
+          "explanation": "Anders als ein Film liefert ein Buch keine fertigen Bilder; unser Kopf erzeugt sie selbst."
+        },
+        {
+          "q": "Wie lange sollte man laut Text mindestens pro Tag lesen, um seinen Wortschatz zu stärken?",
+          "options": ["5 Minuten", "15 Minuten", "2 Stunden"],
+          "answer": 1,
+          "evidence_paragraph": 1,
+          "explanation": "Im zweiten Absatz werden mindestens 15 Minuten pro Tag genannt."
+        }
+      ]
+    },
+    {
+      "id": "r5",
+      "chapter": "kap5",
+      "title": "Unfall auf der Velokreuzung — Ein Zeitungsbericht",
+      "text_type": "Bericht",
+      "difficulty": "Grundanspruch",
+      "paragraphs": [
+        "Am Dienstagmorgen gegen 7.45 Uhr kam es an der Kreuzung Schulstrasse / Bahnhofweg zu einem Zusammenstoss zwischen einem Lieferwagen und einer 13-jährigen Velofahrerin. Nach Angaben der Polizei übersah der Fahrer beim Abbiegen das Mädchen, das auf dem Veloweg geradeaus fuhr.",
+        "Die Jugendliche stürzte und zog sich leichte Schürfwunden am Knie zu. Eine Passantin leistete sofort Erste Hilfe und alarmierte den Notruf. Die Velofahrerin trug einen Helm, wodurch schwerere Kopfverletzungen verhindert wurden. Die Polizei klärt nun den genauen Unfallhergang."
+      ],
+      "glossary": {
+        "Zusammenstoss": { "pos": "Nomen (der)", "explanation": "Eine Kollision / ein Unfall zwischen zwei Fahrzeugen." },
+        "Passantin": { "pos": "Nomen (die)", "explanation": "Eine Frau, die zufällig vorbeiging (passerby)." },
+        "Unfallhergang": { "pos": "Nomen (der)", "explanation": "Der genaue Ablauf, wie der Unfall passiert ist." }
+      },
+      "questions": [
+        {
+          "q": "Wann und wo geschah der Unfall? (W-Fragen)",
+          "options": [
+            "Am Montagabend auf der Autobahn",
+            "Am Dienstagmorgen um 7.45 Uhr an der Kreuzung Schulstrasse / Bahnhofweg",
+            "Am Sonntagmittag vor der Turnhalle"
+          ],
+          "answer": 1,
+          "evidence_paragraph": 0,
+          "explanation": "Ein guter Bericht beantwortet sofort Wer, Was, Wann und Wo – hier im ersten Satz!"
+        },
+        {
+          "q": "Welche Textsorte liegt hier vor und warum?",
+          "options": [
+            "Eine Erzählung, weil viele Gefühle beschrieben werden.",
+            "Ein Bericht, weil sachlich, knapp und im Präteritum über Fakten informiert wird.",
+            "Ein Gedicht, weil es sich reimt."
+          ],
+          "answer": 1,
+          "evidence_paragraph": 1,
+          "explanation": "Berichte informieren sachlich über reale Ereignisse (Fakten, W-Fragen, Präteritum)."
+        }
+      ]
+    },
+    {
+      "id": "r6",
+      "chapter": "kap6",
+      "title": "Camp Green Lake — Auszug inspiriert von «Löcher»",
+      "text_type": "Jugendroman",
+      "difficulty": "Erweiterter Anspruch",
+      "paragraphs": [
+        "Es gibt keinen See in Camp Green Lake. Früher gab es einmal einen grossen See, den grössten in ganz Texas. Das war vor über hundert Jahren. Heute ist alles nur noch eine trockene, flache Wüste. Die Hitze flimmert über dem harten Boden, und weit und breit wächst kaum ein Baum – nur zwei alte Eichen stehen in der Nähe der Hütte des Aufsehers.",
+        "Stanley Yelnats sass im überhitzten Bus und blickte aus dem staubigen Fenster. Er war unschuldig verurteilt worden, weil ein Paar Turnschuhe buchstäblich vom Himmel gefallen war. Nun sollte er jeden Tag bei glühender Sonne ein Loch graben – genau fünf Fuss tief und fünf Fuss breit. «Das soll euren Charakter bilden», hatte der Richter gesagt."
+      ],
+      "glossary": {
+        "flimmert": { "pos": "Verb (flimmern)", "explanation": "Die heisse Luft zittert sichtbar über dem Boden." },
+        "unschuldig": { "pos": "Adjektiv", "explanation": "Ohne Schuld; man hat nichts Verbotenes getan." },
+        "buchstäblich": { "pos": "Adverb", "explanation": "Wortwörtlich, tatsächlich so passiert (literally)." }
+      },
+      "questions": [
+        {
+          "q": "Was ist an dem Namen «Camp Green Lake» ironisch / widersprüchlich?",
+          "options": [
+            "Der See ist rot statt grün.",
+            "Es gibt dort gar keinen See und nichts Grünes, sondern nur trockene Wüste.",
+            "Das Camp liegt in den verschneiten Bergen."
+          ],
+          "answer": 1,
+          "evidence_paragraph": 0,
+          "explanation": "Im ersten Satz steht: «Es gibt keinen See in Camp Green Lake.» Alles ist eine trockene Wüste."
+        },
+        {
+          "q": "Warum musste Stanley ins Camp Green Lake fahren?",
+          "options": [
+            "Er wollte dort Ferien machen.",
+            "Er wurde unschuldig wegen eines Paars Turnschuhe verurteilt.",
+            "Er sucht dort nach einem Schatz."
+          ],
+          "answer": 1,
+          "evidence_paragraph": 1,
+          "explanation": "Im zweiten Abschnitt wird erklärt, dass er unschuldig verurteilt wurde, nachdem Turnschuhe vom Himmel fielen."
+        }
+      ]
+    }
+  ],
+  "listening": [
+    {
+      "id": "l1",
+      "chapter": "kap1",
+      "title": "Interview im Schulradio: Warum wir Geschichten brauchen",
+      "format": "Interview",
+      "voice": "katja",
+      "script": [
+        { "speaker": "Moderator", "text": "Willkommen im Schulradio! Heute sprechen wir mit Mara aus der 7b. Mara, du liest fast jede Woche ein neues Buch. Was fasziniert dich daran?" },
+        { "speaker": "Mara", "text": "Hallo! Für mich ist Lesen wie Reisen ohne Koffer. Wenn ich ein Buch aufschlage, kann ich plötzlich in einer mittelalterlichen Stadt oder auf einem fremden Planeten sein." },
+        { "speaker": "Moderator", "text": "Welche Figur hat dich zuletzt besonders beeindruckt?" },
+        { "speaker": "Mara", "text": "Meggie aus Tintenherz von Cornelia Funke. Sie liebt Bücher genauso sehr wie ihr Vater, und gemeinsam erleben sie ein riesiges Abenteuer, als Romanfiguren lebendig werden." }
+      ],
+      "questions": [
+        {
+          "q": "Womit vergleicht Mara das Lesen?",
+          "options": ["Mit Sport treiben", "Mit Reisen ohne Koffer", "Mit Hausaufgaben"],
+          "answer": 1,
+          "explanation": "Mara sagt: «Für mich ist Lesen wie Reisen ohne Koffer.»"
+        },
+        {
+          "q": "Welche Romanfigur erwähnt Mara im Interview?",
+          "options": ["Harry Potter", "Meggie aus Tintenherz", "Stanley aus Löcher"],
+          "answer": 1,
+          "explanation": "Sie nennt Meggie aus Cornelia Funkes Roman «Tintenherz»."
+        }
+      ],
+      "fill_blanks": {
+        "audio_text": "Für mich ist Lesen wie Reisen ohne Koffer. Wenn ich ein Buch aufschlage, kann ich plötzlich auf einem fremden Planeten sein.",
+        "parts": ["Für mich ist Lesen wie ", null, " ohne Koffer. Wenn ich ein Buch ", null, ", kann ich plötzlich auf einem fremden Planeten sein."],
+        "answers": ["Reisen", "aufschlage"],
+        "hint": "Achte auf Grossschreibung beim Nomen!"
+      }
+    },
+    {
+      "id": "l2",
+      "chapter": "kap2",
+      "title": "Klassenrat: Sollen Schuluniformen eingeführt werden?",
+      "format": "Diskussion",
+      "voice": "conrad",
+      "script": [
+        { "speaker": "Lukas", "text": "Ich bin gegen Schuluniformen. Kleidung zeigt unsere Persönlichkeit, und jeder sollte selbst entscheiden dürfen, was er morgens anzieht." },
+        { "speaker": "Sofia", "text": "Das verstehe ich, Lukas. Aber ein Vorteil einer Uniform wäre, dass niemand wegen teurer Markenkleidung ausgegrenzt wird. Alle sehen gleich aus und gehören zur selben Gemeinschaft." },
+        { "speaker": "Lukas", "text": "Stimmt, Mobbing wegen Kleidung ist ein Problem. Trotzdem fände ich einen gemeinsamen Schulpullover freiwillig viel besser als eine Pflicht." }
+      ],
+      "questions": [
+        {
+          "q": "Welches Pro-Argument nennt Sofia für Schuluniformen?",
+          "options": [
+            "Uniformen sind immer besonders warm.",
+            "Niemand wird wegen teurer Markenkleidung ausgegrenzt.",
+            "Man spart morgens zwei Stunden Zeit."
+          ],
+          "answer": 1,
+          "explanation": "Sofia argumentiert, dass niemand wegen Markenkleidung ausgegrenzt wird."
+        },
+        {
+          "q": "Welchen Kompromiss schlägt Lukas am Schluss vor?",
+          "options": [
+            "Einen freiwilligen gemeinsamen Schulpullover statt einer Pflicht.",
+            "Ein Verbot von Turnschuhen.",
+            "Jeden Freitag eine Uniform zu tragen."
+          ],
+          "answer": 0,
+          "explanation": "Lukas schlägt einen freiwilligen Schulpullover vor."
+        }
+      ],
+      "fill_blanks": {
+        "audio_text": "Ein Vorteil einer Uniform wäre, dass niemand wegen teurer Markenkleidung ausgegrenzt wird.",
+        "parts": ["Ein ", null, " einer Uniform wäre, dass niemand wegen teurer Markenkleidung ", null, " wird."],
+        "answers": ["Vorteil", "ausgegrenzt"],
+        "hint": "Hör genau auf das Nomen am Anfang und das Partizip am Schluss."
+      }
+    },
+    {
+      "id": "l3",
+      "chapter": "kap4",
+      "title": "Durchsage in der Schulbibliothek",
+      "format": "Durchsage",
+      "voice": "amala",
+      "script": [
+        { "speaker": "Bibliothekarin", "text": "Liebe Schülerinnen und Schüler, ab nächstem Montag gelten neue Öffnungszeiten in unserer Mediothek. Von Montag bis Donnerstag könnt ihr von 12 bis 16 Uhr Bücher, Hörbücher und Brettspiele ausleihen. Am Freitag schliesst die Bibliothek bereits um 14 Uhr. Bitte denkt daran, ausgeliehene Medien nach drei Wochen zurückzubringen oder rechtzeitig zu verlängern." }
+      ],
+      "questions": [
+        {
+          "q": "Wann schliesst die Bibliothek am Freitag?",
+          "options": ["Um 12 Uhr", "Um 14 Uhr", "Um 16 Uhr"],
+          "answer": 1,
+          "explanation": "Am Freitag schliesst die Bibliothek bereits um 14 Uhr."
+        },
+        {
+          "q": "Wie lange darf man die Medien behalten?",
+          "options": ["Eine Woche", "Drei Wochen", "Zwei Monate"],
+          "answer": 1,
+          "explanation": "Ausgeliehene Medien müssen nach drei Wochen zurückgebracht oder verlängert werden."
+        }
+      ],
+      "fill_blanks": {
+        "audio_text": "Von Montag bis Donnerstag könnt ihr Bücher, Hörbücher und Brettspiele ausleihen.",
+        "parts": ["Von Montag bis Donnerstag könnt ihr Bücher, ", null, " und Brettspiele ", null, "."],
+        "answers": ["Hörbücher", "ausleihen"],
+        "hint": "Zusammengesetztes Nomen mit Umlaut + Verb im Infinitiv."
+      }
+    },
+    {
+      "id": "l4",
+      "chapter": "kap5",
+      "title": "Kurznachrichten: Rekord beim Sponsorenlauf",
+      "format": "Nachrichtenbericht",
+      "voice": "conrad",
+      "script": [
+        { "speaker": "Sprecher", "text": "Hier sind die Lokalnachrichten. Über 240 Schülerinnen und Schüler der Sekundarschule Sonnenberg nahmen gestern am jährlichen Sponsorenlauf teil. Bei sonnigem Herbstwetter liefen die Klassen insgesamt mehr als 1800 Runden um den Sportplatz. Dank der grosszügigen Unterstützung von Eltern und lokalen Geschäften kamen 6500 Franken zusammen. Das Geld fliesst direkt in die Neugestaltung des Pausenhofs." }
+      ],
+      "questions": [
+        {
+          "q": "Wie viele Runden liefen die Klassen insgesamt?",
+          "options": ["Über 240 Runden", "Mehr als 1800 Runden", "6500 Runden"],
+          "answer": 1,
+          "explanation": "240 Jugendliche nahmen teil und liefen zusammen über 1800 Runden."
+        },
+        {
+          "q": "Wofür wird das gesammelte Geld verwendet?",
+          "options": [
+            "Für einen Ausflug in den Freizeitpark",
+            "Für neue Computer im Lehrerzimmer",
+            "Für die Neugestaltung des Pausenhofs"
+          ],
+          "answer": 2,
+          "explanation": "Im letzten Satz heisst es: «Das Geld fliesst direkt in die Neugestaltung des Pausenhofs.»"
+        }
+      ],
+      "fill_blanks": {
+        "audio_text": "Bei sonnigem Herbstwetter liefen die Klassen insgesamt mehr als tausendachthundert Runden.",
+        "parts": ["Bei sonnigem ", null, " liefen die Klassen ", null, " mehr als tausendachthundert Runden."],
+        "answers": ["Herbstwetter", "insgesamt"],
+        "hint": "Zusammengesetztes Nomen (Herbst + Wetter) und ein Adverb."
+      }
+    },
+    {
+      "id": "l5",
+      "chapter": "kap7",
+      "title": "Hördiktat: Doppelkonsonanten & Kommas",
+      "format": "Diktat / Lückentext",
+      "voice": "katja",
+      "script": [
+        { "speaker": "Übung", "text": "Obwohl der Sommer fast vorbei war, kletterten die Kinder auf den alten Apfelbaum und hofften, noch süsse Früchte zu finden." }
+      ],
+      "questions": [
+        {
+          "q": "Warum steht in «Sommer», «kletterten» und «hofften» ein Doppelkonsonant?",
+          "options": [
+            "Weil der Vokal davor lang gesprochen wird.",
+            "Weil der Vokal davor kurz gesprochen wird.",
+            "Weil es Fremdwörter sind."
+          ],
+          "answer": 1,
+          "explanation": "Nach einem kurzen betonten Vokal folgt meist ein doppelter Konsonant (mm, tt, ff)."
+        }
+      ],
+      "fill_blanks": {
+        "audio_text": "Obwohl der Sommer fast vorbei war, kletterten die Kinder auf den Baum und hofften auf Früchte.",
+        "parts": ["Obwohl der ", null, " fast vorbei war, ", null, " die Kinder auf den Baum und ", null, " auf Früchte."],
+        "answers": ["Sommer", "kletterten", "hofften"],
+        "hint": "Achte auf die Doppelkonsonanten mm, tt, ff!"
+      }
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "chapter": "kap3",
+      "topic": "Wortarten bestimmen",
+      "rule_card": {
+        "title": "Die 5 Hauptwortarten (Die Sprachstarken)",
+        "explanation": "Jedes Wort gehört zu einer Wortart. In Klasse 7 unterscheiden wir sicher zwischen Nomen, Verben, Adjektiven, Pronomen und Partikeln (Präpositionen/Konjunktionen).",
+        "tip": "Nomen schreibt man gross (Artikelprobe: der/die/das). Verben lassen sich konjugieren. Adjektive lassen sich steigern (schnell – schneller – am schnellsten).",
+        "examples": [
+          "Der mutige (Adjektiv) Hund (Nomen) springt (Verb) über (Präposition) ihn (Pronomen)."
+        ]
+      },
+      "exercises": [
+        {
+          "id": "g1_e1",
+          "type": "word_tag",
+          "instruction": "Klicke auf alle NOMEN in diesem Satz:",
+          "target_tag": "Nomen",
+          "words": [
+            { "text": "Am", "tag": "Partikel" },
+            { "text": "Morgen", "tag": "Nomen" },
+            { "text": "schreibt", "tag": "Verb" },
+            { "text": "die", "tag": "Pronomen" },
+            { "text": "junge", "tag": "Adjektiv" },
+            { "text": "Autorin", "tag": "Nomen" },
+            { "text": "eine", "tag": "Pronomen" },
+            { "text": "spannende", "tag": "Adjektiv" },
+            { "text": "Geschichte", "tag": "Nomen" }
+          ],
+          "explanation": "Morgen, Autorin und Geschichte sind Nomen (sie haben einen Artikel und werden grossgeschrieben)."
+        },
+        {
+          "id": "g1_e2",
+          "type": "word_tag",
+          "instruction": "Klicke auf alle VERBEN in diesem Satz:",
+          "target_tag": "Verb",
+          "words": [
+            { "text": "Während", "tag": "Partikel" },
+            { "text": "wir", "tag": "Pronomen" },
+            { "text": "ruhig", "tag": "Adjektiv" },
+            { "text": "lesen", "tag": "Verb" },
+            { "text": "regnet", "tag": "Verb" },
+            { "text": "es", "tag": "Pronomen" },
+            { "text": "draussen", "tag": "Partikel" },
+            { "text": "stark", "tag": "Adjektiv" }
+          ],
+          "explanation": "«lesen» und «regnet» sind Verben (Tätigkeits- bzw. Vorgangswörter)."
+        },
+        {
+          "id": "g1_e3",
+          "type": "word_tag",
+          "instruction": "Klicke auf alle ADJEKTIVE in diesem Satz:",
+          "target_tag": "Adjektiv",
+          "words": [
+            { "text": "Der", "tag": "Pronomen" },
+            { "text": "heisse", "tag": "Adjektiv" },
+            { "text": "Wüstenwind", "tag": "Nomen" },
+            { "text": "weht", "tag": "Verb" },
+            { "text": "über", "tag": "Partikel" },
+            { "text": "den", "tag": "Pronomen" },
+            { "text": "trockenen", "tag": "Adjektiv" },
+            { "text": "Boden", "tag": "Nomen" }
+          ],
+          "explanation": "«heisse» und «trockenen» beschreiben, wie etwas ist (Wie-Wörter / Adjektive)."
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "chapter": "kap7",
+      "topic": "Die 4 Fälle (Kasus) & Ersatzprobe",
+      "rule_card": {
+        "title": "Nominativ, Genitiv, Dativ, Akkusativ",
+        "explanation": "Mit der Frageprobe und der Ersatzprobe (männliches Nomen «der Baum» / «ein Freund») findest du jeden Fall sicher heraus.",
+        "tip": "Wer/Was? → Nominativ (der) | Wessen? → Genitiv (des) | Wem? → Dativ (dem) | Wen/Was? → Akkusativ (den).",
+        "examples": [
+          "Nominativ: Der Hund bellt.",
+          "Genitiv: Das Halsband des Hundes.",
+          "Dativ: Ich gebe dem Hund Wasser.",
+          "Akkusativ: Ich streichle den Hund."
+        ]
+      },
+      "exercises": [
+        {
+          "id": "g2_e1",
+          "type": "case_quiz",
+          "sentence": "Die Lehrerin erklärt [den Schülerinnen] die neue Regel.",
+          "question": "In welchem Fall steht «den Schülerinnen»?",
+          "options": ["Nominativ (Wer?)", "Genitiv (Wessen?)", "Dativ (Wem?)", "Akkusativ (Wen?)"],
+          "answer": 2,
+          "explanation": "Frage: «Wem erklärt die Lehrerin die Regel?» → Dativ! (Ersatzprobe: dem Schüler)."
+        },
+        {
+          "id": "g2_e2",
+          "type": "case_quiz",
+          "sentence": "Stanley findet [einen alten Lippenstift] in der Wüste.",
+          "question": "In welchem Fall steht «einen alten Lippenstift»?",
+          "options": ["Nominativ (Wer?)", "Genitiv (Wessen?)", "Dativ (Wem?)", "Akkusativ (Wen oder was?)"],
+          "answer": 3,
+          "explanation": "Frage: «Wen oder was findet Stanley?» → Akkusativ! Signal: «einen»."
+        },
+        {
+          "id": "g2_e3",
+          "type": "case_quiz",
+          "sentence": "Das Buch [meines grossen Bruders] liegt auf dem Pult.",
+          "question": "In welchem Fall steht «meines grossen Bruders»?",
+          "options": ["Nominativ (Wer?)", "Genitiv (Wessen?)", "Dativ (Wem?)", "Akkusativ (Wen?)"],
+          "answer": 1,
+          "explanation": "Frage: «Wessen Buch liegt auf dem Pult?» → Genitiv! (Endung -s beim Nomen + meines)."
+        },
+        {
+          "id": "g2_e4",
+          "type": "case_quiz",
+          "sentence": "Trotz [des starken Regens] gingen wir wandern.",
+          "question": "Welcher Fall folgt nach der Präposition «trotz»?",
+          "options": ["Nominativ", "Genitiv", "Dativ", "Akkusativ"],
+          "answer": 1,
+          "explanation": "Präpositionen wie «trotz», «wegen» und «während» verlangen den Genitiv (des Regens)."
+        }
+      ]
+    },
+    {
+      "id": "g3",
+      "chapter": "kap7",
+      "topic": "Satzglieder & Verschiebeprobe",
+      "rule_card": {
+        "title": "Die Verschiebeprobe (Umstellprobe)",
+        "explanation": "Alles, was bei der Umstellprobe zusammenbleibt und vor dem konjugierten Verb (Position 2) stehen kann, ist EIN Satzglied.",
+        "tip": "Im Aussagesatz steht die Personalform des Verbs (das finite Verb) IMMER an Position 2!",
+        "examples": [
+          "[Am Morgen] [liest] [Lea] [ein spannendes Buch].",
+          "[Ein spannendes Buch] [liest] [Lea] [am Morgen]."
+        ]
+      },
+      "exercises": [
+        {
+          "id": "g3_e1",
+          "type": "reorder",
+          "instruction": "Bilde einen grammatikalisch korrekten Aussagesatz (Verb an Position 2!):",
+          "chunks": ["am Samstag", "besucht", "unsere Klasse", "das Museum"],
+          "valid_orders": [
+            ["unsere Klasse", "besucht", "am Samstag", "das Museum"],
+            ["unsere Klasse", "besucht", "das Museum", "am Samstag"],
+            ["am Samstag", "besucht", "unsere Klasse", "das Museum"],
+            ["das Museum", "besucht", "unsere Klasse", "am Samstag"]
+          ],
+          "explanation": "Super! Solange «besucht» an 2. Stelle steht und alle Satzglieder sinnvoll geordnet sind, stimmt die Verschiebeprobe."
+        },
+        {
+          "id": "g3_e2",
+          "type": "reorder",
+          "instruction": "Stelle die Satzglieder so um, dass ein korrekter Satz entsteht (Verb an 2. Stelle!):",
+          "chunks": ["wegen des Sturms", "blieben", "alle Jugendlichen", "im Lagerhaus"],
+          "valid_orders": [
+            ["wegen des Sturms", "blieben", "alle Jugendlichen", "im Lagerhaus"],
+            ["alle Jugendlichen", "blieben", "wegen des Sturms", "im Lagerhaus"],
+            ["alle Jugendlichen", "blieben", "im Lagerhaus", "wegen des Sturms"],
+            ["im Lagerhaus", "blieben", "alle Jugendlichen", "wegen des Sturms"]
+          ],
+          "explanation": "Genau! «blieben» ist das konjugierte Verb und bleibt immer auf Position 2."
+        }
+      ]
+    },
+    {
+      "id": "g4",
+      "chapter": "kap5",
+      "topic": "Verbenfächer & Zeiten (Präteritum / Perfekt)",
+      "rule_card": {
+        "title": "Zeiten sicher anwenden",
+        "explanation": "In Berichten und Erzählungen brauchen wir das Präteritum (z. B. er ging, sie sah). Im Gespräch verwenden wir oft das Perfekt (z. B. er ist gegangen).",
+        "tip": "Präteritum = 1 Verbteil (Vergangenheit im Text). Perfekt = Hilfsverb (haben/sein) + Partizip II.",
+        "examples": [
+          "Präsens: Sie schreibt einen Bericht.",
+          "Präteritum: Sie schrieb einen Bericht.",
+          "Perfekt: Sie hat einen Bericht geschrieben."
+        ]
+      },
+      "exercises": [
+        {
+          "id": "g4_e1",
+          "type": "fill",
+          "instruction": "Setze die richtige Präteritum-Form ein (für einen Bericht):",
+          "prompt": "Der Fahrer (übersehen) ______ die Velofahrerin beim Abbiegen.",
+          "options": ["übersah", "übersieht", "hat übersehen", "übersehte"],
+          "answer": 0,
+          "explanation": "«übersehen» ist ein starkes Verb: Präteritum ist «übersah»."
+        },
+        {
+          "id": "g4_e2",
+          "type": "fill",
+          "instruction": "Wähle die richtige Perfekt-Form:",
+          "prompt": "Gestern (laufen) ______ die ganze Klasse 20 Runden.",
+          "options": ["hat ... gelaufen", "ist ... gelaufen", "lief ... gelaufen", "hat ... gelauft"],
+          "answer": 1,
+          "explanation": "Bewegungsverben wie «laufen» bilden das Perfekt mit «sein»: ist gelaufen."
+        },
+        {
+          "id": "g4_e3",
+          "type": "fill",
+          "instruction": "Welche Zeitform passt ins Plusquamperfekt (Vorvergangenheit)?",
+          "prompt": "Nachdem er das Buch (lesen) ______, schrieb er eine Rezension.",
+          "options": ["gelesen hat", "gelesen hatte", "las", "lesen wird"],
+          "answer": 1,
+          "explanation": "Wenn etwas vor der Vergangenheit passiert ist, steht das Plusquamperfekt: «gelesen hatte»."
+        }
+      ]
+    },
+    {
+      "id": "g5",
+      "chapter": "kap7",
+      "topic": "Kommasetzung & Rechtschreibung",
+      "rule_card": {
+        "title": "Kommas zwischen Verbgruppen",
+        "explanation": "Kommas trennen Hauptsätze und Nebensätze (Verbgruppen) voneinander. Signalwörter für Nebensätze sind z. B. weil, obwohl, dass, wenn, als.",
+        "tip": "Zähle die Personalformen der Verben! Zwei Verbgruppen → dazwischen steht meist ein Komma.",
+        "examples": [
+          "Ich lese gern, weil es spannend ist.",
+          "Obwohl es regnet, gehen wir nach draussen."
+        ]
+      },
+      "exercises": [
+        {
+          "id": "g5_e1",
+          "type": "comma",
+          "instruction": "Klicke auf die Lücke(n), wo ein Komma stehen muss:",
+          "words": ["Wir", "bleiben", "drinnen", "weil", "es", "stark", "regnet."],
+          "comma_after_indices": [2],
+          "explanation": "Vor der Nebensatz-Konjunktion «weil» steht ein Komma: «...drinnen, weil...»"
+        },
+        {
+          "id": "g5_e2",
+          "type": "comma",
+          "instruction": "Klicke auf die Lücke(n), wo ein Komma stehen muss:",
+          "words": ["Als", "die", "Glocke", "läutete", "rannten", "alle", "auf", "den", "Pausenplatz."],
+          "comma_after_indices": [3],
+          "explanation": "Nach dem Nebensatz («Als die Glocke läutete,») trennt ein Komma vom Hauptsatz."
+        },
+        {
+          "id": "g5_e3",
+          "type": "fill",
+          "instruction": "Rechtschreibung (Wortstamm & Doppelkonsonant): Wähle die richtige Schreibung!",
+          "prompt": "Sie ______ den Brief noch vor dem Mittagessen fertig.",
+          "options": ["schrieb", "schrib", "schribb", "schriep"],
+          "answer": 0,
+          "explanation": "Langes «i» wird meist als «ie» geschrieben: schrieb."
+        }
+      ]
+    }
+  ]
+}

@@ -44,7 +44,17 @@ def load_with_extra(section):
 
 @app.get("/")
 def index():
+    return send_from_directory(STATIC_DIR, "klasse7.html")
+
+
+@app.get("/a1-b2")
+def a1_b2():
     return send_from_directory(STATIC_DIR, "index.html")
+
+
+@app.get("/api/klasse7")
+def klasse7():
+    return jsonify(load("klasse7"))
 
 
 @app.get("/api/health")
