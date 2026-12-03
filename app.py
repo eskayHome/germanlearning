@@ -24,7 +24,10 @@ except ImportError:
 BASE = os.path.dirname(os.path.abspath(__file__))
 DATA_DIR = os.path.join(BASE, "data")
 STATIC_DIR = os.path.join(BASE, "static")
-DB_PATH = os.environ.get("DB_PATH", os.path.join(DATA_DIR, "users.db"))
+STATE_DIR = os.environ.get("STATE_DIR") or (
+    DATA_DIR if os.access(DATA_DIR, os.W_OK) else os.path.join(tempfile.gettempdir(), "germanlearning_state")
+)
+DB_PATH = os.environ.get("DB_PATH", os.path.join(STATE_DIR, "users.db"))
 
 LEVELS = ["A1", "A2", "B1", "B2"]
 SECTIONS = {"vocab", "reading", "listening", "writing", "speaking", "grammar", "exams", "mock_exams"}
@@ -36,12 +39,12 @@ app.permanent_session_lifetime = timedelta(days=30)
 def _load_secret_key():
     if os.environ.get("SECRET_KEY"):
         return os.environ["SECRET_KEY"]
-    key_file = os.path.join(DATA_DIR, ".secret_key")
+    key_file = os.path.join(STATE_DIR, ".secret_key")
     if os.path.exists(key_file):
         with open(key_file, encoding="utf-8") as f:
             return f.read().strip()
     key = secrets.token_hex(32)
-    os.makedirs(DATA_DIR, exist_ok=True)
+    os.makedirs(STATE_DIR, exist_ok=True)
     with open(key_file, "w", encoding="utf-8") as f:
         f.write(key)
     return key
