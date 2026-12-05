@@ -441,5 +441,109 @@
       "Raum"
     ],
     "model_answer": "Sehr geehrte Damen und Herren, ich wende mich mit einer Projektidee an Sie: Gemeinsam mit weiteren Kommilitoninnen möchte ich ein wöchentliches interkulturelles Begegnungscafé für internationale und deutsche Studierende gründen. Ziel ist es, den sprachlichen Austausch zu fördern und Neuankömmlingen das Einleben zu erleichtern. Da wir eine zentrale, barrierefreie Anlaufstelle benötigen, möchten wir höflich anfragen, ob uns donnerstags von 17 bis 19 Uhr ein Seminarraum zur Verfügung gestellt werden könnte. Über ein persönliches Gespräch zur weiteren Planung würden wir uns sehr freuen. Mit freundlichen Grüßen, Daniel Weber."
+  },
+  {
+    "id": "w-a1-e1",
+    "level": "A1",
+    "formal": false,
+    "min_words": 20,
+    "prompt": "Sie machen am Samstag eine Geburtstagsparty. Schreiben Sie eine Einladung an Ihren Freund Paul: Wann beginnt die Party? Wo feiern Sie? Was soll Paul mitbringen?",
+    "must_include": [
+      "Samstag",
+      "Uhr",
+      "mitbringen"
+    ],
+    "model_answer": "Hallo Paul, am Samstag habe ich Geburtstag! Die Party beginnt um 18 Uhr bei mir zu Hause. Kannst du bitte Musik oder Getränke mitbringen? Ich freue mich auf dich! Viele Grüße, Leo."
+  },
+  {
+    "id": "w-a2-e1",
+    "level": "A2",
+    "formal": true,
+    "min_words": 35,
+    "prompt": "Sie sind krank und können heute nicht zum Deutschkurs kommen. Schreiben Sie eine E-Mail an Ihre Lehrerin, Frau Weber: Entschuldigen Sie sich, sagen Sie warum Sie fehlen, und fragen Sie nach den Hausaufgaben.",
+    "must_include": [
+      "Sehr geehrte",
+      "krank",
+      "Hausaufgaben"
+    ],
+    "model_answer": "Sehr geehrte Frau Weber, leider kann ich heute nicht in den Deutschkurs kommen, weil ich krank bin und Fieber habe. Könnten Sie mir bitte die Hausaufgaben per E-Mail schicken? Vielen Dank! Mit freundlichen Grüßen, Sara."
+  },
+  {
+    "id": "w-b1-e1",
+    "level": "B1",
+    "formal": false,
+    "min_words": 80,
+    "prompt": "Goethe B1 Schreiben Teil 2 (Forumsbeitrag): Im Internet wird diskutiert, ob öffentliche Verkehrsmittel kostenlos sein sollten. Schreiben Sie Ihre Meinung und nennen Sie mindestens zwei Gründe.",
+    "must_include": [
+      "Meinung",
+      "Bus",
+      "Umwelt"
+    ],
+    "model_answer": "Meiner Meinung nach wäre es eine sehr gute Idee, Bus und Bahn kostenlos anzubieten. Erstens würden viel mehr Menschen das Auto stehen lassen, was gut für die Umwelt und das Klima wäre. Zweitens würden Familien mit wenig Geld deutlich entlastet. Natürlich müsste der Staat das über Steuern finanzieren, aber weniger Stau in den Städten ist diesen Preis absolut wert."
+  },
+  {
+    "id": "w-b2-e1",
+    "level": "B2",
+    "formal": false,
+    "min_words": 150,
+    "prompt": "Goethe B2 Schreiben Teil 1 (Forumsbeitrag): Schreiben Sie einen Beitrag zum Thema 'Homeoffice für Arbeitnehmer'. Äußern Sie Ihre Meinung, nennen Sie Gründe für die Verbreitung von Homeoffice, nennen Sie zwei Nachteile und erklären Sie eine Alternative (z. B. hybrides Arbeiten).",
+    "must_include": [
+      "Homeoffice",
+      "Vorteil",
+      "Nachteil"
+    ],
+    "model_answer": "Das Thema Homeoffice wird seit einigen Jahren intensiv diskutiert. Ich persönlich halte flexibles Arbeiten von zu Hause für sinnvoll, solange es klare Grenzen gibt. Ein wichtiger Grund für die Verbreitung ist die Zeitersparnis beim täglichen Pendeln sowie eine bessere Vereinbarkeit von Familie und Beruf. Ein großer Vorteil liegt in der ruhigen Arbeitsatmosphäre. Allerdings bringt reines Homeoffice auch Nachteile mit sich: Einerseits fehlt der persönliche Austausch im Team, andererseits verschwimmen oft Arbeit und Freizeit. Eine überzeugende Alternative ist das hybride Modell, bei dem Mitarbeitende zwei Tage pro Woche ins Büro kommen und die übrige Zeit flexibel arbeiten."
+  },
+  {
+    "id": "w-a1-x1",
+    "level": "A1",
+    "formal": false,
+    "min_words": 20,
+    "prompt": "Sie machen am Samstag eine Geburtstagsparty. Schreiben Sie eine kurze Einladung an Ihren Freund: Wann und wo ist die Party? Was soll er mitbringen?",
+    "must_include": [
+      "Samstag",
+      "Uhr",
+      "mitbringen"
+    ],
+    "model_answer": "Hallo Lukas, am Samstag mache ich um 18 Uhr eine Geburtstagsparty bei mir zu Hause. Kannst du bitte Musik mitbringen? Ich freue mich auf dich! Viele Grüße, Sara"
+  },
+  {
+    "id": "w-a2-x1",
+    "level": "A2",
+    "formal": true,
+    "min_words": 35,
+    "prompt": "Sie sind krank und können heute nicht zum Deutschkurs kommen. Schreiben Sie eine E-Mail an Ihre Lehrerin: Entschuldigen Sie sich, nennen Sie den Grund und fragen Sie nach den Hausaufgaben.",
+    "must_include": [
+      "Sehr geehrte",
+      "krank",
+      "Hausaufgaben"
+    ],
+    "model_answer": "Sehr geehrte Frau Weber, leider kann ich heute nicht zum Deutschkurs kommen, weil ich krank bin und Fieber habe. Könnten Sie mir bitte die Hausaufgaben per E-Mail schicken? Vielen Dank! Mit freundlichen Grüßen, Amir"
+  },
+  {
+    "id": "w-b1-x1",
+    "level": "B1",
+    "formal": false,
+    "min_words": 80,
+    "prompt": "In einem Online-Forum wird diskutiert: 'Sollte man am Wochenende alle Geschäfte schließen?' Schreiben Sie Ihre Meinung, nennen Sie ein Argument dafür und ein Argument dagegen.",
+    "must_include": [
+      "Meinung",
+      "allerdings",
+      "Wochenende"
+    ],
+    "model_answer": "Hallo zusammen, ich finde das Thema sehr interessant. Meiner Meinung nach sollten die Geschäfte am Sonntag geschlossen bleiben, weil die Verkäuferinnen und Verkäufer auch Zeit für ihre Familie brauchen. Allerdings ist es für berufstätige Menschen manchmal schwierig, unter der Woche einzukaufen. Deshalb finde ich lange Öffnungszeiten am Samstag eine gute Lösung. So haben alle genug Zeit zum Einkaufen und trotzdem einen freien Sonntag."
+  },
+  {
+    "id": "w-b2-x1",
+    "level": "B2",
+    "formal": true,
+    "min_words": 130,
+    "prompt": "Schreiben Sie einen Forumsbeitrag (B2) zum Thema 'Homeoffice nach der Pandemie': Nennen Sie Gründe für die Verbreitung von Homeoffice, erläutern Sie Vor- und Nachteile und schlagen Sie eine Regelung für Unternehmen vor.",
+    "must_include": [
+      "Homeoffice",
+      "einerseits",
+      "andererseits"
+    ],
+    "model_answer": "Das Thema Homeoffice wird derzeit intensiv diskutiert. Durch die Digitalisierung und flexible Arbeitsmodelle ist das Arbeiten von zu Hause in vielen Branchen zur Normalität geworden. Einerseits sparen Beschäftigte viel Pendelzeit und können Beruf und Familie besser vereinbaren. Andererseits fehlt oft der direkte Austausch im Team, und die Grenze zwischen Arbeit und Freizeit verschwimmt. Meiner Ansicht nach wäre ein hybrides Modell ideal, bei dem Mitarbeitende zwei bis drei Tage pro Woche im Büro und die übrigen Tage flexibel im Homeoffice arbeiten."
   }
 ]

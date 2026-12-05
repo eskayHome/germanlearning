@@ -1111,5 +1111,324 @@
         "model_answer": "Um unseren Papierverbrauch zu halbieren, könnten wir zunächst alle internen Protokolle nur noch digital teilen und den Drucker standardmäßig auf doppelseitigen Druck umstellen. Wenn du die IT-Abteilung wegen der Druckereinstellungen ansprichst, erstelle ich eine kurze Checkliste für das Team."
       }
     ]
+  },
+  {
+    "id": "mock-a1-3",
+    "level": "A1",
+    "title": "Goethe-Zertifikat A1 — Mock Exam 3 (Complete)",
+    "duration": "65 min + 15 min Speaking",
+    "lesen": [
+      {
+        "title": "Teil 1: Kurze Nachricht von Jonas",
+        "text": "Hallo Elena, mein Deutschkurs endet heute erst um 17:15 Uhr. Ich kaufe danach noch schnell Milch und Brot ein. Um 18:00 Uhr bin ich zu Hause und koche Suppe. Bis gleich! Jonas",
+        "questions": [
+          {
+            "q": "Wann endet der Deutschkurs?",
+            "options": [
+              "Um 17:00 Uhr",
+              "Um 17:15 Uhr",
+              "Um 18:00 Uhr"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "Was kauft Jonas ein?",
+            "options": [
+              "Käse und Äpfel",
+              "Milch und Brot",
+              "Nur Suppe"
+            ],
+            "answer": 1
+          }
+        ]
+      },
+      {
+        "title": "Teil 2 & 3: Schild im Schwimmbad",
+        "text": "Hallenbad Mitte: Dienstag bis Sonntag 8:00–21:00 Uhr geöffnet. Montags Reinigung – geschlossen! Eintritt für Schüler: 3,50 Euro.",
+        "questions": [
+          {
+            "q": "Wann ist das Schwimmbad geschlossen?",
+            "options": [
+              "Am Montag",
+              "Am Samstag",
+              "Am Sonntag"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "Wie viel zahlen Schüler?",
+            "options": [
+              "3,00 Euro",
+              "3,50 Euro",
+              "8,00 Euro"
+            ],
+            "answer": 1
+          }
+        ]
+      }
+    ],
+    "hoeren": [
+      {
+        "title": "Teil 1: Ansage im Supermarkt",
+        "transcript": "Liebe Kundinnen und Kunden, heute gibt es frische Erdbeeren im Angebot: ein Kilo kostet nur zwei Euro neunzig! Sie finden die Erdbeeren direkt am Eingang.",
+        "questions": [
+          {
+            "q": "Was kostet ein Kilo Erdbeeren heute?",
+            "options": [
+              "2,50 Euro",
+              "2,90 Euro",
+              "3,90 Euro"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "Wo sind die Erdbeeren?",
+            "options": [
+              "An der Kasse",
+              "Direkt am Eingang",
+              "Im ersten Stock"
+            ],
+            "answer": 1
+          }
+        ]
+      }
+    ],
+    "schreiben": {
+      "id": "mock-a1-3-w",
+      "formal": true,
+      "min_words": 25,
+      "prompt": "Sie möchten einen Deutschkurs besuchen. Schreiben Sie an die Sprachschule 'Dialog': Wann beginnt der nächste A1-Kurs? Wie viel kostet der Kurs? Fragen Sie nach den Unterrichtszeiten.",
+      "must_include": [
+        "Kurs",
+        "kostet",
+        "Uhrzeit"
+      ],
+      "model_answer": "Sehr geehrte Damen und Herren, ich möchte einen A1-Deutschkurs besuchen. Wann beginnt der nächste Kurs und zu welcher Uhrzeit findet er statt? Wie viel kostet der Kurs? Vielen Dank! Mit freundlichen Grüßen, Nina."
+    },
+    "sprechen": [
+      {
+        "prompt": "Teil 1: Stellen Sie sich vor (Name, Alter, Herkunft, Wohnort, Sprachen, Hobby).",
+        "tip": "6 clear sentences.",
+        "model_answer": "Guten Tag! Ich heiße Nina, bin 24 Jahre alt und komme aus Italien. Ich wohne in Bern, spreche Italienisch und Deutsch. Mein Hobby ist Schwimmen."
+      },
+      {
+        "prompt": "Teil 2 & 3: Fragen Sie nach dem Weg zum Bahnhof und bitten Sie um ein Glas Wasser.",
+        "tip": "Use 'Entschuldigung, wo ist...?' and 'Kann ich bitte...?'",
+        "model_answer": "Entschuldigung, wo ist der Bahnhof? / Kann ich bitte ein Glas Wasser haben?"
+      }
+    ]
+  },
+  {
+    "id": "mock-a2-3",
+    "level": "A2",
+    "title": "Goethe-Zertifikat A2 — Mock Exam 3 (Complete)",
+    "duration": "90 min + 15 min Speaking",
+    "lesen": [
+      {
+        "title": "Teil 1: E-Mail über den Umzug",
+        "text": "Liebe Mia, am nächsten Samstag ziehe ich in meine neue Wohnung in der Parkstraße um. Der Transporter kommt um 9 Uhr. Kannst du mir helfen, die Kisten zu tragen? Am Abend bestellen wir Pizza für alle Helfer. Sag mir bitte bis Donnerstag Bescheid!",
+        "questions": [
+          {
+            "q": "Wann kommt der Transporter?",
+            "options": [
+              "Am Donnerstag",
+              "Am Samstag um 9 Uhr",
+              "Am Sonntag"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "Was gibt es am Abend für die Helfer?",
+            "options": [
+              "Pizza",
+              "Suppe",
+              "Kuchen"
+            ],
+            "answer": 0
+          }
+        ]
+      }
+    ],
+    "hoeren": [
+      {
+        "title": "Teil 2: Gespräch über das Wochenende",
+        "transcript": "Hallo Jan, fährst du am Wochenende an den See? – Eigentlich wollte ich fahren, aber mein Fahrrad ist kaputt. Deshalb gehe ich am Samstag ins Museum und am Sonntag besuche ich meine Großeltern.",
+        "questions": [
+          {
+            "q": "Warum fährt Jan nicht an den See?",
+            "options": [
+              "Es regnet.",
+              "Sein Fahrrad ist kaputt.",
+              "Er hat keine Zeit."
+            ],
+            "answer": 1
+          },
+          {
+            "q": "Was macht Jan am Sonntag?",
+            "options": [
+              "Er geht ins Museum.",
+              "Er besucht seine Großeltern.",
+              "Er repariert sein Fahrrad."
+            ],
+            "answer": 1
+          }
+        ]
+      }
+    ],
+    "schreiben": {
+      "id": "mock-a2-3-w",
+      "formal": true,
+      "min_words": 35,
+      "prompt": "Sie haben einen Termin beim Zahnarzt, müssen ihn aber verschieben. Schreiben Sie an die Praxis Dr. Müller: Warum können Sie nicht kommen? Schlagen Sie einen neuen Termin nächste Woche vor.",
+      "must_include": [
+        "Termin",
+        "leider",
+        "nächste Woche"
+      ],
+      "model_answer": "Sehr geehrtes Praxisteam, leider muss ich meinen Termin am Freitag absagen, weil ich beruflich verreisen muss. Könnte ich nächste Woche am Dienstagvormittag einen neuen Termin bekommen? Vielen Dank! Mit freundlichen Grüßen, Tom."
+    },
+    "sprechen": [
+      {
+        "prompt": "Teil 2 (Monolog): Erzählen Sie über Ihren letzten Urlaub (Wohin? Mit wem? Was gemacht?).",
+        "tip": "Use Perfekt (bin gefahren, habe besucht) and 'weil'.",
+        "model_answer": "Letzten Sommer bin ich mit meiner Familie nach Österreich gefahren. Wir sind viel gewandert, weil das Wetter super war."
+      }
+    ]
+  },
+  {
+    "id": "mock-b1-3",
+    "level": "B1",
+    "title": "Goethe-Zertifikat B1 — Mock Exam 3 (Complete)",
+    "duration": "165 min + 15 min Speaking",
+    "lesen": [
+      {
+        "title": "Teil 2: Zeitungsbericht über Reparatur-Cafés",
+        "text": "In immer mehr Städten öffnen sogenannte Repair-Cafés. Einmal im Monat treffen sich dort ehrenamtliche Techniker mit Besucherinnen und Besuchern, um defekte Toaster, Fahrräder oder Laptops gemeinsam zu reparieren. Ziel ist es, Elektroschrott zu vermeiden und Menschen zu zeigen, wie man Geräte selbst instand setzt. Die Hilfe ist kostenlos, über eine kleine Spende für Kaffee und Werkzeug freut sich das Team.",
+        "questions": [
+          {
+            "q": "Was ist das Hauptziel der Repair-Cafés?",
+            "options": [
+              "Neue Geräte zu verkaufen",
+              "Elektroschrott zu vermeiden und Reparaturwissen zu teilen",
+              "Geld für eine neue Fabrik zu sammeln"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "Wie oft findet das Treffen meistens statt?",
+            "options": [
+              "Jeden Tag",
+              "Einmal im Monat",
+              "Einmal im Jahr"
+            ],
+            "answer": 1
+          }
+        ]
+      }
+    ],
+    "hoeren": [
+      {
+        "title": "Teil 3: Interview mit einer Bibliotheksleiterin",
+        "transcript": "Unsere Bibliothek hat sich stark verändert. Früher kamen die Leute fast nur, um Romane auszuleihen. Heute bieten wir auch ruhige Lernräume mit WLAN, Programmierkurse für Jugendliche und eine 'Bibliothek der Dinge', in der man sogar Nähmaschinen oder Werkzeuge ausleihen kann.",
+        "questions": [
+          {
+            "q": "Was kann man in der 'Bibliothek der Dinge' ausleihen?",
+            "options": [
+              "Nur Romane",
+              "Nähmaschinen und Werkzeuge",
+              "Fahrräder"
+            ],
+            "answer": 1
+          }
+        ]
+      }
+    ],
+    "schreiben": {
+      "id": "mock-b1-3-w",
+      "formal": false,
+      "min_words": 80,
+      "prompt": "Sie waren auf der Hochzeit Ihres Freundes Lukas, konnten aber am Abend nicht mehr bleiben. Schreiben Sie ihm: Bedanken Sie sich für die schöne Feier, erklären Sie, warum Sie früher gehen mussten, und laden Sie ihn zu sich ein.",
+      "must_include": [
+        "Hochzeit",
+        "leider",
+        "einladen"
+      ],
+      "model_answer": "Lieber Lukas, vielen Dank für die wunderschöne Hochzeit! Das Essen und die Musik waren fantastisch. Leider musste ich abends früher gehen, weil mein Zug sonst nicht mehr gefahren wäre. Ich möchte dich und deine Frau nächste Woche gern zum Abendessen zu mir einladen. Wann passt es euch? Liebe Grüße, Alex."
+    },
+    "sprechen": [
+      {
+        "prompt": "Teil 1 (Gemeinsam planen): Sie und Ihr Partner organisieren ein Abschiedsfest für Ihren Deutschkurs (Ort, Essen, Geschenk für die Lehrperson).",
+        "tip": "Agree/disagree politely: 'Das ist eine gute Idee, aber...'",
+        "model_answer": "Sollen wir das Fest im Park machen? – Gute Idee! Ich könnte einen Salat mitbringen, und wir schenken unserer Lehrerin ein Fotobuch."
+      }
+    ]
+  },
+  {
+    "id": "mock-b2-3",
+    "level": "B2",
+    "title": "Goethe-Zertifikat B2 — Mock Exam 3 (Complete)",
+    "duration": "190 min + 15 min Speaking",
+    "lesen": [
+      {
+        "title": "Teil 3: Kommentar zum Thema '4-Tage-Woche'",
+        "text": "Pilotprojekte zur 4-Tage-Woche bei vollem Lohnausgleich sorgen derzeit für hitzige Debatten. Unternehmen, die das Modell getestet haben, berichten häufig von höherer Motivation und weniger Krankheitstagen. Dennoch warnen Wirtschaftsverbände davor, das Modell pauschal auf alle Branchen zu übertragen: Während sich Büroarbeit oft effizienter organisieren lässt, stößt eine Arbeitszeitverkürzung in der Pflege oder im Handwerk schnell an personelle Grenzen.",
+        "questions": [
+          {
+            "q": "Welchen positiven Effekt beobachteten Testunternehmen häufig?",
+            "options": [
+              "Höhere Motivation und weniger Krankheitstage",
+              "Niedrigere Löhne",
+              "Weniger Urlaubstage"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "Warum warnen Wirtschaftsverbände vor einer pauschalen Einführung?",
+            "options": [
+              "Weil niemand mehr im Büro arbeiten will",
+              "Weil Branchen wie Pflege oder Handwerk personelle Grenzen haben",
+              "Weil das Gesetz es verbietet"
+            ],
+            "answer": 1
+          }
+        ]
+      }
+    ],
+    "hoeren": [
+      {
+        "title": "Teil 4: Podiumsdiskussion zu autofreien Innenstädten",
+        "transcript": "Moderator: Frau Dr. Klein, profitieren Geschäfte von autofreien Zonen? – Dr. Klein: Studien aus mehreren europäischen Großstädten zeigen, dass der Umsatz im Einzelhandel nach einer kurzen Übergangsphase sogar steigt, weil sich Fußgängerinnen und Fußgänger länger und entspannter in den Straßen aufhalten. Voraussetzung bleibt allerdings eine zuverlässige Anbindung an den öffentlichen Nahverkehr.",
+        "questions": [
+          {
+            "q": "Welche Bedingung nennt Dr. Klein für den Erfolg autofreier Zonen?",
+            "options": [
+              "Kostenlose Parkhäuser im Zentrum",
+              "Eine zuverlässige Anbindung an den öffentlichen Nahverkehr",
+              "Längere Ladenöffnungszeiten"
+            ],
+            "answer": 1
+          }
+        ]
+      }
+    ],
+    "schreiben": {
+      "id": "mock-b2-3-w",
+      "formal": true,
+      "min_words": 150,
+      "prompt": "Goethe B2 Schreiben Teil 2 (Formelle E-Mail): Sie machen ein Praktikum in einer Firma. Leider gibt es in der Kantine kaum vegetarische Gerichte und die Mittagspause ist mit 25 Minuten sehr kurz. Schreiben Sie an Ihren Vorgesetzten, Herrn Berg: Schildern Sie die Situation höflich, erklären Sie die Folgen und machen Sie konkrete Verbesserungsvorschläge.",
+      "must_include": [
+        "Praktikum",
+        "Kantine",
+        "Vorschlag"
+      ],
+      "model_answer": "Sehr geehrter Herr Berg, mein Praktikum in Ihrem Team gefällt mir sehr gut. Dennoch möchte ich ein Anliegen zur Mittagspause ansprechen: In der Kantine wird derzeit kaum eine vegetarische Option angeboten, und bei 25 Minuten Pause bleibt kaum Zeit, außerhalb etwas zu besorgen. Dadurch fällt es einigen Praktikantinnen schwer, nachmittags konzentriert weiterzuarbeiten. Mein Vorschlag wäre, täglich mindestens ein warmes vegetarisches Menü anzubieten oder die Pause flexibel auf 40 Minuten zu verlängern. Vielen Dank für Ihr Verständnis! Mit freundlichen Grüßen, Elena."
+    },
+    "sprechen": [
+      {
+        "prompt": "Teil 2 (Diskussion): 'Sollte der Führerschein bereits ab 17 Jahren ohne Begleitung erlaubt sein?' Diskutieren Sie Pro & Kontra.",
+        "tip": "Use B2 phrases: 'Dafür spricht, dass...', 'Dem würde ich entgegenhalten, dass...'",
+        "model_answer": "Dafür spricht, dass junge Menschen auf dem Land mobiler sind. Dem würde ich jedoch entgegenhalten, dass fehlende Fahrpraxis das Unfallrisiko erhöht. Daher halte ich begleitetes Fahren ab 17 für den besseren Kompromiss."
+      }
+    ]
   }
 ]

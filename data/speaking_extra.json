@@ -313,5 +313,61 @@
     "prompt": "telc B2 Teil 1 (Über ein Thema / Artikel sprechen): Fassen Sie ein aktuelles Thema kurz zusammen und nennen Sie Ihre eigene Erfahrung dazu.",
     "model_answer": "In dem Beitrag geht es um die Frage, ob bezahlbare Wohnungen in Großstädten durch neue Bauprojekte gesichert werden können. Aus eigener Erfahrung weiß ich, wie schwierig die Wohnungssuche geworden ist, weshalb ich eine Mischung aus Neubau und Mietpreisbremse für notwendig halte.",
     "tip": "In telc B2 Teil 1, briefly summarize the core issue before giving your personal perspective."
+  },
+  {
+    "id": "s-a1-e1",
+    "level": "A1",
+    "prompt": "Goethe A1 Teil 2 (Um Informationen bitten): Thema 'Einkaufen' — Wortkarte 'Öffnungszeiten' & 'Preis'. Stellen Sie zwei Fragen.",
+    "model_answer": "Wann ist der Supermarkt geöffnet? / Wie viel kostet das Brot?",
+    "tip": "Keep questions short: Wann...? / Wie viel kostet...?"
+  },
+  {
+    "id": "s-a2-e1",
+    "level": "A2",
+    "prompt": "Goethe A2 Teil 3 (Gemeinsam etwas planen): Sie möchten am Wochenende zusammen mit Ihrem Partner kochen. Schlagen Sie einen Tag, ein Gericht und eine Einkaufszeit vor.",
+    "model_answer": "Sollen wir am Samstagabend zusammen kochen? Ich schlage vor, wir machen Pasta mit Tomatensauce. Wir könnten uns um 16 Uhr vor dem Supermarkt treffen.",
+    "tip": "Use 'Sollen wir...?', 'Ich schlage vor...', 'Wir könnten...'."
+  },
+  {
+    "id": "s-b1-e1",
+    "level": "B1",
+    "prompt": "Goethe B1 Teil 2 (Präsentation): Thema 'Gesunde Ernährung'. Stellen Sie kurz Ihre persönlichen Erfahrungen, Vor- und Nachteile von Fast Food und Ihre Meinung vor.",
+    "model_answer": "Ich möchte heute über gesunde Ernährung sprechen. Ich selbst koche meistens frisch mit viel Gemüse, weil ich mich dann fitter fühle. Fast Food hat zwar den Vorteil, dass es schnell geht, aber der Nachteil ist viel Zucker und Fett. Abschließend finde ich, dass man sich Zeit für gesundes Essen nehmen sollte.",
+    "tip": "Cover: 1) Einleitung, 2) eigene Erfahrung, 3) Vor-/Nachteile, 4) Schluss."
+  },
+  {
+    "id": "s-b2-e1",
+    "level": "B2",
+    "prompt": "Goethe B2 Teil 1 (Vortrag): 'Fremdsprachen lernen in der Schule — Welche Rolle sollte Englisch im Vergleich zu anderen Sprachen spielen?'",
+    "model_answer": "In meinem Vortrag geht es um die Bedeutung von Fremdsprachen. Englisch ist als Weltsprache unverzichtbar, um international zu kommunizieren. Dennoch sollten Schulen auch Nachbarsprachen wie Französisch oder Spanisch fördern, da Mehrsprachigkeit kulturelles Verständnis stärkt. Ich halte eine Kombination aus frühem Englischunterricht und einer zweiten Wahlpflichtsprache für ideal.",
+    "tip": "Use structured B2 connectors: 'dennoch', 'einerseits ... andererseits', 'abschließend'."
+  },
+  {
+    "id": "s-a1-x1",
+    "level": "A1",
+    "prompt": "Teil 2 (Um Informationen bitten): Fragen Sie im Kurs nach dem Thema 'Frühstück' und 'Wochenende'.",
+    "model_answer": "Was isst du zum Frühstück? – Ich esse Brot mit Käse und trinke Tee. / Was machst du am Wochenende? – Am Samstag gehe ich einkaufen.",
+    "tip": "Stelle kurze W-Fragen (Was, Wann, Wo) und antworte in 1–2 Sätzen."
+  },
+  {
+    "id": "s-a2-x1",
+    "level": "A2",
+    "prompt": "Teil 3 (Etwas gemeinsam planen): Planen Sie mit Ihrem Partner einen Ausflug am Sonntag (Wohin? Wann? Was mitnehmen?).",
+    "model_answer": "Wollen wir am Sonntag an den See fahren? – Gute Idee! Wann treffen wir uns? Um zehn Uhr am Bahnhof? – Einverstanden, ich nehme Getränke und Obst mit.",
+    "tip": "Nutze Vorschläge mit 'Wollen wir...?', 'Wie wäre es mit...?' und reagiere auf deinen Partner."
+  },
+  {
+    "id": "s-b1-x1",
+    "level": "B1",
+    "prompt": "Teil 2 (Präsentation): Halten Sie eine kurze Präsentation zum Thema 'Gesunde Ernährung'. Nennen Sie persönliche Erfahrungen, Vor- und Nachteile von Fast Food und Ihre Meinung.",
+    "model_answer": "Heute spreche ich über gesunde Ernährung. Ich versuche, jeden Tag frisches Gemüse und Obst zu essen. Fast Food ist zwar schnell und praktisch, enthält aber oft zu viel Zucker und Fett. Meiner Meinung nach sollte man selbst kochen, weil man dann genau weiß, welche Zutaten im Essen sind.",
+    "tip": "Gliedere klar: Einleitung → eigene Erfahrung → Vor-/Nachteile → Fazit."
+  },
+  {
+    "id": "s-b2-x1",
+    "level": "B2",
+    "prompt": "Teil 2 (Diskussion): Diskutieren Sie über 'Studiengebühren an Universitäten'. Vertreten Sie Ihren Standpunkt und gehen Sie auf Gegenargumente ein.",
+    "model_answer": "Ich bin der Auffassung, dass Bildung grundsätzlich kostenlos sein sollte, damit alle jungen Menschen unabhängig vom Einkommen der Eltern studieren können. Zwar argumentieren Befürworter von Gebühren, dass Universitäten dadurch besser ausgestattet werden, doch lässt sich dies meines Erachtens gerechter über Steuern finanzieren.",
+    "tip": "Nutze B2-Redemittel: 'Ich bin der Auffassung, dass...', 'Zwar..., doch...', 'Meines Erachtens...'."
   }
 ]
