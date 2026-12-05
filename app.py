@@ -12,6 +12,8 @@ import re
 import secrets
 import sqlite3
 import tempfile
+import threading
+import time
 
 from flask import Flask, Response, abort, jsonify, request, send_from_directory, session
 from werkzeug.security import check_password_hash, generate_password_hash
@@ -311,7 +313,7 @@ TTS_VOICES = {
     "conrad": "de-DE-ConradNeural",
     "amala": "de-DE-AmalaNeural",
 }
-TTS_CACHE_DIR = os.path.join(tempfile.gettempdir(), "germanlearning_tts")
+TTS_CACHE_DIR = os.environ.get("TTS_CACHE_DIR", os.path.join(STATE_DIR, "tts_cache"))
 
 
 async def _synth_edge_tts(text, voice, rate):
@@ -321,6 +323,73 @@ async def _synth_edge_tts(text, voice, rate):
         if chunk["type"] == "audio":
             chunks.append(chunk["data"])
     return b"".join(chunks)
+
+
+def _tts_cache_path(text, voice, rate):
+    cache_key = hashlib.sha256(f"{voice}|{rate}|{text}".encode("utf-8")).hexdigest()
+    return os.path.join(TTS_CACHE_DIR, f"{cache_key}.mp3")
+
+
+def _write_cache_atomic(cache_path, audio_bytes):
+    os.makedirs(TTS_CACHE_DIR, exist_ok=True)
+    tmp_path = f"{cache_path}.{os.getpid()}.{threading.get_ident()}.tmp"
+    with open(tmp_path, "wb") as f:
+        f.write(audio_bytes)
+    os.replace(tmp_path, cache_path)
+
+
+def _collect_prewarm_items():
+    items = []
+    try:
+        k7 = load("klasse7")
+        for l in k7.get("listening", []):
+            voice = TTS_VOICES.get(l.get("voice", "katja").lower(), TTS_VOICES["katja"])
+            full_text = " ".join(s["text"] for s in l.get("script", [])).strip()[:1000]
+            if full_text:
+                items.append((full_text, voice, "+0%"))
+                items.append((full_text, voice, "-15%"))
+            fb = l.get("fill_blanks")
+            if fb and fb.get("audio_text"):
+                items.append((fb["audio_text"].strip()[:1000], voice, "-15%"))
+        for r in k7.get("reading", []):
+            full_text = " ".join(r.get("paragraphs", [])).strip()[:1000]
+            if full_text:
+                items.append((full_text, TTS_VOICES["katja"], "+0%"))
+    except Exception:
+        pass
+    try:
+        for l in load_with_extra("listening"):
+            t = (l.get("transcript") or "").strip()[:1000]
+            if t:
+                items.append((t, TTS_VOICES["katja"], "+0%"))
+                items.append((t, TTS_VOICES["katja"], "-15%"))
+    except Exception:
+        pass
+    return items
+
+
+def _prewarm_tts_worker():
+    os.makedirs(TTS_CACHE_DIR, exist_ok=True)
+    items = _collect_prewarm_items()
+    loop = asyncio.new_event_loop()
+    try:
+        for text, voice, rate in items:
+            cache_path = _tts_cache_path(text, voice, rate)
+            if os.path.exists(cache_path):
+                continue
+            try:
+                audio_bytes = loop.run_until_complete(asyncio.wait_for(_synth_edge_tts(text, voice, rate), timeout=8.0))
+                if audio_bytes and not os.path.exists(cache_path):
+                    _write_cache_atomic(cache_path, audio_bytes)
+            except Exception:
+                pass
+            time.sleep(0.25)
+    finally:
+        loop.close()
+
+
+if edge_tts is not None and os.environ.get("TTS_PREWARM", "1") != "0":
+    threading.Thread(target=_prewarm_tts_worker, daemon=True, name="tts-prewarmer").start()
 
 
 @app.get("/api/tts")
@@ -337,11 +406,11 @@ def tts():
     rate = "-15%" if slow else "+0%"
 
     os.makedirs(TTS_CACHE_DIR, exist_ok=True)
-    cache_key = hashlib.sha256(f"{voice}|{rate}|{text}".encode("utf-8")).hexdigest()
-    cache_path = os.path.join(TTS_CACHE_DIR, f"{cache_key}.mp3")
+    cache_path = _tts_cache_path(text, voice, rate)
+    headers = {"Cache-Control": "public, max-age=86400"}
     if os.path.exists(cache_path):
         with open(cache_path, "rb") as f:
-            return Response(f.read(), mimetype="audio/mpeg")
+            return Response(f.read(), mimetype="audio/mpeg", headers=headers)
 
     try:
         audio_bytes = asyncio.run(asyncio.wait_for(_synth_edge_tts(text, voice, rate), timeout=6.0))
@@ -349,9 +418,8 @@ def tts():
         abort(502, description="tts generation failed")
     if not audio_bytes:
         abort(502, description="empty audio")
-    with open(cache_path, "wb") as f:
-        f.write(audio_bytes)
-    return Response(audio_bytes, mimetype="audio/mpeg")
+    _write_cache_atomic(cache_path, audio_bytes)
+    return Response(audio_bytes, mimetype="audio/mpeg", headers=headers)
 
 
 if __name__ == "__main__":

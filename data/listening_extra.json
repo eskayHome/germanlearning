@@ -882,5 +882,213 @@
         "answer": 0
       }
     ]
+  },
+  {
+    "id": "l-a1-extra-1",
+    "level": "A1",
+    "title": "Im Schreibwarenladen",
+    "transcript": "Guten Tag! Ich brauche drei Hefte und einen blauen Kugelschreiber. Was kostet das zusammen? – Das macht sechs Euro fünfzig. – Hier sind zehn Euro. – Danke, und hier sind drei Euro fünfzig zurück.",
+    "questions": [
+      {
+        "q": "Was möchte die Kundin kaufen?",
+        "options": [
+          "drei Hefte und einen Kugelschreiber",
+          "ein Buch und zwei Bleistifte",
+          "eine Tasche"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "Wie viel kostet alles zusammen?",
+        "options": [
+          "3,50 Euro",
+          "6,50 Euro",
+          "10,00 Euro"
+        ],
+        "answer": 1
+      }
+    ]
+  },
+  {
+    "id": "l-a2-extra-1",
+    "level": "A2",
+    "title": "Nachricht auf dem Anrufbeantworter",
+    "transcript": "Hallo Tim, hier ist Jonas. Unser Fussballtraining am Donnerstag fällt leider aus, weil die Sporthalle renoviert wird. Stattdessen treffen wir uns am Freitag um siebzehn Uhr auf dem Sportplatz. Bitte sag auch Leon Bescheid!",
+    "questions": [
+      {
+        "q": "Warum fällt das Training am Donnerstag aus?",
+        "options": [
+          "Der Trainer ist krank.",
+          "Es regnet stark.",
+          "Die Sporthalle wird renoviert."
+        ],
+        "answer": 2
+      },
+      {
+        "q": "Wann findet das Training stattdessen statt?",
+        "options": [
+          "am Freitag um 17 Uhr",
+          "am Samstag um 10 Uhr",
+          "am Mittwoch um 18 Uhr"
+        ],
+        "answer": 0
+      }
+    ]
+  },
+  {
+    "id": "l-b1-extra-1",
+    "level": "B1",
+    "title": "Durchsage am Bahnhof",
+    "transcript": "Achtung, eine Information für Reisende nach Bern: Der Intercity um zwölf Uhr vierzehn fährt heute ausnahmsweise nicht von Gleis vier, sondern von Gleis sieben ab. Ausserdem hält der Zug heute nicht in Olten. Wir bitten um Ihr Verständnis.",
+    "questions": [
+      {
+        "q": "Von welchem Gleis fährt der Zug heute ab?",
+        "options": [
+          "Gleis 4",
+          "Gleis 7",
+          "Gleis 12"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Wo hält der Zug heute NICHT?",
+        "options": [
+          "in Bern",
+          "in Olten",
+          "gar nicht"
+        ],
+        "answer": 1
+      }
+    ]
+  },
+  {
+    "id": "l-b2-extra-1",
+    "level": "B2",
+    "title": "Radiokommentar: Autofreie Innenstädte",
+    "transcript": "Immer mehr europäische Städte testen autofreie Zonen im Zentrum. Während einige Geschäftsleute anfangs Umsatzverluste befürchteten, zeigen Erfahrungen aus mehreren Städten das Gegenteil: Wo mehr Platz für Fussgänger und Velos entsteht, verweilen Menschen länger und kaufen häufiger in lokalen Läden ein.",
+    "questions": [
+      {
+        "q": "Was befürchteten einige Geschäftsleute zuerst?",
+        "options": [
+          "Zu viele Touristen",
+          "Umsatzverluste",
+          "Höhere Mieten"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Was zeigen die Erfahrungen laut Kommentar?",
+        "options": [
+          "Menschen bleiben länger und kaufen häufiger lokal ein.",
+          "Die Läden mussten schliessen.",
+          "Niemand benutzt mehr das Velo."
+        ],
+        "answer": 0
+      }
+    ]
+  },
+  {
+    "id": "l-a1-x1",
+    "level": "A1",
+    "title": "Beim Bäcker",
+    "transcript": "Guten Morgen! Ich hätte gern zwei Brötchen und ein Stück Apfelkuchen, bitte. Kostet das zusammen vier Euro zwanzig? Hier sind fünf Euro. Danke schön und einen schönen Tag!",
+    "questions": [
+      {
+        "q": "Was kauft die Person?",
+        "options": [
+          "Brot und Käse",
+          "zwei Brötchen und Apfelkuchen",
+          "nur Kaffee"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Wie viel bezahlt sie?",
+        "options": [
+          "vier Euro zwanzig",
+          "fünf Euro zwanzig",
+          "drei Euro"
+        ],
+        "answer": 0
+      }
+    ]
+  },
+  {
+    "id": "l-a2-x1",
+    "level": "A2",
+    "title": "Wetterbericht fürs Wochenende",
+    "transcript": "Hier ist das Wetter für Samstag und Sonntag. Am Samstagvormittag scheint meistens die Sonne bei 19 Grad. Am Nachmittag ziehen jedoch dunkle Wolken auf und es regnet leicht. Am Sonntag bleibt es trocken, aber etwas windig bei 16 Grad.",
+    "questions": [
+      {
+        "q": "Wann regnet es laut Bericht?",
+        "options": [
+          "am Samstagvormittag",
+          "am Samstagnachmittag",
+          "am Sonntag"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Wie wird das Wetter am Sonntag?",
+        "options": [
+          "trocken und etwas windig",
+          "heiß und sonnig",
+          "sehr neblig"
+        ],
+        "answer": 0
+      }
+    ]
+  },
+  {
+    "id": "l-b1-x1",
+    "level": "B1",
+    "title": "Durchsage am Bahnhof",
+    "transcript": "Achtung am Gleis vier: Der Intercity nach Basel, planmäßige Abfahrt um 14 Uhr 18, hat heute wegen einer Baustelle etwa fünfzehn Minuten Verspätung. Reisende nach Bern steigen bitte bereits in Olten um. Wir bitten um Ihr Verständnis.",
+    "questions": [
+      {
+        "q": "Warum hat der Zug Verspätung?",
+        "options": [
+          "wegen eines Unwetters",
+          "wegen einer Baustelle",
+          "wegen eines Stromausfalls"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Wo müssen Reisende nach Bern umsteigen?",
+        "options": [
+          "in Basel",
+          "in Zürich",
+          "in Olten"
+        ],
+        "answer": 2
+      }
+    ]
+  },
+  {
+    "id": "l-b2-x1",
+    "level": "B2",
+    "title": "Radiobeitrag: Stadtrad-Projekt",
+    "transcript": "Seit einem Jahr bietet unsere Stadt über dreihundert Leihfahrräder an Bahnhöfen und Universitäten an. Eine aktuelle Umfrage zeigt, dass besonders Pendlerinnen und Studierende das Angebot täglich für kurze Strecken nutzen. Dadurch konnte der Autoverkehr im Zentrum spürbar reduziert werden. Ab nächstem Frühjahr sollen fünfzig weitere Stationen hinzukommen.",
+    "questions": [
+      {
+        "q": "Wer nutzt die Leihfahrräder laut Umfrage besonders häufig?",
+        "options": [
+          "Touristen im Winter",
+          "Pendlerinnen und Studierende",
+          "Lieferdienste"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Was ist für das nächste Frühjahr geplant?",
+        "options": [
+          "fünfzig weitere Stationen",
+          "höhere Ticketpreise",
+          "die Abschaffung des Projekts"
+        ],
+        "answer": 0
+      }
+    ]
   }
 ]

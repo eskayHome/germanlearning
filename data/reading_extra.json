@@ -934,5 +934,222 @@
         "answer": 1
       }
     ]
+  },
+  {
+    "id": "r-a1-extra-1",
+    "level": "A1",
+    "title": "Mein neuer Stundenplan",
+    "text": "Ab Montag habe ich einen neuen Stundenplan. Um acht Uhr beginnt Mathematik. Danach haben wir Englisch und Sport. Sport ist mein Lieblingsfach. Am Nachmittag gehe ich in die Bibliothek und mache meine Hausaufgaben.",
+    "questions": [
+      {
+        "q": "Wann beginnt Mathematik?",
+        "options": [
+          "um sieben Uhr",
+          "um acht Uhr",
+          "um neun Uhr"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Welches Fach mag die Person am liebsten?",
+        "options": [
+          "Mathematik",
+          "Englisch",
+          "Sport"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "Wo macht sie am Nachmittag Hausaufgaben?",
+        "options": [
+          "im Park",
+          "in der Bibliothek",
+          "im Café"
+        ],
+        "answer": 1
+      }
+    ]
+  },
+  {
+    "id": "r-a2-extra-1",
+    "level": "A2",
+    "title": "Ein Ausflug mit dem Zug",
+    "text": "Letztes Wochenende bin ich mit meiner Familie nach Luzern gefahren. Leider hatte unser Zug zwanzig Minuten Verspätung, weil auf der Strecke Bauarbeiten waren. Zum Glück schien am Vierwaldstättersee die Sonne. Wir haben ein Schiff genommen und viele Fotos gemacht.",
+    "questions": [
+      {
+        "q": "Warum hatte der Zug Verspätung?",
+        "options": [
+          "wegen Bauarbeiten",
+          "wegen Schnee",
+          "wegen eines Unfalls"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "Wie war das Wetter am See?",
+        "options": [
+          "regnerisch",
+          "sonnig",
+          "stürmisch"
+        ],
+        "answer": 1
+      }
+    ]
+  },
+  {
+    "id": "r-b1-extra-1",
+    "level": "B1",
+    "title": "Ehrenamt im Tierheim",
+    "text": "Seit sechs Monaten hilft Lukas jeden Samstagnachmittag im lokalen Tierheim mit. Er führt Hunde spazieren, säubert die Gehege und spielt mit den Katzen. Obwohl die Arbeit manchmal anstrengend ist, macht sie ihm grossen Spass. Er hat gemerkt, dass er später vielleicht Tierarzt werden möchte.",
+    "questions": [
+      {
+        "q": "Wie oft arbeitet Lukas im Tierheim?",
+        "options": [
+          "jeden Tag",
+          "jeden Samstagnachmittag",
+          "einmal im Monat"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Was hat sich durch diese Erfahrung bei ihm verändert?",
+        "options": [
+          "Er hat Angst vor Hunden bekommen.",
+          "Er überlegt, später Tierarzt zu werden.",
+          "Er möchte ein eigenes Tierheim kaufen."
+        ],
+        "answer": 1
+      }
+    ]
+  },
+  {
+    "id": "r-b2-extra-1",
+    "level": "B2",
+    "title": "Lesen auf Papier oder am Bildschirm?",
+    "text": "Digitale Texte bieten unbestreitbare Vorteile: Man kann Schriftgrössen anpassen, Begriffe sofort nachschlagen und hunderte Bücher in einem leichten Gerät mitnehmen. Dennoch zeigen psychologische Studien, dass sich komplexe Zusammenhänge auf gedrucktem Papier oft nachhaltiger einprägen. Offenbar hilft die räumliche Orientierung auf einer physischen Seite dem Gedächtnis.",
+    "questions": [
+      {
+        "q": "Welchen Vorteil digitaler Texte nennt der Abschnitt NICHT?",
+        "options": [
+          "Anpassbare Schriftgrösse",
+          "Schnelles Nachschlagen",
+          "Bessere Gedächtnisleistung bei komplexen Texten"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "Warum prägen sich gedruckte Texte laut Studien oft besser ein?",
+        "options": [
+          "Weil sie weniger Wörter enthalten",
+          "Wegen der räumlichen Orientierung auf einer physischen Seite",
+          "Weil Bildschirme keine Farben haben"
+        ],
+        "answer": 1
+      }
+    ]
+  },
+  {
+    "id": "r-a1-x1",
+    "level": "A1",
+    "title": "Ein Brief aus den Ferien",
+    "text": "Liebe Oma, wir sind seit Montag in den Bergen. Das Wetter ist sonnig, aber am Abend ist es kühl. Jeden Morgen wandern wir zwei Stunden. Am Nachmittag essen wir Eis im Dorf. Am Sonntag fahren wir mit dem Zug nach Hause. Viele Grüße, Lukas",
+    "questions": [
+      {
+        "q": "Seit wann ist Lukas in den Bergen?",
+        "options": [
+          "seit Montag",
+          "seit Freitag",
+          "seit Sonntag"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "Wie fährt Lukas nach Hause?",
+        "options": [
+          "mit dem Auto",
+          "mit dem Bus",
+          "mit dem Zug"
+        ],
+        "answer": 2
+      }
+    ]
+  },
+  {
+    "id": "r-a2-x1",
+    "level": "A2",
+    "title": "Neuer Sportverein im Viertel",
+    "text": "Letzte Woche hat in der Lindenstraße ein neuer Sportverein eröffnet. Jugendliche zwischen zehn und sechzehn Jahren können dort Basketball, Tischtennis oder Judo trainieren. Im ersten Monat ist das Probetraining kostenlos. Die Anmeldung findet dienstags und donnerstags von 16 bis 18 Uhr statt.",
+    "questions": [
+      {
+        "q": "Was kostet das Probetraining im ersten Monat?",
+        "options": [
+          "zehn Euro",
+          "nichts (es ist kostenlos)",
+          "sechzehn Euro"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Wann kann man sich anmelden?",
+        "options": [
+          "jeden Tag",
+          "nur am Wochenende",
+          "dienstags und donnerstags von 16 bis 18 Uhr"
+        ],
+        "answer": 2
+      }
+    ]
+  },
+  {
+    "id": "r-b1-x1",
+    "level": "B1",
+    "title": "Ehrenamt im Tierheim",
+    "text": "Immer mehr Schülerinnen und Schüler engagieren sich am Wochenende freiwillig im Tierheim. Sie gehen mit den Hunden spazieren, reinigen die Gehege und helfen bei der Fütterung. Die Leiterin betont, dass dieses Engagement nicht nur den Tieren hilft, sondern auch den Jugendlichen viel Verantwortung und Teamgeist vermittelt.",
+    "questions": [
+      {
+        "q": "Wann helfen die Jugendlichen im Tierheim?",
+        "options": [
+          "jeden Morgen vor der Schule",
+          "am Wochenende",
+          "nur in den Sommerferien"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Was lernen die Jugendlichen laut der Leiterin dabei?",
+        "options": [
+          "Verantwortung und Teamgeist",
+          "fremde Sprachen",
+          "Buchhaltung"
+        ],
+        "answer": 0
+      }
+    ]
+  },
+  {
+    "id": "r-b2-x1",
+    "level": "B2",
+    "title": "Digitales Lernen in der Schule",
+    "text": "Tablets und Lernplattformen gehören heute in vielen Schulen zum Alltag. Befürworter heben hervor, dass digitale Übungen sofortiges Feedback geben und individuelles Lerntempo ermöglichen. Kritiker wenden jedoch ein, dass lange Bildschirmzeiten die Konzentration mindern können. Entscheidend bleibt daher eine ausgewogene Mischung aus analogen und digitalen Methoden.",
+    "questions": [
+      {
+        "q": "Welchen Vorteil nennen Befürworter digitaler Übungen?",
+        "options": [
+          "Sie ersetzen alle Lehrpersonen.",
+          "Sie geben sofortiges Feedback und erlauben individuelles Tempo.",
+          "Sie verkürzen die Schulzeit."
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Welche Schlussfolgerung zieht der Text?",
+        "options": [
+          "Man sollte Bücher komplett abschaffen.",
+          "Man sollte digitale Geräte verbieten.",
+          "Eine ausgewogene Mischung aus analogen und digitalen Methoden ist entscheidend."
+        ],
+        "answer": 2
+      }
+    ]
   }
 ]
