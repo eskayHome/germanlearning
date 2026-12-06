@@ -262,5 +262,121 @@
         "url": "https://www.youtube.com/results?search_query=Goethe+B2+telc+B2+komplette+Pr%C3%BCfung+Lesen+H%C3%B6ren+Schreiben+Sprechen"
       }
     ]
+  },
+  {
+    "level": "A1",
+    "name": "SDS-Prüfung (Schweizerischer Digitaler Sprachtest) — Niveau A1",
+    "sections": [
+      {
+        "skill": "Lesen (adaptiv am Tablet)",
+        "focus": "Schilder, Öffnungszeiten, kurze E-Mails, einfache Aushänge (Gemeinde, Einkaufen, Arzt)"
+      },
+      {
+        "skill": "Hören (adaptiv mit Kopfhörer)",
+        "focus": "Kurze Durchsagen (SBB/Post), einfache Alltagsdialoge, Termine verstehen"
+      },
+      {
+        "skill": "Schreiben (am Tablet)",
+        "focus": "Formular ausfüllen, kurze Nachricht/Notiz an Nachbarn oder Praxis (ca. 20–30 Wörter)"
+      },
+      {
+        "skill": "Sprechen (1:1 Interview)",
+        "focus": "Block 1: Über sich selbst sprechen (Name, Herkunft, Wohnort, Familie, Alltag in der Schweiz)"
+      }
+    ],
+    "note": "Der SDS ist ein adaptiver Test (A1–B2 in einer Prüfung, max. 2h 45min total, CHF ~239). Resultat in 2–3 Arbeitstagen. Infos: digitalersprachtest.ch",
+    "videos": [
+      {
+        "label": "SDS Schweizerischer Digitaler Sprachtest Infos",
+        "url": "https://www.youtube.com/results?search_query=SDS+Schweizerischer+Digitaler+Sprachtest+Deutsch"
+      }
+    ]
+  },
+  {
+    "level": "A2",
+    "name": "SDS-Prüfung (Schweizerischer Digitaler Sprachtest) — Niveau A2",
+    "sections": [
+      {
+        "skill": "Lesen (adaptiv am Tablet)",
+        "focus": "Hausordnungen, Einladungen von Schule/Kita, E-Mails vom Vermieter oder Arbeitgeber, Lückentexte"
+      },
+      {
+        "skill": "Hören (adaptiv mit Kopfhörer)",
+        "focus": "Telefongespräche (Arzttermin, Handwerker), Durchsagen im ÖV, kurze Alltagsberichte"
+      },
+      {
+        "skill": "Schreiben (am Tablet)",
+        "focus": "Kurze E-Mail (Entschuldigung, Terminverschiebung, Anfrage an Gemeinde oder Hausverwaltung)"
+      },
+      {
+        "skill": "Sprechen (1:1 Interview)",
+        "focus": "Block 1 & 2: Alltag, Arbeit, Familie, über vergangene Erlebnisse und Pläne sprechen"
+      }
+    ],
+    "note": "Orientiert sich an fide-Handlungsfeldern (Wohnen, Arbeit, Gesundheit, Behörden). Modular oder komplett ablegbar.",
+    "videos": [
+      {
+        "label": "SDS / fide Deutschprüfung A2 Vorbereitung",
+        "url": "https://www.youtube.com/results?search_query=fide+SDS+Deutschtest+A2+Sprechen+Vorbereitung"
+      }
+    ]
+  },
+  {
+    "level": "B1",
+    "name": "SDS-Prüfung (Schweizerischer Digitaler Sprachtest) — Niveau B1",
+    "sections": [
+      {
+        "skill": "Lesen (adaptiv am Tablet)",
+        "focus": "Zeitungsartikel, Informationsschreiben (Krankenkasse, Gemeinde, Arbeit), Zuordnungen & Lückentexte"
+      },
+      {
+        "skill": "Hören (adaptiv mit Kopfhörer)",
+        "focus": "Radioberichte, Interviews, Beratungsgespräche (z. B. RAV, Krankenkasse, Schule)"
+      },
+      {
+        "skill": "Schreiben (am Tablet)",
+        "focus": "Formelle E-Mail (Reklamation, Bewerbung, Anfrage) oder begründete Stellungnahme zu Alltagsthemen"
+      },
+      {
+        "skill": "Sprechen (1:1 Interview)",
+        "focus": "Block 1–3: Ablauf beschreiben, Geschichte erzählen, Erfahrungen schildern, eigene Meinung begründen"
+      }
+    ],
+    "note": "B1-Nachweis häufig benötigt für Einbürgerung / Niederlassungsbewilligung C in der Schweiz.",
+    "videos": [
+      {
+        "label": "SDS / fide B1 Mündlich & Schriftlich Tipps",
+        "url": "https://www.youtube.com/results?search_query=SDS+Deutschtest+B1+Vorbereitung"
+      }
+    ]
+  },
+  {
+    "level": "B2",
+    "name": "SDS-Prüfung (Schweizerischer Digitaler Sprachtest) — Niveau B2",
+    "sections": [
+      {
+        "skill": "Lesen (adaptiv am Tablet)",
+        "focus": "Komplexe Sachtexte, Kommentare, Verträge/Reglemente, präzises Detail- und Schlussfolgerungsverständnis"
+      },
+      {
+        "skill": "Hören (adaptiv mit Kopfhörer)",
+        "focus": "Diskussionen, Fachinterviews, längere Radiobeiträge mit unterschiedlichen Standpunkten"
+      },
+      {
+        "skill": "Schreiben (am Tablet)",
+        "focus": "Strukturierte formelle E-Mail / Beschwerde / Argumentation mit differenzierten Konnektoren"
+      },
+      {
+        "skill": "Sprechen (1:1 Interview)",
+        "focus": "Block 1–4: Detaillierte Berichte, Hypothesen formulieren (Konjunktiv II), abstrakte Themen diskutieren"
+      }
+    ],
+    "note": "Wer auf B2-Niveau sicher antwortet, erhält das SDS-Zertifikat mit Niveau B2 (höchste Stufe des SDS).",
+    "videos": [
+      {
+        "label": "SDS / B2 Deutschprüfung Vorbereitung",
+        "url": "https://www.youtube.com/results?search_query=SDS+Deutschtest+B2+Sprechen+Lesen"
+      }
+    ]
   }
 ]

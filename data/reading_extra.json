@@ -1151,5 +1151,204 @@
         "answer": 2
       }
     ]
+  },
+  {
+    "id": "r-a1-sds1",
+    "level": "A1",
+    "title": "Öffnungszeiten der Post",
+    "text": "Die Poststelle im Zentrum ist von Montag bis Freitag von 8:00 bis 12:00 Uhr und von 14:00 bis 18:00 Uhr geöffnet. Am Samstag schließt sie schon um 11:30 Uhr. Pakete kann man auch am Automat abholen.",
+    "questions": [
+      {
+        "q": "Wann schließt die Post am Samstag?",
+        "options": [
+          "Um 11:30 Uhr",
+          "Um 12:00 Uhr",
+          "Um 18:00 Uhr"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "Wo kann man Pakete noch abholen?",
+        "options": [
+          "Im Supermarkt",
+          "Am Automat",
+          "Bei der Bank"
+        ],
+        "answer": 1
+      }
+    ]
+  },
+  {
+    "id": "r-a1-sds2",
+    "level": "A1",
+    "title": "Arzttermin per SMS",
+    "text": "Guten Tag Frau Demir, Ihr Termin bei Dr. Huber ist am Dienstag, 12. Mai, um 10:15 Uhr. Bitte bringen Sie Ihre Krankenkassenkarte mit. Wenn Sie nicht kommen können, rufen Sie bitte 24 Stunden vorher an.",
+    "questions": [
+      {
+        "q": "Wann ist der Arzttermin?",
+        "options": [
+          "Am Montag",
+          "Am Dienstag um 10:15 Uhr",
+          "Am Mittwoch"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Was soll Frau Demir mitbringen?",
+        "options": [
+          "Ihren Pass",
+          "Ihre Krankenkassenkarte",
+          "Ein Foto"
+        ],
+        "answer": 1
+      }
+    ]
+  },
+  {
+    "id": "r-a2-sds1",
+    "level": "A2",
+    "title": "Abfallkalender der Gemeinde",
+    "text": "Ab Januar wird der Hausmüll jeden Dienstag ab 7:00 Uhr abgeholt. Bitte stellen Sie nur offizielle, zugebundene Gebührensäcke an die Straße. Papier und Karton werden jeden ersten Donnerstag im Monat gesammelt.",
+    "questions": [
+      {
+        "q": "Wann muss der Hausmüll draußen stehen?",
+        "options": [
+          "Jeden Dienstag vor 7:00 Uhr",
+          "Jeden Donnerstag",
+          "Einmal im Monat"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "Wie oft wird Papier gesammelt?",
+        "options": [
+          "Jede Woche",
+          "Jeden ersten Donnerstag im Monat",
+          "Nie"
+        ],
+        "answer": 1
+      }
+    ]
+  },
+  {
+    "id": "r-a2-sds2",
+    "level": "A2",
+    "title": "Einladung zum Elternabend",
+    "text": "Liebe Eltern, am Mittwoch, 18. November, findet um 19:30 Uhr im Schulhaus West der Elternabend der 4. Klasse statt. Wir sprechen über das Klassenlager im Frühling und die neuen Lernziele. Bitte geben Sie Ihrem Kind den ausgefüllten Abschnitt bis Freitag zurück.",
+    "questions": [
+      {
+        "q": "Worüber wird am Elternabend gesprochen?",
+        "options": [
+          "Über das Klassenlager und Lernziele",
+          "Über Ferienflüge",
+          "Über neue Gebäude"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "Bis wann soll der Abschnitt zurückgegeben werden?",
+        "options": [
+          "Bis Mittwoch",
+          "Bis Freitag",
+          "Nächsten Monat"
+        ],
+        "answer": 1
+      }
+    ]
+  },
+  {
+    "id": "r-b1-sds1",
+    "level": "B1",
+    "title": "Probezeit im Arbeitsvertrag",
+    "text": "In den ersten drei Monaten gilt im neuen Arbeitsverhältnis meist eine Probezeit. Während dieser Zeit können sowohl der Arbeitgeber als auch die Arbeitnehmerin den Vertrag mit einer Frist von sieben Tagen kündigen. Danach verlängert sich die Kündigungsfrist je nach Dienstjahren auf ein bis drei Monate.",
+    "questions": [
+      {
+        "q": "Wie lange dauert die Probezeit meist?",
+        "options": [
+          "Einen Monat",
+          "Drei Monate",
+          "Ein Jahr"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Wie lang ist die Kündigungsfrist in der Probezeit?",
+        "options": [
+          "Sieben Tage",
+          "Einen Monat",
+          "Drei Monate"
+        ],
+        "answer": 0
+      }
+    ]
+  },
+  {
+    "id": "r-b1-sds2",
+    "level": "B1",
+    "title": "Freiwilligenarbeit im Quartier",
+    "text": "Der Quartiertreff sucht Freiwillige für das Sprachcafé am Donnerstagabend. Ziel ist es, Neuzugezogenen beim Deutschsprechen im Alltag zu helfen. Vorkenntnisse als Lehrperson sind nicht nötig – wichtig sind Geduld, Offenheit und Freude am Gespräch bei Kaffee und Kuchen.",
+    "questions": [
+      {
+        "q": "Wann findet das Sprachcafé statt?",
+        "options": [
+          "Am Montagmorgen",
+          "Am Donnerstagabend",
+          "Am Sonntag"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Welche Voraussetzung wird NICHT verlangt?",
+        "options": [
+          "Geduld",
+          "Offenheit",
+          "Ausbildung als Lehrperson"
+        ],
+        "answer": 2
+      }
+    ]
+  },
+  {
+    "id": "r-b2-sds1",
+    "level": "B2",
+    "title": "Vereinbarkeit von Beruf und Familie",
+    "text": "Obwohl viele Unternehmen heute Teilzeitarbeit anbieten, arbeiten Führungskräfte nach wie vor überwiegend Vollzeit. Studien belegen jedoch, dass Jobsharing – also die Aufteilung einer Leitungsposition auf zwei Personen – nicht nur die Motivation steigert, sondern auch zu ausgewogeneren Entscheidungen führt, weil zwei Perspektiven einfließen.",
+    "questions": [
+      {
+        "q": "Was bedeutet Jobsharing laut Text?",
+        "options": [
+          "Jeder arbeitet unbezahlte Überstunden.",
+          "Zwei Personen teilen sich eine Leitungsposition.",
+          "Man wechselt jedes Jahr die Firma."
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Welchen Vorteil nennt der Text für Jobsharing?",
+        "options": [
+          "Geringere Löhne",
+          "Höhere Motivation und ausgewogenere Entscheidungen",
+          "Weniger Urlaub"
+        ],
+        "answer": 1
+      }
+    ]
+  },
+  {
+    "id": "r-b2-sds2",
+    "level": "B2",
+    "title": "Chancen der Mehrsprachigkeit",
+    "text": "Kinder, die zweisprachig aufwachsen, verfügen langfristig oft über eine höhere kognitive Flexibilität. Entscheidend für den Schulerfolg ist laut Sprachwissenschaftlerinnen jedoch, dass sowohl die Erstsprache in der Familie gepflegt als auch die Schulsprache frühzeitig und gezielt gefördert wird.",
+    "questions": [
+      {
+        "q": "Was fördert den Schulerfolg zweisprachiger Kinder laut Text?",
+        "options": [
+          "Nur die Schulsprache sprechen",
+          "Erstsprache pflegen und Schulsprache gezielt fördern",
+          "Auf eine Sprache verzichten"
+        ],
+        "answer": 1
+      }
+    ]
   }
 ]

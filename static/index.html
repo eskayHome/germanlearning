@@ -82,8 +82,9 @@ body.is-mobile select.btn { flex:0 1 auto; }
   <button data-s="writing">✍️ Writing</button>
   <button data-s="speaking">🗣️ Speaking</button>
   <button data-s="grammar">📐 Grammar</button>
-  <button data-s="exams">🎓 Goethe / telc</button>
+  <button data-s="exams">🎓 Goethe / telc / SDS</button>
   <button data-s="mock_exams">📝 Mock Exams</button>
+  <button data-s="study_plan">📅 30-Day Plan</button>
 </nav>
 <main id="app"><p>Loading…</p></main>
 
@@ -148,7 +149,7 @@ async function render() {
     if (!state.level) return await renderHome(app);
     if (!state.section) return await renderOverview(app);
     app.innerHTML = "<p>Loading…</p>";
-    const fn = { cards, reading, listening, writing, speaking, grammar, exams, mock_exams }[state.section];
+    const fn = { cards, reading, listening, writing, speaking, grammar, exams, mock_exams, study_plan }[state.section];
     await fn(app);
   } catch (err) {
     app.innerHTML = `<div class="panel"><p class="bad">Could not load this section (${esc(err.message || err)}).</p><button class="btn" id="retry-btn">Retry</button></div>`;
@@ -561,6 +562,102 @@ async function mock_exams(app) {
     };
   };
   draw();
+}
+
+/* ---------- 30-Day Exam Study Plan (Goethe / telc / SDS) ---------- */
+function study_plan(app) {
+  const lvl = state.level;
+  const key = `german_plan_${lvl}`;
+  let done = {};
+  try { done = JSON.parse(localStorage.getItem(key) || "{}"); } catch {}
+
+  const weeks = [
+    {
+      title: "Week 1 (Days 1–7): Core Grammar & Vocabulary",
+      days: [
+        [1, "20 Memory Cards + Grammar Topics 1–4", "cards"],
+        [2, "20 Memory Cards + Grammar Topics 5–8", "grammar"],
+        [3, "20 Memory Cards + Grammar Topics 9–12", "grammar"],
+        [4, "20 Memory Cards + Grammar Topics 13–16", "grammar"],
+        [5, "20 Memory Cards + Grammar Topics 17–20", "grammar"],
+        [6, "20 Memory Cards + Grammar Topics 21–25", "grammar"],
+        [7, "Week 1 Review: Remaining Grammar + 20 Cards", "grammar"]
+      ]
+    },
+    {
+      title: "Week 2 (Days 8–14): Reading & Listening Speed",
+      days: [
+        [8, "2 Reading Texts + 2 Listening Audios (normal & slow)", "reading"],
+        [9, "2 Reading Texts + 2 Listening Audios", "listening"],
+        [10, "2 Reading Texts + 2 Listening Audios", "reading"],
+        [11, "2 Reading Texts + 2 Listening Audios", "listening"],
+        [12, "2 Reading Texts + 2 Listening Audios", "reading"],
+        [13, "2 Reading Texts + 2 Listening Audios", "listening"],
+        [14, "Week 2 Review: Vocab Flashcards + Missed Questions", "cards"]
+      ]
+    },
+    {
+      title: "Week 3 (Days 15–21): Writing, Speaking & SDS/fide Everyday",
+      days: [
+        [15, "2 Writing Prompts (check keywords + model) + 2 Speaking", "writing"],
+        [16, "2 Writing Prompts + 2 Speaking Prompts (record/compare)", "speaking"],
+        [17, "2 Writing Prompts + 2 Speaking Prompts", "writing"],
+        [18, "2 Writing Prompts + 2 Speaking Prompts", "speaking"],
+        [19, "2 SDS/fide Reading + 2 SDS Listening", "reading"],
+        [20, "2 Writing Prompts + 2 Speaking Prompts", "speaking"],
+        [21, "Review Exam Formats: Goethe, telc & SDS-Prüfung", "exams"]
+      ]
+    },
+    {
+      title: "Week 4 (Days 22–30): Full Mock Exams & Final Polish",
+      days: [
+        [22, "Mock Exam 1 (Goethe style) — Lesen & Hören", "mock_exams"],
+        [23, "Mock Exam 1 — Schreiben & Sprechen + Review", "mock_exams"],
+        [24, "Mock Exam 2 (telc style) — Full Timed Run", "mock_exams"],
+        [25, "Grammar Weak-Spot Drill + 30 Memory Cards", "grammar"],
+        [26, "Mock Exam 3 — Full Timed Run", "mock_exams"],
+        [27, "Listening & Speaking Intensive Drill", "listening"],
+        [28, "Mock Exam 4 (SDS-Prüfung Adaptive Schweiz) — Full Run", "mock_exams"],
+        [29, "Final Writing & Speaking Model Answer Review", "writing"],
+        [30, "Light Revision: 20 Vocab Cards & Exam Checklist ✔", "exams"]
+      ]
+    }
+  ];
+
+  const totalDays = 30;
+  const doneCount = Object.values(done).filter(Boolean).length;
+  app.innerHTML = `
+    <div class="panel">
+      <h2>📅 30-Day ${esc(lvl)} Exam Roadmap (Goethe · telc · SDS)</h2>
+      <p class="small">Follow 1 step per day (~45–60 min/day) to cover every grammar rule, reading/listening paper, writing/speaking prompt, and all 4 mock exams in one month.</p>
+      <p><b>Progress:</b> ${doneCount} / ${totalDays} days completed (${Math.round(doneCount / totalDays * 100)}%)</p>
+    </div>
+    ${weeks.map(w => `
+      <div class="panel">
+        <h3>${esc(w.title)}</h3>
+        ${w.days.map(([day, task, target]) => `
+          <div class="row" style="align-items:center;justify-content:space-between;padding:6px 0;border-bottom:1px solid var(--border);">
+            <label style="display:flex;align-items:center;gap:8px;cursor:pointer;">
+              <input type="checkbox" data-day="${day}" ${done[day] ? "checked" : ""}>
+              <span><b>Day ${day}:</b> ${esc(task)}</span>
+            </label>
+            <button class="btn alt" style="padding:4px 10px;font-size:13px;" data-jump="${target}">Open →</button>
+          </div>
+        `).join("")}
+      </div>
+    `).join("")}
+  `;
+
+  app.querySelectorAll("input[data-day]").forEach(cb => {
+    cb.onchange = () => {
+      done[cb.dataset.day] = cb.checked;
+      try { localStorage.setItem(key, JSON.stringify(done)); } catch {}
+      study_plan(app);
+    };
+  });
+  app.querySelectorAll("button[data-jump]").forEach(b => {
+    b.onclick = () => { state.section = b.dataset.jump; setActive(); render(); };
+  });
 }
 
 /* ---------- Level selection (home) and level overview ---------- */

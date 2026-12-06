@@ -1430,5 +1430,313 @@
         "model_answer": "Dafür spricht, dass junge Menschen auf dem Land mobiler sind. Dem würde ich jedoch entgegenhalten, dass fehlende Fahrpraxis das Unfallrisiko erhöht. Daher halte ich begleitetes Fahren ab 17 für den besseren Kompromiss."
       }
     ]
+  },
+  {
+    "id": "mock-a1-sds",
+    "level": "A1",
+    "title": "SDS-Prüfung (Schweiz) — Modelltest A1 (fide-Alltag)",
+    "duration": "Adaptiv (~45 min Übung)",
+    "lesen": [
+      {
+        "title": "Teil 1: Aushang bei der Gemeinde",
+        "text": "Einwohnerkontrolle Gemeinde Thalwil: Öffnungszeiten Montag bis Freitag 8:00 bis 11:30 Uhr. Am Donnerstag auch nachmittags von 14:00 bis 18:00 Uhr geöffnet. Für die Anmeldung bringen Sie bitte Ihren Pass und den Mietvertrag mit.",
+        "questions": [
+          {
+            "q": "Wann ist das Büro auch am Nachmittag offen?",
+            "options": [
+              "Am Montag",
+              "Am Donnerstag",
+              "Am Freitag"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "Was muss man zur Anmeldung mitbringen?",
+            "options": [
+              "Nur ein Foto",
+              "Pass und Mietvertrag",
+              "Den Führerschein"
+            ],
+            "answer": 1
+          }
+        ]
+      }
+    ],
+    "hoeren": [
+      {
+        "title": "Durchsage am Bahnhof Zürich HB",
+        "transcript": "Achtung auf Gleis sieben: Die S-Bahn S12 nach Winterthur fährt heute um 15 Uhr 08 ab. Bitte beachten Sie: Der vordere Teil des Zuges hält heute nicht in Stettbach.",
+        "questions": [
+          {
+            "q": "Wohin fährt die S12?",
+            "options": [
+              "Nach Bern",
+              "Nach Winterthur",
+              "Nach Basel"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "Auf welchem Gleis fährt der Zug?",
+            "options": [
+              "Gleis 7",
+              "Gleis 12",
+              "Gleis 15"
+            ],
+            "answer": 0
+          }
+        ]
+      }
+    ],
+    "schreiben": {
+      "id": "mock-a1-sds-w",
+      "formal": true,
+      "min_words": 20,
+      "prompt": "Sie brauchen einen Termin beim Zahnarzt. Schreiben Sie eine kurze Nachricht an die Praxis: Sagen Sie, dass Sie Zahnschmerzen haben, und fragen Sie nach einem Termin morgen.",
+      "must_include": [
+        "Termin",
+        "morgen",
+        "Zahnschmerzen"
+      ],
+      "model_answer": "Guten Tag, ich habe starke Zahnschmerzen. Kann ich bitte morgen einen Termin bekommen? Vielen Dank! Freundliche Grüße, Marco"
+    },
+    "sprechen": [
+      {
+        "prompt": "SDS Block 1 (Sich vorstellen): Erzählen Sie über sich (Name, Herkunft, Wohnort in der Schweiz, Arbeit/Familie).",
+        "tip": "Einfache, klare Sätze im Präsens.",
+        "model_answer": "Guten Tag, ich heiße Priya, komme aus Indien und wohne seit einem Jahr in Basel. Ich bin verheiratet und arbeite im Büro."
+      }
+    ]
+  },
+  {
+    "id": "mock-a2-sds",
+    "level": "A2",
+    "title": "SDS-Prüfung (Schweiz) — Modelltest A2 (Wohnen & Schule)",
+    "duration": "Adaptiv (~60 min Übung)",
+    "lesen": [
+      {
+        "title": "E-Mail vom Hauswart",
+        "text": "Liebe Hausbewohnerinnen und Hausbewohner, am kommenden Mittwoch wird von 9:00 bis 12:00 Uhr das Wasser wegen einer Reparatur abgestellt. Bitte füllen Sie vorher genügend Wasser ab. Bei Notfällen erreichen Sie mich unter 079 555 12 34. Freundliche Grüße, Herr Keller (Hauswart)",
+        "questions": [
+          {
+            "q": "Warum gibt es am Mittwoch kein Wasser?",
+            "options": [
+              "Wegen einer Reinigung",
+              "Wegen einer Reparatur",
+              "Wegen eines Umzugs"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "Wie lange ist das Wasser abgestellt?",
+            "options": [
+              "Von 9 bis 12 Uhr",
+              "Den ganzen Tag",
+              "Nur am Abend"
+            ],
+            "answer": 0
+          }
+        ]
+      }
+    ],
+    "hoeren": [
+      {
+        "title": "Telefonat mit der Kita",
+        "transcript": "Guten Tag, hier ist Frau Meier von der Kita Sonnenblume. Ihr Sohn Leo hat heute leichten Husten, aber kein Fieber. Können Sie ihn heute bitte etwas früher, so gegen 16 Uhr, abholen? Danke!",
+        "questions": [
+          {
+            "q": "Was hat Leo heute?",
+            "options": [
+              "Hohes Fieber",
+              "Leichten Husten, kein Fieber",
+              "Bauchschmerzen"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "Wann sollen die Eltern ihn abholen?",
+            "options": [
+              "Sofort",
+              "Gegen 16 Uhr",
+              "Um 18 Uhr"
+            ],
+            "answer": 1
+          }
+        ]
+      }
+    ],
+    "schreiben": {
+      "id": "mock-a2-sds-w",
+      "formal": true,
+      "min_words": 40,
+      "prompt": "Ihr Kind ist krank und kann heute nicht in die Schule kommen. Schreiben Sie eine E-Mail an die Klassenlehrerin: Entschuldigen Sie Ihr Kind, nennen Sie den Grund und sagen Sie, wann es wahrscheinlich wieder kommt.",
+      "must_include": [
+        "Sehr geehrte",
+        "krank",
+        "Schule"
+      ],
+      "model_answer": "Sehr geehrte Frau Schmid, leider ist mein Sohn heute krank und hat Fieber. Deshalb kann er heute nicht in die Schule kommen. Ich hoffe, dass er am Donnerstag wieder gesund ist. Vielen Dank für Ihr Verständnis. Mit freundlichen Grüßen, Elena Rossi"
+    },
+    "sprechen": [
+      {
+        "prompt": "SDS Block 1 & 2: Beschreiben Sie Ihren letzten Umzug oder Ihre aktuelle Wohnung (Zimmer, Lage, Nachbarschaft).",
+        "tip": "Verwende Adjektive und Perfekt für Vergangenes.",
+        "model_answer": "Ich wohne in einer hellen Dreizimmerwohnung in der Nähe vom Bahnhof. Letztes Jahr sind wir umgezogen, weil die alte Wohnung zu klein war."
+      }
+    ]
+  },
+  {
+    "id": "mock-b1-sds",
+    "level": "B1",
+    "title": "SDS-Prüfung (Schweiz) — Modelltest B1 (Arbeit & Gesundheit)",
+    "duration": "Adaptiv (~75 min Übung)",
+    "lesen": [
+      {
+        "title": "Merkblatt der Krankenkasse",
+        "text": "In der Schweiz ist die Grundversicherung für alle Einwohnerinnen und Einwohner obligatorisch. Sie können jedes Jahr bis zum 30. November Ihre Krankenkasse wechseln, sofern alle offenen Rechnungen bezahlt sind. Wer eine höhere Franchise wählt, bezahlt monatlich tiefere Prämien, trägt im Krankheitsfall aber höhere Kosten selbst.",
+        "questions": [
+          {
+            "q": "Bis wann muss man die Krankenkasse spätestens kündigen/wechseln?",
+            "options": [
+              "Bis 30. November",
+              "Bis 31. Dezember",
+              "Jeden Monat"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "Was passiert bei einer höheren Franchise?",
+            "options": [
+              "Die monatliche Prämie ist höher.",
+              "Die monatliche Prämie ist tiefer, aber man zahlt im Krankheitsfall mehr selbst.",
+              "Man hat keine Grundversicherung mehr."
+            ],
+            "answer": 1
+          }
+        ]
+      }
+    ],
+    "hoeren": [
+      {
+        "title": "Beratungsgespräch im Berufsinformationszentrum (BIZ)",
+        "transcript": "Wenn Sie Ihren ausländischen Berufsabschluss in der Schweiz anerkennen lassen möchten, sollten Sie zuerst alle Diplome und Arbeitszeugnisse übersetzen lassen. Danach reichen Sie das Dossier beim Staatssekretariat für Bildung ein. Die Prüfung dauert meist zwei bis drei Monate.",
+        "questions": [
+          {
+            "q": "Was muss man vor dem Einreichen tun?",
+            "options": [
+              "Eine neue Lehre beginnen",
+              "Diplome und Zeugnisse übersetzen lassen",
+              "Sofort eine Prüfung schreiben"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "Wie lange dauert die Prüfung meist?",
+            "options": [
+              "Eine Woche",
+              "Zwei bis drei Monate",
+              "Zwei Jahre"
+            ],
+            "answer": 1
+          }
+        ]
+      }
+    ],
+    "schreiben": {
+      "id": "mock-b1-sds-w",
+      "formal": true,
+      "min_words": 85,
+      "prompt": "Sie haben in Ihrer neuen Stelle Probleme mit den Arbeitszeiten, weil Sie Ihr Kind abholen müssen. Schreiben Sie eine höfliche E-Mail an Ihren Vorgesetzten: Erklären Sie die Situation und schlagen Sie eine Lösung vor.",
+      "must_include": [
+        "Sehr geehrte",
+        "Arbeitszeiten",
+        "Vorschlag"
+      ],
+      "model_answer": "Sehr geehrter Herr Frei, ich arbeite sehr gerne in Ihrem Team. Leider habe ich aktuell Schwierigkeiten mit den Arbeitszeiten am Dienstag und Donnerstag, da die Kita bereits um 17:30 Uhr schließt und ich mein Kind abholen muss. Mein Vorschlag wäre, an diesen beiden Tagen bereits um 7:30 Uhr zu beginnen und die restliche Zeit am Freitag nachzuholen. Wäre diese Lösung für Sie denkbar? Vielen Dank für Ihre Unterstützung. Mit freundlichen Grüßen, Tariq Mansoor"
+    },
+    "sprechen": [
+      {
+        "prompt": "SDS Block 1–3: Beschreiben Sie einen typischen Ablauf bei Ihnen zu Hause (z. B. Mülltrennung/Recycling in der Schweiz) und erklären Sie, warum das wichtig ist.",
+        "tip": "Nutze Schrittwörter: zuerst, danach, anschließend, außerdem + Nebensätze mit 'weil/damit'.",
+        "model_answer": "Bei uns trennen wir den Müll genau: Zuerst sammeln wir Glas, Papier und PET getrennt. Danach bringen wir alles zur Sammelstelle. Das ist wichtig, damit Rohstoffe wiederverwertet werden können."
+      }
+    ]
+  },
+  {
+    "id": "mock-b2-sds",
+    "level": "B2",
+    "title": "SDS-Prüfung (Schweiz) — Modelltest B2 (Gesellschaft & Hypothesen)",
+    "duration": "Adaptiv (~90 min Übung)",
+    "lesen": [
+      {
+        "title": "Artikel: Fachkräftemangel und Weiterbildung",
+        "text": "Viele Schweizer Betriebe klagen über einen zunehmenden Mangel an qualifizierten Fachkräften, insbesondere im Gesundheitswesen und in der IT-Branche. Expertinnen betonen, dass kurzfristige Rekrutierung im Ausland allein nicht ausreicht. Langfristig müssten Unternehmen stärker in interne Weiterbildungen, flexiblere Arbeitsmodelle für Eltern sowie in die Umschulung von Quereinsteigerinnen investieren.",
+        "questions": [
+          {
+            "q": "Welche Branchen werden im Text besonders genannt?",
+            "options": [
+              "Landwirtschaft und Tourismus",
+              "Gesundheitswesen und IT-Branche",
+              "Banken und Handel"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "Was reicht laut Expertinnen langfristig nicht aus?",
+            "options": [
+              "Interne Weiterbildung",
+              "Flexible Arbeitsmodelle",
+              "Kurzfristige Rekrutierung im Ausland allein"
+            ],
+            "answer": 2
+          }
+        ]
+      }
+    ],
+    "hoeren": [
+      {
+        "title": "Radiodebatte: Gratis-ÖV in Städten",
+        "transcript": "Befürworter eines kostenlosen öffentlichen Verkehrs argumentieren, dass deutlich mehr Pendler vom Auto auf Bus und Tram umsteigen würden, was Lärm und Emissionen senkt. Kritiker entgegnen jedoch, dass nicht der Ticketpreis, sondern Taktfrequenz und Pünktlichkeit ausschlaggebend seien – zudem müssten die hohen Kosten über Steuern gedeckt werden.",
+        "questions": [
+          {
+            "q": "Was ist laut Kritikern wichtiger als der Ticketpreis?",
+            "options": [
+              "Kostenloses WLAN",
+              "Taktfrequenz und Pünktlichkeit",
+              "Größere Parkplätze"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "Wie müssten die Kosten laut Kritikern finanziert werden?",
+            "options": [
+              "Über Steuern",
+              "Durch Werbung",
+              "Durch Spenden"
+            ],
+            "answer": 0
+          }
+        ]
+      }
+    ],
+    "schreiben": {
+      "id": "mock-b2-sds-w",
+      "formal": true,
+      "min_words": 140,
+      "prompt": "Schreiben Sie eine formelle Beschwerde/Stellungnahme an die Gemeindeverwaltung: In Ihrer Straße wird nachts oft zu schnell gefahren. Beschreiben Sie die Gefahr für Schulkinder, schlagen Sie konkrete Maßnahmen vor (z. B. Tempo 30) und bitten Sie um Rückmeldung.",
+      "must_include": [
+        "Sehr geehrte",
+        "Geschwindigkeit",
+        "Maßnahmen"
+      ],
+      "model_answer": "Sehr geehrte Damen und Herren, als Anwohnerin der Bahnhofstraße möchte ich auf ein zunehmendes Sicherheitsproblem aufmerksam machen. Seit einigen Monaten wird in unserer Straße, insbesondere abends und morgens vor Schulbeginn, die zulässige Geschwindigkeit deutlich überschritten. Da viele Kinder diesen Weg täglich zu Fuß zur Primarschule nutzen, entsteht dadurch eine erhebliche Unfallgefahr. Ich schlage daher vor, konkrete Maßnahmen zu prüfen, etwa die Einführung einer Tempo-30-Zone oder das Aufstellen einer Geschwindigkeitsanzeige. Über eine kurze Rückmeldung, welche Schritte die Gemeinde plant, wäre ich Ihnen sehr dankbar. Mit freundlichen Grüßen, Laura Senn"
+    },
+    "sprechen": [
+      {
+        "prompt": "SDS Block 4 (Hypothese & Meinung): 'Was würde sich in Ihrem Alltag ändern, wenn es ab morgen kein Internet mehr gäbe?' Diskutieren Sie Chancen und Probleme.",
+        "tip": "Verwende Konjunktiv II (würde, hätte, wäre, könnte) und strukturierte Argumente.",
+        "model_answer": "Wenn es kein Internet mehr gäbe, müsste ich zunächst meinen gesamten Arbeitsalltag neu organisieren, da E-Mails und Videokonferenzen wegfallen würden. Andererseits hätten die Menschen wieder mehr persönliche Gespräche und würden weniger Zeit vor Bildschirmen verbringen."
+      }
+    ]
   }
 ]

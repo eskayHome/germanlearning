@@ -1090,5 +1090,168 @@
         "answer": 0
       }
     ]
+  },
+  {
+    "id": "l-a1-sds1",
+    "level": "A1",
+    "title": "Am Fahrkartenschalter",
+    "transcript": "Guten Tag, ich möchte eine Fahrkarte nach Luzern, einfach bitte. – Mit Halbtax kostet das zwölf Franken fünfzig. Der Zug fährt um 13 Uhr 04 auf Gleis drei. – Danke schön!",
+    "questions": [
+      {
+        "q": "Wie viel kostet die Fahrkarte mit Halbtax?",
+        "options": [
+          "12.50 Franken",
+          "13.04 Franken",
+          "25 Franken"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "Auf welchem Gleis fährt der Zug?",
+        "options": [
+          "Gleis 1",
+          "Gleis 3",
+          "Gleis 4"
+        ],
+        "answer": 1
+      }
+    ]
+  },
+  {
+    "id": "l-a1-sds2",
+    "level": "A1",
+    "title": "Einladung zum Kaffee",
+    "transcript": "Hallo Sara, hast du am Freitag nach der Arbeit Zeit? Wir können um 17 Uhr 30 zusammen einen Kaffee trinken. – Gerne, aber ich arbeite bis 18 Uhr. Treffen wir uns um 18 Uhr 15!",
+    "questions": [
+      {
+        "q": "Wann treffen sie sich am Freitag?",
+        "options": [
+          "Um 17:30 Uhr",
+          "Um 18:00 Uhr",
+          "Um 18:15 Uhr"
+        ],
+        "answer": 2
+      }
+    ]
+  },
+  {
+    "id": "l-a2-sds1",
+    "level": "A2",
+    "title": "Handwerker kündigt Besuch an",
+    "transcript": "Guten Tag Frau Weber, hier ist Elektro Müller. Wir müssen nächste Woche die Steckdose in Ihrer Küche reparieren. Passt es Ihnen am Dienstagvormittag zwischen 8 und 10 Uhr? Bitte rufen Sie uns heute noch kurz zurück.",
+    "questions": [
+      {
+        "q": "Was muss repariert werden?",
+        "options": [
+          "Die Heizung",
+          "Die Steckdose in der Küche",
+          "Das Fenster"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Wann möchte der Handwerker kommen?",
+        "options": [
+          "Dienstagvormittag zwischen 8 und 10 Uhr",
+          "Montagnachmittag",
+          "Am Wochenende"
+        ],
+        "answer": 0
+      }
+    ]
+  },
+  {
+    "id": "l-a2-sds2",
+    "level": "A2",
+    "title": "Sportkurs in der Gemeinde",
+    "transcript": "Liebe Einwohnerinnen, ab nächstem Montag startet unser neuer Rückengymnastik-Kurs in der Turnhalle. Er findet immer montags um 19 Uhr statt. Bitte bringen Sie bequeme Kleidung, Hallenschuhe und ein großes Handtuch mit.",
+    "questions": [
+      {
+        "q": "Wann findet der Kurs statt?",
+        "options": [
+          "Jeden Montag um 19 Uhr",
+          "Jeden Dienstag",
+          "Nur am Samstag"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "Was soll man mitbringen?",
+        "options": [
+          "Einen Helm",
+          "Bequeme Kleidung, Hallenschuhe und ein Handtuch",
+          "Nichts"
+        ],
+        "answer": 1
+      }
+    ]
+  },
+  {
+    "id": "l-b1-sds1",
+    "level": "B1",
+    "title": "Information zum Mietvertrag",
+    "transcript": "Bevor Sie den Mietvertrag unterschreiben, sollten Sie das Wohnungsübergabe-Protokoll sorgfältig prüfen. Alle bereits vorhandenen Schäden, etwa Kratzer am Parkett, müssen genau notiert werden, damit Sie beim späteren Auszug nicht dafür bezahlen müssen.",
+    "questions": [
+      {
+        "q": "Warum sollte man bestehende Schäden im Protokoll notieren?",
+        "options": [
+          "Damit man weniger Miete zahlt",
+          "Damit man beim Auszug nicht dafür bezahlen muss",
+          "Damit der Hauswart putzt"
+        ],
+        "answer": 1
+      }
+    ]
+  },
+  {
+    "id": "l-b1-sds2",
+    "level": "B1",
+    "title": "Telefonat mit dem RAV / Jobcenter",
+    "transcript": "Guten Tag Herr Kaya, hier ist Ihre Personalberaterin. Für unser Gespräch am kommenden Donnerstag bringen Sie bitte Ihren aktuellen Lebenslauf und eine Liste Ihrer bisherigen Bewerbungen mit. Wir besprechen dann auch einen möglichen Weiterbildungskurs.",
+    "questions": [
+      {
+        "q": "Was soll Herr Kaya am Donnerstag mitbringen?",
+        "options": [
+          "Sein Diplom und ein Foto",
+          "Lebenslauf und Bewerbungsliste",
+          "Einen Arbeitsvertrag"
+        ],
+        "answer": 1
+      }
+    ]
+  },
+  {
+    "id": "l-b2-sds1",
+    "level": "B2",
+    "title": "Interview über Homeoffice-Regeln",
+    "transcript": "In der Schweiz gilt beim Homeoffice grundsätzlich dasselbe Arbeitsrecht wie im Büro. Arbeitgeber müssen beispielsweise sicherstellen, dass auch zu Hause die gesetzlichen Ruhezeiten eingehalten werden und ein ergonomischer Arbeitsplatz vorhanden ist. Viele Firmen beteiligen sich deshalb finanziell an Bürostuhl oder Bildschirm.",
+    "questions": [
+      {
+        "q": "Was gilt beim Homeoffice in der Schweiz?",
+        "options": [
+          "Keine Ruhezeiten",
+          "Grundsätzlich dasselbe Arbeitsrecht wie im Büro",
+          "Man darf nachts arbeiten"
+        ],
+        "answer": 1
+      }
+    ]
+  },
+  {
+    "id": "l-b2-sds2",
+    "level": "B2",
+    "title": "Nachrichten: Energie sparen im Winter",
+    "transcript": "Um im Winter Heizkosten zu sparen, empfehlen Energieberater, die Raumtemperatur im Wohnbereich auf 20 Grad zu begrenzen und zweimal täglich kurz, aber kräftig stoßzulüften. Dauerhaft gekippte Fenster kühlen hingegen die Wände aus und verschwenden viel Energie.",
+    "questions": [
+      {
+        "q": "Was empfehlen Energieberater?",
+        "options": [
+          "Fenster dauerhaft kippen",
+          "Zweimal täglich kurz stoßlüften und 20 Grad einhalten",
+          "Auf 25 Grad heizen"
+        ],
+        "answer": 1
+      }
+    ]
   }
 ]
