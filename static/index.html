@@ -565,83 +565,155 @@ async function mock_exams(app) {
 }
 
 /* ---------- 30-Day Exam Study Plan (Goethe / telc / SDS) ---------- */
-function study_plan(app) {
+function sliceForDay(arr, slotIndex, totalSlots) {
+  if (!arr.length) return [];
+  const start = Math.floor(slotIndex * arr.length / totalSlots);
+  const end = Math.floor((slotIndex + 1) * arr.length / totalSlots);
+  return arr.slice(start, end);
+}
+
+async function study_plan(app) {
   const lvl = state.level;
   const key = `german_plan_${lvl}`;
   let done = {};
   try { done = JSON.parse(localStorage.getItem(key) || "{}"); } catch {}
 
-  const weeks = [
-    {
-      title: "Week 1 (Days 1–7): Core Grammar & Vocabulary",
-      days: [
-        [1, "20 Memory Cards + Grammar Topics 1–4", "cards"],
-        [2, "20 Memory Cards + Grammar Topics 5–8", "grammar"],
-        [3, "20 Memory Cards + Grammar Topics 9–12", "grammar"],
-        [4, "20 Memory Cards + Grammar Topics 13–16", "grammar"],
-        [5, "20 Memory Cards + Grammar Topics 17–20", "grammar"],
-        [6, "20 Memory Cards + Grammar Topics 21–25", "grammar"],
-        [7, "Week 1 Review: Remaining Grammar + 20 Cards", "grammar"]
-      ]
-    },
-    {
-      title: "Week 2 (Days 8–14): Reading & Listening Speed",
-      days: [
-        [8, "2 Reading Texts + 2 Listening Audios (normal & slow)", "reading"],
-        [9, "2 Reading Texts + 2 Listening Audios", "listening"],
-        [10, "2 Reading Texts + 2 Listening Audios", "reading"],
-        [11, "2 Reading Texts + 2 Listening Audios", "listening"],
-        [12, "2 Reading Texts + 2 Listening Audios", "reading"],
-        [13, "2 Reading Texts + 2 Listening Audios", "listening"],
-        [14, "Week 2 Review: Vocab Flashcards + Missed Questions", "cards"]
-      ]
-    },
-    {
-      title: "Week 3 (Days 15–21): Writing, Speaking & SDS/fide Everyday",
-      days: [
-        [15, "2 Writing Prompts (check keywords + model) + 2 Speaking", "writing"],
-        [16, "2 Writing Prompts + 2 Speaking Prompts (record/compare)", "speaking"],
-        [17, "2 Writing Prompts + 2 Speaking Prompts", "writing"],
-        [18, "2 Writing Prompts + 2 Speaking Prompts", "speaking"],
-        [19, "2 SDS/fide Reading + 2 SDS Listening", "reading"],
-        [20, "2 Writing Prompts + 2 Speaking Prompts", "speaking"],
-        [21, "Review Exam Formats: Goethe, telc & SDS-Prüfung", "exams"]
-      ]
-    },
-    {
-      title: "Week 4 (Days 22–30): Full Mock Exams & Final Polish",
-      days: [
-        [22, "Mock Exam 1 (Goethe style) — Lesen & Hören", "mock_exams"],
-        [23, "Mock Exam 1 — Schreiben & Sprechen + Review", "mock_exams"],
-        [24, "Mock Exam 2 (telc style) — Full Timed Run", "mock_exams"],
-        [25, "Grammar Weak-Spot Drill + 30 Memory Cards", "grammar"],
-        [26, "Mock Exam 3 — Full Timed Run", "mock_exams"],
-        [27, "Listening & Speaking Intensive Drill", "listening"],
-        [28, "Mock Exam 4 (SDS-Prüfung Adaptive Schweiz) — Full Run", "mock_exams"],
-        [29, "Final Writing & Speaking Model Answer Review", "writing"],
-        [30, "Light Revision: 20 Vocab Cards & Exam Checklist ✔", "exams"]
-      ]
-    }
-  ];
+  const [vAll, gAll, rAll, lAll, wAll, sAll, mAll, meRes] = await Promise.all([
+    data("vocab"), data("grammar"), data("reading"), data("listening"),
+    data("writing"), data("speaking"), data("mock_exams"),
+    fetch("/api/me").then(r => r.ok ? r.json() : { user: null }).catch(() => ({ user: null }))
+  ]);
 
-  const totalDays = 30;
-  const doneCount = Object.values(done).filter(Boolean).length;
+  const v = vAll.filter(x => x.level === lvl);
+  const g = gAll.filter(x => x.level === lvl);
+  const r = rAll.filter(x => x.level === lvl);
+  const l = lAll.filter(x => x.level === lvl);
+  const w = wAll.filter(x => x.level === lvl);
+  const s = sAll.filter(x => x.level === lvl);
+  const m = mAll.filter(x => x.level === lvl);
+
+  if (meRes && meRes.user && Array.isArray(meRes.user.done)) {
+    const prefix = `plan_${lvl}_d`;
+    meRes.user.done.forEach(id => {
+      if (id.startsWith(prefix)) done[id.slice(prefix.length)] = true;
+    });
+  }
+
+  const days = [];
+  // Week 1 (Days 1-7): Grammar + Vocab
+  for (let i = 0; i < 7; i++) {
+    const gs = sliceForDay(g, i, 7);
+    const vs = sliceForDay(v, i, 7);
+    const parts = [];
+    if (vs.length) parts.push(`🃏 ${vs.length} Vocab cards`);
+    if (gs.length) parts.push(`📐 Grammar: ${gs.map(x => x.title).join(", ")}`);
+    days.push({
+      day: i + 1, week: 1,
+      summary: parts.join(" · ") || "Vocab & Grammar review",
+      actions: [
+        ...(vs.length ? [["cards", `🃏 Vocab (${vs.length})`]] : []),
+        ...(gs.length ? [["grammar", `📐 Grammar (${gs.length})`]] : [])
+      ]
+    });
+  }
+  // Week 2 (Days 8-14): Reading + Listening
+  for (let i = 0; i < 7; i++) {
+    const rs = sliceForDay(r, i, 7);
+    const ls = sliceForDay(l, i, 7);
+    const parts = [];
+    if (rs.length) parts.push(`📖 Reading: ${rs.map(x => x.title).join(", ")}`);
+    if (ls.length) parts.push(`🎧 Listening: ${ls.map(x => x.title).join(", ")}`);
+    days.push({
+      day: i + 8, week: 2,
+      summary: parts.join(" · ") || "Reading & Listening review",
+      actions: [
+        ...(rs.length ? [["reading", `📖 Reading (${rs.length})`]] : []),
+        ...(ls.length ? [["listening", `🎧 Listening (${ls.length})`]] : [])
+      ]
+    });
+  }
+  // Week 3 (Days 15-21): Writing + Speaking + Exam Formats
+  for (let i = 0; i < 6; i++) {
+    const ws = sliceForDay(w, i, 6);
+    const ss = sliceForDay(s, i, 6);
+    const parts = [];
+    if (ws.length) parts.push(`✍️ Writing (${ws.length}): ${ws.map(x => x.prompt.slice(0, 42) + "…").join("; ")}`);
+    if (ss.length) parts.push(`🗣️ Speaking (${ss.length}): ${ss.map(x => x.prompt.slice(0, 42) + "…").join("; ")}`);
+    days.push({
+      day: i + 15, week: 3,
+      summary: parts.join(" · ") || "Writing & Speaking practice",
+      actions: [
+        ...(ws.length ? [["writing", `✍️ Writing (${ws.length})`]] : []),
+        ...(ss.length ? [["speaking", `🗣️ Speaking (${ss.length})`]] : [])
+      ]
+    });
+  }
+  days.push({
+    day: 21, week: 3,
+    summary: "🎓 Review Goethe, telc & SDS-Prüfung formats, scoring & time limits",
+    actions: [["exams", "🎓 Exam Guide"]]
+  });
+  // Week 4 (Days 22-30): Full Mock Exams + Weak-Spot Drills
+  const mockSlots = [22, 24, 26, 28];
+  const drillTasks = {
+    23: ["Mock 1 Review + Weak Grammar Drill", [["grammar", "📐 Grammar"], ["writing", "✍️ Writing"]]],
+    25: ["Speed Reading & Listening Review", [["reading", "📖 Reading"], ["listening", "🎧 Listening"]]],
+    27: ["Speaking Out-Loud & SDS Interview Prep", [["speaking", "🗣️ Speaking"], ["exams", "🎓 SDS Guide"]]],
+    29: ["Final Writing Model Answers & 30 Vocab Cards", [["writing", "✍️ Writing"], ["cards", "🃏 Vocab"]]],
+    30: ["Final Light Revision & Exam Day Checklist ✔", [["exams", "🎓 Checklist"], ["cards", "🃏 Vocab"]]]
+  };
+  for (let d = 22; d <= 30; d++) {
+    const mIdx = mockSlots.indexOf(d);
+    if (mIdx !== -1 && m[mIdx]) {
+      days.push({
+        day: d, week: 4,
+        summary: `📝 Full Timed Mock: ${m[mIdx].title} (${m[mIdx].duration || "Full exam"})`,
+        actions: [["mock_exams", `📝 Open Mock ${mIdx + 1}`]]
+      });
+    } else if (drillTasks[d]) {
+      days.push({ day: d, week: 4, summary: drillTasks[d][0], actions: drillTasks[d][1] });
+    }
+  }
+
+  const weekTitles = {
+    1: "Week 1 (Days 1–7): Core Grammar & Vocabulary",
+    2: "Week 2 (Days 8–14): Reading & Listening Comprehension",
+    3: "Week 3 (Days 15–21): Writing, Speaking & Exam Formats",
+    4: "Week 4 (Days 22–30): Full Mock Exams (Goethe · telc · SDS) & Review"
+  };
+
+  const doneCount = days.filter(d => done[d.day]).length;
+  const pct = Math.round((doneCount / 30) * 100);
+
   app.innerHTML = `
     <div class="panel">
       <h2>📅 30-Day ${esc(lvl)} Exam Roadmap (Goethe · telc · SDS)</h2>
-      <p class="small">Follow 1 step per day (~45–60 min/day) to cover every grammar rule, reading/listening paper, writing/speaking prompt, and all 4 mock exams in one month.</p>
-      <p><b>Progress:</b> ${doneCount} / ${totalDays} days completed (${Math.round(doneCount / totalDays * 100)}%)</p>
+      <p class="small">Every item in ${esc(lvl)} is mapped across 30 days: <b>${v.length}</b> Vocab · <b>${g.length}</b> Grammar · <b>${r.length}</b> Reading · <b>${l.length}</b> Listening · <b>${w.length}</b> Writing · <b>${s.length}</b> Speaking · <b>${m.length}</b> Mock Exams.</p>
+      <div style="margin:10px 0;">
+        <div style="display:flex;justify-content:space-between;font-size:14px;font-weight:bold;margin-bottom:4px;">
+          <span>Overall Progress</span>
+          <span>${doneCount} / 30 days (${pct}%)</span>
+        </div>
+        <div style="height:12px;background:var(--border);border-radius:999px;overflow:hidden;">
+          <div style="height:100%;width:${pct}%;background:var(--ok);transition:width .3s;"></div>
+        </div>
+      </div>
+      ${meRes && meRes.user ? `<p class="small ok">✔ Synced with account: ${esc(meRes.user.username)} (+10 XP per day)</p>` : `<p class="small">Tip: Sign in on the home screen to sync your 30-day progress across devices.</p>`}
     </div>
-    ${weeks.map(w => `
+    ${[1, 2, 3, 4].map(wk => `
       <div class="panel">
-        <h3>${esc(w.title)}</h3>
-        ${w.days.map(([day, task, target]) => `
-          <div class="row" style="align-items:center;justify-content:space-between;padding:6px 0;border-bottom:1px solid var(--border);">
-            <label style="display:flex;align-items:center;gap:8px;cursor:pointer;">
-              <input type="checkbox" data-day="${day}" ${done[day] ? "checked" : ""}>
-              <span><b>Day ${day}:</b> ${esc(task)}</span>
-            </label>
-            <button class="btn alt" style="padding:4px 10px;font-size:13px;" data-jump="${target}">Open →</button>
+        <h3>${esc(weekTitles[wk])}</h3>
+        ${days.filter(d => d.week === wk).map(d => `
+          <div style="padding:10px 0;border-bottom:1px solid var(--border);${done[d.day] ? "opacity:0.65;" : ""}">
+            <div class="row" style="align-items:flex-start;justify-content:space-between;gap:10px;">
+              <label style="display:flex;align-items:flex-start;gap:8px;cursor:pointer;flex:1 1 320px;">
+                <input type="checkbox" data-day="${d.day}" ${done[d.day] ? "checked" : ""} style="margin-top:4px;transform:scale(1.15);">
+                <span><b>Day ${d.day}:</b> ${esc(d.summary)}</span>
+              </label>
+              <div class="row" style="gap:6px;">
+                ${d.actions.map(([sec, lbl]) => `<button class="btn alt" style="padding:4px 10px;font-size:13px;" data-jump="${sec}">${esc(lbl)} →</button>`).join("")}
+              </div>
+            </div>
           </div>
         `).join("")}
       </div>
@@ -649,9 +721,17 @@ function study_plan(app) {
   `;
 
   app.querySelectorAll("input[data-day]").forEach(cb => {
-    cb.onchange = () => {
-      done[cb.dataset.day] = cb.checked;
+    cb.onchange = async () => {
+      const dayNum = cb.dataset.day;
+      done[dayNum] = cb.checked;
       try { localStorage.setItem(key, JSON.stringify(done)); } catch {}
+      if (cb.checked && meRes && meRes.user) {
+        fetch("/api/progress", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ task_id: `plan_${lvl}_d${dayNum}`, xp: 10 })
+        }).catch(() => {});
+      }
       study_plan(app);
     };
   });
